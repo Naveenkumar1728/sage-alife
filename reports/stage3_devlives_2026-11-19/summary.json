@@ -1,0 +1,138 @@
+{
+ "label": "Stage 3 dev lives, never counts",
+ "data": "..\\sage-s3dev2\\runs\\stage3_devlives",
+ "layouts": {
+  "101": {
+   "lives": 10,
+   "died": 9,
+   "reached_cap": 1,
+   "lived_windows": [
+    34,
+    34,
+    34,
+    267,
+    67,
+    34,
+    34,
+    400,
+    34,
+    34
+   ],
+   "lived_windows_median": 34.0,
+   "lived_windows_range": [
+    34,
+    400
+   ],
+   "move_rate": 0.9937952430196484,
+   "tie_rate": 0.0062047569803516025,
+   "left_share_of_moves": 0.48074921956295524,
+   "windows_decided": 967,
+   "foods_appeared": 55,
+   "foods_resolved": 48,
+   "meals": 19,
+   "found_share": 0.3958333333333333,
+   "luck_table_every_window": 0.34375,
+   "luck_at_measured_move_rate": 0.34365831980045225,
+   "firing_drain_per_window": 0.010101619736342854,
+   "random_mover": {
+    "lives": 20000,
+    "move_rate": 0.9937952430196484,
+    "lived_windows_median": 34.0,
+    "lived_windows_q10_q90": [
+     34.0,
+     167.0
+    ],
+    "died_share": 0.9871,
+    "found_share": 0.36309532687976376
+   }
+  },
+  "102": {
+   "lives": 10,
+   "died": 10,
+   "reached_cap": 0,
+   "lived_windows": [
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34,
+    34
+   ],
+   "lived_windows_median": 34.0,
+   "lived_windows_range": [
+    34,
+    34
+   ],
+   "move_rate": 0.9939759036144579,
+   "tie_rate": 0.006024096385542169,
+   "left_share_of_moves": 0.5060606060606061,
+   "windows_decided": 332,
+   "foods_appeared": 20,
+   "foods_resolved": 10,
+   "meals": 0,
+   "found_share": 0.0,
+   "luck_table_every_window": 0.34375,
+   "luck_at_measured_move_rate": 0.3436634986892491,
+   "firing_drain_per_window": 0.010133643898759537,
+   "random_mover": {
+    "lives": 20000,
+    "move_rate": 0.9939759036144579,
+    "lived_windows_median": 34.0,
+    "lived_windows_q10_q90": [
+     34.0,
+     166.0
+    ],
+    "died_share": 0.9858,
+    "found_share": 0.36575518715154026
+   }
+  },
+  "103": {
+   "lives": 10,
+   "died": 10,
+   "reached_cap": 0,
+   "lived_windows": [
+    101,
+    34,
+    167,
+    67,
+    67,
+    34,
+    34,
+    34,
+    167,
+    366
+   ],
+   "lived_windows_median": 67.0,
+   "lived_windows_range": [
+    34,
+    366
+   ],
+   "move_rate": 0.9971883786316776,
+   "tie_rate": 0.0028116213683223993,
+   "left_share_of_moves": 0.4934210526315789,
+   "windows_decided": 1067,
+   "foods_appeared": 58,
+   "foods_resolved": 53,
+   "meals": 22,
+   "found_share": 0.41509433962264153,
+   "luck_table_every_window": 0.34375,
+   "luck_at_measured_move_rate": 0.3437308344293093,
+   "firing_drain_per_window": 0.0101044762947473,
+   "random_mover": {
+    "lives": 20000,
+    "move_rate": 0.9971883786316776,
+    "lived_windows_median": 34.0,
+    "lived_windows_q10_q90": [
+     34.0,
+     167.0
+    ],
+    "died_share": 0.98565,
+    "found_share": 0.36763496445984845
+   }
+  }
+ }
+}

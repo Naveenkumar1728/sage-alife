@@ -1,0 +1,1224 @@
+{
+ "what": "Stage 2a B1/B2 sweeps (DEV ONLY; nothing counts; no number locked)",
+ "commit": "e8eabd64c31dae19153e6a5d586bbdcbbeb8c71f",
+ "settings": {
+  "none": {
+   "setting": "none",
+   "numbers": {},
+   "rows": [
+    {
+     "G": 1.0,
+     "silent": [
+      "silence",
+      2.3,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      2.3,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.01703725093849262,
+      0.019020172910662825
+     ]
+    },
+    {
+     "G": 1.125,
+     "silent": [
+      "silence",
+      2.6,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      2.9,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.13093709884467264,
+      0.21155638397017706
+     ]
+    },
+    {
+     "G": 1.25,
+     "silent": [
+      "silence",
+      3.1,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      3.8,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.3020204124140804,
+      0.40321428571428575
+     ]
+    },
+    {
+     "G": 1.375,
+     "silent": [
+      "silence",
+      4.5,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      6.3,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.5286248561565017,
+      0.6562861651762231
+     ]
+    },
+    {
+     "G": 1.5,
+     "silent": [
+      "silence",
+      13.2,
+      "slow_fade"
+     ],
+     "rhythm": [
+      "silence",
+      11.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.8225399495374264,
+      0.8144828399575421
+     ]
+    },
+    {
+     "G": 1.625,
+     "silent": [
+      "silence",
+      29.9,
+      "holds"
+     ],
+     "rhythm": [
+      "silence",
+      35.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.93827915202061,
+      0.9483299200753937
+     ]
+    },
+    {
+     "G": 1.75,
+     "silent": [
+      "rhythm",
+      109.8,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      112.3,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9854507256526044,
+      0.9865469301178152
+     ]
+    },
+    {
+     "G": 1.875,
+     "silent": [
+      "rhythm",
+      264.4,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      266.1,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9968878573689208,
+      0.9968846569984762
+     ]
+    },
+    {
+     "G": 2.0,
+     "silent": [
+      "rhythm",
+      317.1,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      317.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9983943750655893,
+      0.9982525460047229
+     ]
+    },
+    {
+     "G": 2.5,
+     "silent": [
+      "rhythm",
+      387.6,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      387.8,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9998346595019117,
+      0.9997949785244311
+     ]
+    },
+    {
+     "G": 3.0,
+     "silent": [
+      "rhythm",
+      394.2,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      394.2,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9999729339741215,
+      0.9999509506275782
+     ]
+    },
+    {
+     "G": 4.0,
+     "silent": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      394.3,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9999611189624511,
+      0.9999509758344673
+     ]
+    },
+    {
+     "G": 5.0,
+     "silent": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9999442144464298,
+      0.9999509774090377
+     ]
+    },
+    {
+     "G": 6.0,
+     "silent": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.999947594857534,
+      0.9999560487858478
+     ]
+    },
+    {
+     "G": 8.0,
+     "silent": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9999459042776192,
+      0.9999560487858478
+     ]
+    },
+    {
+     "G": 10.0,
+     "silent": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      394.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9999509756687173,
+      0.9999560487858478
+     ]
+    }
+   ],
+   "G_with_two_stable_states": [],
+   "G_with_slow_fade": [
+    1.5
+   ]
+  },
+  "B1": {
+   "setting": "B1",
+   "numbers": {
+    "calming.enabled": true,
+    "calming.fraction": 0.2,
+    "calming.reach_amplitude": 0.1,
+    "calming.raise": 0.5,
+    "calming.duration_rest_periods": 1.0,
+    "calming.strike_excites": false
+   },
+   "rows": [
+    {
+     "G": 1.0,
+     "silent": [
+      "silence",
+      2.3,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      2.3,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.005544207761890907,
+      0.0064177362893815815
+     ]
+    },
+    {
+     "G": 1.5,
+     "silent": [
+      "silence",
+      4.1,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      4.4,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.4793570753230382,
+      0.5150491851416825
+     ]
+    },
+    {
+     "G": 1.625,
+     "silent": [
+      "silence",
+      6.4,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      7.3,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.6844461748102004,
+      0.7071738344777738
+     ]
+    },
+    {
+     "G": 1.75,
+     "silent": [
+      "silence",
+      11.8,
+      "slow_fade"
+     ],
+     "rhythm": [
+      "silence",
+      11.8,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.8201774340309372,
+      0.8193862919414969
+     ]
+    },
+    {
+     "G": 1.875,
+     "silent": [
+      "silence",
+      20.6,
+      "holds"
+     ],
+     "rhythm": [
+      "silence",
+      21.5,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9000585403928711,
+      0.8977944595761642
+     ]
+    },
+    {
+     "G": 2.0,
+     "silent": [
+      "silence",
+      37.3,
+      "holds"
+     ],
+     "rhythm": [
+      "silence",
+      34.5,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9439283715724678,
+      0.9418636135071365
+     ]
+    },
+    {
+     "G": 2.125,
+     "silent": [
+      "rhythm",
+      54.7,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      58.2,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9656859840989609,
+      0.9664346211857524
+     ]
+    },
+    {
+     "G": 2.25,
+     "silent": [
+      "rhythm",
+      75.0,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      71.3,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9748328639427013,
+      0.9744152991342551
+     ]
+    },
+    {
+     "G": 2.375,
+     "silent": [
+      "rhythm",
+      86.0,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      84.5,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.97905486739409,
+      0.9785421218933237
+     ]
+    },
+    {
+     "G": 2.5,
+     "silent": [
+      "rhythm",
+      95.5,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      96.1,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9816052350056268,
+      0.9815558004616248
+     ]
+    },
+    {
+     "G": 3.0,
+     "silent": [
+      "rhythm",
+      127.5,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      125.6,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9875159208850434,
+      0.9876441038021792
+     ]
+    },
+    {
+     "G": 4.0,
+     "silent": [
+      "rhythm",
+      166.9,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      167.5,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.992208590917078,
+      0.9923534645756868
+     ]
+    },
+    {
+     "G": 5.0,
+     "silent": [
+      "rhythm",
+      191.3,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      194.0,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9941003669411466,
+      0.9940297476117262
+     ]
+    },
+    {
+     "G": 6.0,
+     "silent": [
+      "rhythm",
+      211.3,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      212.7,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9950345817154292,
+      0.994954331519572
+     ]
+    },
+    {
+     "G": 8.0,
+     "silent": [
+      "rhythm",
+      244.2,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      242.0,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9963452393662892,
+      0.9963543314669345
+     ]
+    },
+    {
+     "G": 10.0,
+     "silent": [
+      "rhythm",
+      264.7,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      265.3,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9970311614157286,
+      0.9971359829266329
+     ]
+    }
+   ],
+   "G_with_two_stable_states": [],
+   "G_with_slow_fade": [
+    1.75
+   ]
+  },
+  "B2": {
+   "setting": "B2",
+   "numbers": {
+    "tiring.enabled": true,
+    "tiring.use_fraction": 0.5,
+    "tiring.recovery_rest_periods": 3.0
+   },
+   "rows": [
+    {
+     "G": 1.0,
+     "silent": [
+      "silence",
+      2.3,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      2.3,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.0035087719298245723,
+      0.0043834015195791665
+     ]
+    },
+    {
+     "G": 1.5,
+     "silent": [
+      "silence",
+      3.9,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      3.9,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.41795450599062334,
+      0.41977450130095406
+     ]
+    },
+    {
+     "G": 1.625,
+     "silent": [
+      "silence",
+      5.3,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      5.2,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.5747849531390423,
+      0.5706514700168372
+     ]
+    },
+    {
+     "G": 1.75,
+     "silent": [
+      "silence",
+      7.1,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      7.1,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.6812530592266275,
+      0.6949485500467727
+     ]
+    },
+    {
+     "G": 1.875,
+     "silent": [
+      "silence",
+      14.8,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      14.3,
+      "slow_fade"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.8489568583026527,
+      0.847433392116677
+     ]
+    },
+    {
+     "G": 2.0,
+     "silent": [
+      "silence",
+      26.0,
+      "slow_fade"
+     ],
+     "rhythm": [
+      "silence",
+      25.9,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9189774808471123,
+      0.918678756476684
+     ]
+    },
+    {
+     "G": 2.125,
+     "silent": [
+      "silence",
+      37.7,
+      "slow_fade"
+     ],
+     "rhythm": [
+      "silence",
+      37.3,
+      "slow_fade"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9444854463305312,
+      0.9449996418081524
+     ]
+    },
+    {
+     "G": 2.25,
+     "silent": [
+      "rhythm",
+      49.0,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      48.7,
+      "slow_fade"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9586032614766,
+      0.9588638189517831
+     ]
+    },
+    {
+     "G": 2.375,
+     "silent": [
+      "rhythm",
+      60.8,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      60.6,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9683638215883421,
+      0.9677490832142343
+     ]
+    },
+    {
+     "G": 2.5,
+     "silent": [
+      "rhythm",
+      73.5,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      72.3,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9744026685036801,
+      0.9739287724835497
+     ]
+    },
+    {
+     "G": 3.0,
+     "silent": [
+      "rhythm",
+      123.5,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      124.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.987153187204876,
+      0.9870286949136142
+     ]
+    },
+    {
+     "G": 4.0,
+     "silent": [
+      "rhythm",
+      218.8,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      218.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9949615866732138,
+      0.9949395678183371
+     ]
+    },
+    {
+     "G": 5.0,
+     "silent": [
+      "rhythm",
+      290.4,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      289.7,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9977547404392619,
+      0.997755279463107
+     ]
+    },
+    {
+     "G": 6.0,
+     "silent": [
+      "rhythm",
+      339.0,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      338.5,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9989361073349489,
+      0.9988487620249172
+     ]
+    },
+    {
+     "G": 8.0,
+     "silent": [
+      "rhythm",
+      388.8,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      390.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9998176441342483,
+      0.9998405341591263
+     ]
+    },
+    {
+     "G": 10.0,
+     "silent": [
+      "rhythm",
+      394.2,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      394.3,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9999492636463879,
+      0.9999408258013032
+     ]
+    }
+   ],
+   "G_with_two_stable_states": [],
+   "G_with_slow_fade": [
+    1.875,
+    2.0,
+    2.125,
+    2.25
+   ]
+  },
+  "B1B2": {
+   "setting": "B1B2",
+   "numbers": {
+    "calming.enabled": true,
+    "calming.fraction": 0.2,
+    "calming.reach_amplitude": 0.1,
+    "calming.raise": 0.5,
+    "calming.duration_rest_periods": 1.0,
+    "calming.strike_excites": false,
+    "tiring.enabled": true,
+    "tiring.use_fraction": 0.5,
+    "tiring.recovery_rest_periods": 3.0
+   },
+   "rows": [
+    {
+     "G": 1.0,
+     "silent": [
+      "silence",
+      2.3,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      2.3,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.0011723329425556983,
+      0.0011723329425556983
+     ]
+    },
+    {
+     "G": 1.5,
+     "silent": [
+      "silence",
+      3.2,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      3.2,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.3096509240246407,
+      0.3130630630630631
+     ]
+    },
+    {
+     "G": 2.0,
+     "silent": [
+      "silence",
+      8.9,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      8.9,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.7549853262096471,
+      0.7514486123818237
+     ]
+    },
+    {
+     "G": 2.125,
+     "silent": [
+      "silence",
+      13.3,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      13.8,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.8387386488374413,
+      0.8421542683524453
+     ]
+    },
+    {
+     "G": 2.25,
+     "silent": [
+      "silence",
+      18.1,
+      "dies"
+     ],
+     "rhythm": [
+      "silence",
+      18.9,
+      "dies"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.8848329789917481,
+      0.8863839685095724
+     ]
+    },
+    {
+     "G": 2.375,
+     "silent": [
+      "silence",
+      23.8,
+      "slow_fade"
+     ],
+     "rhythm": [
+      "silence",
+      23.2,
+      "slow_fade"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9100704044694011,
+      0.9107021901106345
+     ]
+    },
+    {
+     "G": 2.5,
+     "silent": [
+      "silence",
+      29.9,
+      "slow_fade"
+     ],
+     "rhythm": [
+      "silence",
+      28.6,
+      "slow_fade"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9285957853099639,
+      0.928307600541421
+     ]
+    },
+    {
+     "G": 2.625,
+     "silent": [
+      "silence",
+      35.1,
+      "slow_fade"
+     ],
+     "rhythm": [
+      "silence",
+      33.6,
+      "slow_fade"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9414882541124804,
+      0.939620719379359
+     ]
+    },
+    {
+     "G": 2.75,
+     "silent": [
+      "rhythm",
+      40.6,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      40.8,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9498040373231006,
+      0.9504661148389414
+     ]
+    },
+    {
+     "G": 2.875,
+     "silent": [
+      "rhythm",
+      45.8,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      45.9,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9558211907047087,
+      0.9558677637721755
+     ]
+    },
+    {
+     "G": 3.0,
+     "silent": [
+      "rhythm",
+      50.3,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      49.9,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9602848353047261,
+      0.9603176718279456
+     ]
+    },
+    {
+     "G": 4.0,
+     "silent": [
+      "rhythm",
+      76.0,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      76.6,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.976042629641904,
+      0.9760948224248788
+     ]
+    },
+    {
+     "G": 5.0,
+     "silent": [
+      "rhythm",
+      93.3,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      94.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9813647808583581,
+      0.9816181422484989
+     ]
+    },
+    {
+     "G": 6.0,
+     "silent": [
+      "rhythm",
+      106.5,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      107.1,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9841161731349626,
+      0.9844078486334968
+     ]
+    },
+    {
+     "G": 8.0,
+     "silent": [
+      "rhythm",
+      125.8,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      125.4,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.9873063797667521,
+      0.9873693727231633
+     ]
+    },
+    {
+     "G": 10.0,
+     "silent": [
+      "rhythm",
+      138.0,
+      "holds"
+     ],
+     "rhythm": [
+      "rhythm",
+      137.5,
+      "holds"
+     ],
+     "two_stable_states": false,
+     "m_direct": [
+      0.988707744641373,
+      0.9888147282403964
+     ]
+    }
+   ],
+   "G_with_two_stable_states": [],
+   "G_with_slow_fade": [
+    2.375,
+    2.5,
+    2.625
+   ]
+  }
+ }
+}

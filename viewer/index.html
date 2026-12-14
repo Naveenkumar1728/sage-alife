@@ -1,0 +1,264 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sage viewer</title>
+<!--
+  CLAUDE.md v2 section 8. Vendored, pinned three.js r128 (classic build, no modules),
+  so this page works by double-click in Chrome or Edge with no server and no internet.
+  It loads viz_data.json through a file picker.
+
+  The viewer reads simulation output only. Nothing here can influence a run.
+-->
+<style>
+  :root {
+    --bg: #0b0906; --panel: rgba(20,16,9,.92); --line: #2a2013;
+    --amber: #ffb648; --amber-dim: #8a5a1e; --hot: #fff0d0;
+    --text: #e8ddcb; --muted: #8d8071;
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; background: var(--bg); color: var(--text);
+    font: 14px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    overflow: hidden; }
+  #stage { position: fixed; inset: 0; }
+  #panel { position: fixed; top: 14px; left: 14px; width: 290px; padding: 14px 16px;
+    background: var(--panel); border: 1px solid var(--line); border-radius: 10px;
+    backdrop-filter: blur(6px); max-height: calc(100% - 28px); overflow: auto; }
+  h1 { font-size: 15px; font-weight: 600; margin: 0 0 2px; letter-spacing: .03em; }
+  .muted { color: var(--muted); font-size: 12px; margin: 2px 0 10px; }
+  label { display: flex; align-items: center; gap: 8px; margin: 6px 0; font-size: 13px; }
+  input[type=range] { width: 100%; accent-color: var(--amber); }
+  input[type=file] { font-size: 12px; width: 100%; color: var(--muted); }
+  button { background: #1d1509; color: var(--amber); border: 1px solid var(--amber-dim);
+    border-radius: 6px; padding: 5px 12px; font: inherit; font-size: 13px; cursor: pointer; }
+  button:hover { background: #2a1e0c; }
+  .row { display: flex; gap: 8px; align-items: center; margin: 10px 0 4px; }
+  dl { display: grid; grid-template-columns: auto 1fr; gap: 2px 10px; margin: 10px 0 0;
+    font-size: 12px; }
+  dt { color: var(--muted); }
+  dd { margin: 0; text-align: right; font-variant-numeric: tabular-nums; }
+  hr { border: 0; border-top: 1px solid var(--line); margin: 12px 0; }
+  #warn { color: var(--amber); font-size: 12px; }
+</style>
+</head>
+<body>
+<div id="stage"></div>
+
+<div id="panel">
+  <h1>Sage viewer</h1>
+  <p class="muted">Reads a run's output. It cannot affect a run.</p>
+
+  <input type="file" id="file" accept="application/json,.json">
+  <p id="warn"></p>
+
+  <hr>
+  <div class="row">
+    <button id="play">Play</button>
+    <span class="muted" id="frameLabel">frame - / -</span>
+  </div>
+  <input type="range" id="scrub" min="0" max="0" value="0">
+
+  <hr>
+  <label><input type="checkbox" id="showThreads" checked> threads</label>
+  <label><input type="checkbox" id="showChords"> chords and contacts</label>
+  <label><input type="checkbox" id="colourByRegion" checked> colour by region</label>
+
+  <dl id="stats"></dl>
+</div>
+
+<script src="vendor/three.min.js"></script>
+<script src="vendor/OrbitControls.js"></script>
+<script>
+(function () {
+  "use strict";
+
+  var stage = document.getElementById("stage");
+  var scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0b0906);
+  scene.fog = new THREE.FogExp2(0x0b0906, 0.18);
+
+  var camera = new THREE.PerspectiveCamera(50, window.innerWidth / window.innerHeight, 0.01, 100);
+  camera.position.set(2.2, 1.4, 2.2);
+
+  var renderer = new THREE.WebGLRenderer({ antialias: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  renderer.setSize(window.innerWidth, window.innerHeight);
+  stage.appendChild(renderer.domElement);
+
+  var controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true;
+  controls.dampingFactor = 0.08;
+
+  window.addEventListener("resize", function () {
+    camera.aspect = window.innerWidth / window.innerHeight;
+    camera.updateProjectionMatrix();
+    renderer.setSize(window.innerWidth, window.innerHeight);
+  });
+
+  // Warm amber palette. Regions vary the hue slightly; firing flares to near-white.
+  var BASE = new THREE.Color(0xffb648);
+  var HOT = new THREE.Color(0xfff0d0);
+  var DIM = new THREE.Color(0x6b4416);
+
+  var data = null, pointCloud = null, threadLines = null;
+  var baseColours = null, currentColours = null, glow = null;
+  var frame = 0, playing = false, lastTick = 0;
+
+  function regionColour(index, total) {
+    var c = BASE.clone();
+    var hsl = {};
+    c.getHSL(hsl);
+    c.setHSL((hsl.h + (index / Math.max(1, total)) * 0.12) % 1, hsl.s, hsl.l);
+    return c;
+  }
+
+  function build(payload) {
+    data = payload;
+    [pointCloud, threadLines].forEach(function (o) { if (o) { scene.remove(o); } });
+
+    var n = data.points.length;
+    var positions = new Float32Array(n * 3);
+    for (var i = 0; i < n; i++) {
+      positions[i * 3] = data.points[i][0];
+      positions[i * 3 + 1] = data.points[i][1];
+      positions[i * 3 + 2] = data.points[i][2];
+    }
+
+    baseColours = new Float32Array(n * 3);
+    currentColours = new Float32Array(n * 3);
+    var regionCount = data.region_names.length;
+    for (var j = 0; j < n; j++) {
+      var col = document.getElementById("colourByRegion").checked
+        ? regionColour(data.point_region[j], regionCount) : BASE;
+      baseColours[j * 3] = col.r * 0.55;
+      baseColours[j * 3 + 1] = col.g * 0.55;
+      baseColours[j * 3 + 2] = col.b * 0.55;
+    }
+    currentColours.set(baseColours);
+    glow = new Float32Array(n);
+
+    var geometry = new THREE.BufferGeometry();
+    geometry.setAttribute("position", new THREE.BufferAttribute(positions, 3));
+    geometry.setAttribute("color", new THREE.BufferAttribute(currentColours, 3));
+    pointCloud = new THREE.Points(geometry, new THREE.PointsMaterial({
+      size: 0.022, vertexColors: true, transparent: true, opacity: 0.95,
+      blending: THREE.AdditiveBlending, depthWrite: false, sizeAttenuation: true
+    }));
+    scene.add(pointCloud);
+
+    var segs = new Float32Array(data.threads.length * 6);
+    for (var k = 0; k < data.threads.length; k++) {
+      var a = data.points[data.threads[k][0]], b = data.points[data.threads[k][1]];
+      segs[k * 6] = a[0]; segs[k * 6 + 1] = a[1]; segs[k * 6 + 2] = a[2];
+      segs[k * 6 + 3] = b[0]; segs[k * 6 + 4] = b[1]; segs[k * 6 + 5] = b[2];
+    }
+    var lineGeom = new THREE.BufferGeometry();
+    lineGeom.setAttribute("position", new THREE.BufferAttribute(segs, 3));
+    threadLines = new THREE.LineSegments(lineGeom, new THREE.LineBasicMaterial({
+      color: DIM, transparent: true, opacity: 0.30,
+      blending: THREE.AdditiveBlending, depthWrite: false
+    }));
+    threadLines.visible = document.getElementById("showThreads").checked;
+    scene.add(threadLines);
+
+    frame = 0;
+    var scrub = document.getElementById("scrub");
+    scrub.max = Math.max(0, data.frames.length - 1);
+    scrub.value = 0;
+
+    var s = data.subsampled, m = data.m_hat;
+    var rows = [
+      ["run", data.run],
+      ["m&#770;", m && m.m !== undefined ? m.m.toFixed(4) : "not measured"],
+      ["points", s.points_shown.toLocaleString() + (s.points ? " of " + s.points_total.toLocaleString() : "")],
+      ["threads", s.threads_shown.toLocaleString() + (s.threads ? " of " + s.threads_total.toLocaleString() : "")],
+      ["frames", s.frames_shown.toLocaleString() + (s.frames ? " (window)" : "")],
+      ["bin", data.bin_steps + " steps"],
+      ["dt", data.dt.toExponential(3)]
+    ];
+    document.getElementById("stats").innerHTML = rows.map(function (r) {
+      return "<dt>" + r[0] + "</dt><dd>" + r[1] + "</dd>";
+    }).join("");
+
+    var notes = [];
+    if (s.points) { notes.push("points subsampled"); }
+    if (s.threads) { notes.push("threads subsampled (all long threads kept)"); }
+    if (s.frames) { notes.push("frame window truncated"); }
+    document.getElementById("warn").textContent = notes.join("; ");
+    updateFrameLabel();
+  }
+
+  function updateFrameLabel() {
+    var total = data ? data.frames.length : 0;
+    var shown = total ? (frame + 1) : 0;
+    var bin = data ? (data.frame_start_bin + frame) : 0;
+    document.getElementById("frameLabel").innerHTML =
+      "frame " + shown + " / " + total + " &middot; bin " + bin +
+      " &middot; step " + (data ? (bin * data.bin_steps).toLocaleString() : 0);
+  }
+
+  function applyFrame() {
+    if (!data || !data.frames.length) { return; }
+    for (var i = 0; i < glow.length; i++) { glow[i] *= 0.82; }
+    var firing = data.frames[frame] || [];
+    for (var j = 0; j < firing.length; j++) { glow[firing[j]] = 1.0; }
+    for (var k = 0; k < glow.length; k++) {
+      var g = glow[k];
+      currentColours[k * 3] = baseColours[k * 3] + (HOT.r - baseColours[k * 3]) * g;
+      currentColours[k * 3 + 1] = baseColours[k * 3 + 1] + (HOT.g - baseColours[k * 3 + 1]) * g;
+      currentColours[k * 3 + 2] = baseColours[k * 3 + 2] + (HOT.b - baseColours[k * 3 + 2]) * g;
+    }
+    pointCloud.geometry.attributes.color.needsUpdate = true;
+    updateFrameLabel();
+  }
+
+  document.getElementById("file").addEventListener("change", function (event) {
+    var file = event.target.files[0];
+    if (!file) { return; }
+    var reader = new FileReader();
+    reader.onload = function () {
+      try { build(JSON.parse(reader.result)); }
+      catch (err) { document.getElementById("warn").textContent = "could not read that file: " + err.message; }
+    };
+    reader.readAsText(file);
+  });
+
+  document.getElementById("play").addEventListener("click", function () {
+    playing = !playing;
+    this.textContent = playing ? "Pause" : "Play";
+  });
+  document.getElementById("scrub").addEventListener("input", function () {
+    frame = parseInt(this.value, 10) || 0;
+    applyFrame();
+  });
+  document.getElementById("showThreads").addEventListener("change", function () {
+    if (threadLines) { threadLines.visible = this.checked; }
+  });
+  document.getElementById("showChords").addEventListener("change", function () {
+    // Chords and contacts are not in viz_data.json yet; off by default per section 8.
+    if (this.checked) {
+      document.getElementById("warn").textContent =
+        "chords and contacts are not in this export yet";
+      this.checked = false;
+    }
+  });
+  document.getElementById("colourByRegion").addEventListener("change", function () {
+    if (data) { build(data); }
+  });
+
+  (function animate(now) {
+    requestAnimationFrame(animate);
+    controls.update();
+    if (playing && data && data.frames.length && now - lastTick > 55) {
+      lastTick = now;
+      frame = (frame + 1) % data.frames.length;
+      document.getElementById("scrub").value = frame;
+      applyFrame();
+    }
+    renderer.render(scene, camera);
+  })(0);
+})();
+</script>
+</body>
+</html>

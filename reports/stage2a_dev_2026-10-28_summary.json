@@ -1,0 +1,1262 @@
+{
+  "what": "Stage 2a dev runs (DEV ONLY, non-reportable; nothing counts)",
+  "commit": "42cda12ed6cac0b57634a2959ab52522f7375bfe",
+  "n0": 2000,
+  "seed": 0,
+  "gains": [
+    1.25,
+    1.6,
+    2.0
+  ],
+  "r_poke": 20.0,
+  "target_rate": 0.4,
+  "floor": 0.25,
+  "ceiling": 4.0,
+  "proposed_tau_theta": 10000.0,
+  "proposed_tau_rate": 25.0,
+  "preview_speedup": 40.0,
+  "phases_bins": [
+    12000,
+    1000,
+    2000
+  ],
+  "tau_theta_fast_in_bins": 2099.377654891063,
+  "runs": {
+    "1.25": {
+      "seconds": 471.4999278000032,
+      "rate_series": [
+        {
+          "bins": [
+            0,
+            500
+          ],
+          "rate_per_point_per_time_unit": 0.01992729270022597,
+          "rate_over_target": 0.04981823175056492,
+          "m_direct": 0.5423514538558787
+        },
+        {
+          "bins": [
+            500,
+            1000
+          ],
+          "rate_per_point_per_time_unit": 0.17583547486305587,
+          "rate_over_target": 0.43958868715763966,
+          "m_direct": 0.9471799035292994
+        },
+        {
+          "bins": [
+            1000,
+            1500
+          ],
+          "rate_per_point_per_time_unit": 0.46751460872300055,
+          "rate_over_target": 1.1687865218075013,
+          "m_direct": 0.9844089594597022
+        },
+        {
+          "bins": [
+            1500,
+            2000
+          ],
+          "rate_per_point_per_time_unit": 0.41864109691713663,
+          "rate_over_target": 1.0466027422928414,
+          "m_direct": 0.9818466290895232
+        },
+        {
+          "bins": [
+            2000,
+            2500
+          ],
+          "rate_per_point_per_time_unit": 0.4152317076055935,
+          "rate_over_target": 1.0380792690139837,
+          "m_direct": 0.981475114769349
+        },
+        {
+          "bins": [
+            2500,
+            3000
+          ],
+          "rate_per_point_per_time_unit": 0.40177889559305163,
+          "rate_over_target": 1.004447238982629,
+          "m_direct": 0.9813773644058941
+        },
+        {
+          "bins": [
+            3000,
+            3500
+          ],
+          "rate_per_point_per_time_unit": 0.4043401363320187,
+          "rate_over_target": 1.0108503408300467,
+          "m_direct": 0.9806853582554517
+        },
+        {
+          "bins": [
+            3500,
+            4000
+          ],
+          "rate_per_point_per_time_unit": 0.38037364102378235,
+          "rate_over_target": 0.9509341025594559,
+          "m_direct": 0.9795346167432003
+        },
+        {
+          "bins": [
+            4000,
+            4500
+          ],
+          "rate_per_point_per_time_unit": 0.38406014818577106,
+          "rate_over_target": 0.9601503704644276,
+          "m_direct": 0.9800809008418061
+        },
+        {
+          "bins": [
+            4500,
+            5000
+          ],
+          "rate_per_point_per_time_unit": 0.3961105759248457,
+          "rate_over_target": 0.9902764398121142,
+          "m_direct": 0.9791392834428663
+        },
+        {
+          "bins": [
+            5000,
+            5500
+          ],
+          "rate_per_point_per_time_unit": 0.3759145628847937,
+          "rate_over_target": 0.9397864072119841,
+          "m_direct": 0.9796716184519155
+        },
+        {
+          "bins": [
+            5500,
+            6000
+          ],
+          "rate_per_point_per_time_unit": 0.3571713191819263,
+          "rate_over_target": 0.8929282979548157,
+          "m_direct": 0.9781111137234618
+        },
+        {
+          "bins": [
+            6000,
+            6500
+          ],
+          "rate_per_point_per_time_unit": 0.34783328737297087,
+          "rate_over_target": 0.8695832184324271,
+          "m_direct": 0.9772337703097462
+        },
+        {
+          "bins": [
+            6500,
+            7000
+          ],
+          "rate_per_point_per_time_unit": 0.3270914361426472,
+          "rate_over_target": 0.8177285903566179,
+          "m_direct": 0.9763035608841878
+        },
+        {
+          "bins": [
+            7000,
+            7500
+          ],
+          "rate_per_point_per_time_unit": 0.3862938860105751,
+          "rate_over_target": 0.9657347150264378,
+          "m_direct": 0.979739570878894
+        },
+        {
+          "bins": [
+            7500,
+            8000
+          ],
+          "rate_per_point_per_time_unit": 0.42188253601628845,
+          "rate_over_target": 1.054706340040721,
+          "m_direct": 0.9825036326359999
+        },
+        {
+          "bins": [
+            8000,
+            8500
+          ],
+          "rate_per_point_per_time_unit": 0.41295598222769164,
+          "rate_over_target": 1.032389955569229,
+          "m_direct": 0.9811290060191964
+        },
+        {
+          "bins": [
+            8500,
+            9000
+          ],
+          "rate_per_point_per_time_unit": 0.43012049393408097,
+          "rate_over_target": 1.0753012348352025,
+          "m_direct": 0.9827801639984381
+        },
+        {
+          "bins": [
+            9000,
+            9500
+          ],
+          "rate_per_point_per_time_unit": 0.41955642557466916,
+          "rate_over_target": 1.0488910639366729,
+          "m_direct": 0.9821464312877787
+        },
+        {
+          "bins": [
+            9500,
+            10000
+          ],
+          "rate_per_point_per_time_unit": 0.44176784116341655,
+          "rate_over_target": 1.1044196029085414,
+          "m_direct": 0.9844127207405858
+        },
+        {
+          "bins": [
+            10000,
+            10500
+          ],
+          "rate_per_point_per_time_unit": 0.4295494632119506,
+          "rate_over_target": 1.0738736580298764,
+          "m_direct": 0.982385830466062
+        },
+        {
+          "bins": [
+            10500,
+            11000
+          ],
+          "rate_per_point_per_time_unit": 0.41736467530296284,
+          "rate_over_target": 1.043411688257407,
+          "m_direct": 0.9820325546769683
+        },
+        {
+          "bins": [
+            11000,
+            11500
+          ],
+          "rate_per_point_per_time_unit": 0.41945565544723434,
+          "rate_over_target": 1.0486391386180858,
+          "m_direct": 0.9822622622622622
+        },
+        {
+          "bins": [
+            11500,
+            12000
+          ],
+          "rate_per_point_per_time_unit": 0.429599848275668,
+          "rate_over_target": 1.07399962068917,
+          "m_direct": 0.9805699988271629
+        },
+        {
+          "bins": [
+            12000,
+            12500
+          ],
+          "rate_per_point_per_time_unit": 0.043457117456245004,
+          "rate_over_target": 0.10864279364061251,
+          "m_direct": 0.7804830917874396
+        },
+        {
+          "bins": [
+            12500,
+            13000
+          ],
+          "rate_per_point_per_time_unit": 0.0141414078833462,
+          "rate_over_target": 0.0353535197083655,
+          "m_direct": 0.30403800475059384
+        }
+      ],
+      "last_4000_preview_bins": {
+        "rate_over_target": 1.062615745355523,
+        "m_direct": 0.9822288516914202,
+        "mean_firing_fraction": 0.05061575,
+        "per_point_rate_over_target": {
+          "q00": 0.9919559419360272,
+          "q05": 1.0339434950338484,
+          "q50": 1.0654341598572143,
+          "q95": 1.0916763805433527,
+          "q100": 1.1284154895039462
+        },
+        "points_within_50pct_of_target": 1.0,
+        "input_points_rate_over_target": {
+          "q00": 0.9919559419360272,
+          "q05": 1.0129497184849379,
+          "q50": 1.0444403833083038,
+          "q95": 1.0793425368208676,
+          "q100": 1.0969248246805803
+        },
+        "points_firing_at_least_0.1_per_bin": 0
+      },
+      "theta_over_G_start": {
+        "q00": 0.4001941813463851,
+        "q05": 0.44084961452469706,
+        "q50": 0.7883102055035577,
+        "q95": 1.1513770892877015,
+        "q100": 1.199760869752112
+      },
+      "theta_over_G_preview_end": {
+        "q00": 0.3536010387273564,
+        "q05": 0.48460244278212555,
+        "q50": 0.5622701990805472,
+        "q95": 0.6253897182351087,
+        "q100": 0.7408192821557266
+      },
+      "proposed_speed_driven_1000_bins_relative_move": {
+        "q00": -0.011765038326416066,
+        "q05": -0.01089236898722314,
+        "q50": -0.0074056413610350535,
+        "q95": -0.0003309049154292766,
+        "q100": 0.030598669536819667
+      },
+      "tail_relative_move": {
+        "q00": -0.02353459266695468,
+        "q05": -0.023527047319570348,
+        "q50": -0.023490653528255245,
+        "q95": -0.02293009080903896,
+        "q100": 0.06978315077962383
+      },
+      "tail_points_moving_more_than_5pct": 2,
+      "tail": {
+        "network_quiet_onset_bins": 0,
+        "class": "dies",
+        "tail_events": 1289,
+        "pacemakers": 4,
+        "largest_distinct_points_in_10_bins": 5
+      },
+      "bounds": {
+        "hits_preview_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "hits_driven_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "hits_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "proposed_phase_only": {
+          "points_at_floor": 0,
+          "points_at_ceiling": 0
+        }
+      },
+      "stage1_same_layout_A6_off": {
+        "folder": "2026-10-15T172849Z_pilotA2a_excitable_N2000_G1.25_s0",
+        "mean_firing_fraction": 0.0016333933393339335,
+        "m_direct": 0.3188777066178713,
+        "tail_bins": 1000,
+        "pacemakers": 0,
+        "network_quiet_onset_bins": 0,
+        "class": "dies (1,000-bin tail)"
+      }
+    },
+    "1.6": {
+      "seconds": 467.9517915000033,
+      "rate_series": [
+        {
+          "bins": [
+            0,
+            500
+          ],
+          "rate_per_point_per_time_unit": 0.21040802608380188,
+          "rate_over_target": 0.5260200652095046,
+          "m_direct": 0.9616060025542784
+        },
+        {
+          "bins": [
+            500,
+            1000
+          ],
+          "rate_per_point_per_time_unit": 0.3647542712713928,
+          "rate_over_target": 0.911885678178482,
+          "m_direct": 0.9772769131595911
+        },
+        {
+          "bins": [
+            1000,
+            1500
+          ],
+          "rate_per_point_per_time_unit": 0.43850960704302566,
+          "rate_over_target": 1.096274017607564,
+          "m_direct": 0.9834159980083877
+        },
+        {
+          "bins": [
+            1500,
+            2000
+          ],
+          "rate_per_point_per_time_unit": 0.43533534802883034,
+          "rate_over_target": 1.0883383700720757,
+          "m_direct": 0.9828128315426015
+        },
+        {
+          "bins": [
+            2000,
+            2500
+          ],
+          "rate_per_point_per_time_unit": 0.41188949837900696,
+          "rate_over_target": 1.0297237459475173,
+          "m_direct": 0.9812024709983893
+        },
+        {
+          "bins": [
+            2500,
+            3000
+          ],
+          "rate_per_point_per_time_unit": 0.40141780263641036,
+          "rate_over_target": 1.0035445065910258,
+          "m_direct": 0.9820091209572821
+        },
+        {
+          "bins": [
+            3000,
+            3500
+          ],
+          "rate_per_point_per_time_unit": 0.4203122015304299,
+          "rate_over_target": 1.0507805038260747,
+          "m_direct": 0.9817989291137217
+        },
+        {
+          "bins": [
+            3500,
+            4000
+          ],
+          "rate_per_point_per_time_unit": 0.4054738002656599,
+          "rate_over_target": 1.0136845006641497,
+          "m_direct": 0.9818162990576784
+        },
+        {
+          "bins": [
+            4000,
+            4500
+          ],
+          "rate_per_point_per_time_unit": 0.41266206935600686,
+          "rate_over_target": 1.031655173390017,
+          "m_direct": 0.9817871024195681
+        },
+        {
+          "bins": [
+            4500,
+            5000
+          ],
+          "rate_per_point_per_time_unit": 0.40158575284880166,
+          "rate_over_target": 1.0039643821220041,
+          "m_direct": 0.9798210028857012
+        },
+        {
+          "bins": [
+            5000,
+            5500
+          ],
+          "rate_per_point_per_time_unit": 0.4123681564843221,
+          "rate_over_target": 1.0309203912108051,
+          "m_direct": 0.9820184906121452
+        },
+        {
+          "bins": [
+            5500,
+            6000
+          ],
+          "rate_per_point_per_time_unit": 0.3716318324688159,
+          "rate_over_target": 0.9290795811720398,
+          "m_direct": 0.9791435995932662
+        },
+        {
+          "bins": [
+            6000,
+            6500
+          ],
+          "rate_per_point_per_time_unit": 0.3622518131067627,
+          "rate_over_target": 0.9056295327669067,
+          "m_direct": 0.9780240159488154
+        },
+        {
+          "bins": [
+            6500,
+            7000
+          ],
+          "rate_per_point_per_time_unit": 0.40928627008694207,
+          "rate_over_target": 1.0232156752173551,
+          "m_direct": 0.9821908533207493
+        },
+        {
+          "bins": [
+            7000,
+            7500
+          ],
+          "rate_per_point_per_time_unit": 0.3276456718435384,
+          "rate_over_target": 0.8191141796088459,
+          "m_direct": 0.9746777045903068
+        },
+        {
+          "bins": [
+            7500,
+            8000
+          ],
+          "rate_per_point_per_time_unit": 0.37255555863696804,
+          "rate_over_target": 0.9313888965924201,
+          "m_direct": 0.9801194635410797
+        },
+        {
+          "bins": [
+            8000,
+            8500
+          ],
+          "rate_per_point_per_time_unit": 0.33811736758613503,
+          "rate_over_target": 0.8452934189653375,
+          "m_direct": 0.9765795748062785
+        },
+        {
+          "bins": [
+            8500,
+            9000
+          ],
+          "rate_per_point_per_time_unit": 0.383463924931782,
+          "rate_over_target": 0.958659812329455,
+          "m_direct": 0.97989663629993
+        },
+        {
+          "bins": [
+            9000,
+            9500
+          ],
+          "rate_per_point_per_time_unit": 0.3893589773867161,
+          "rate_over_target": 0.9733974434667902,
+          "m_direct": 0.9802010093603071
+        },
+        {
+          "bins": [
+            9500,
+            10000
+          ],
+          "rate_per_point_per_time_unit": 0.43625067668636286,
+          "rate_over_target": 1.090626691715907,
+          "m_direct": 0.9838691049085659
+        },
+        {
+          "bins": [
+            10000,
+            10500
+          ],
+          "rate_per_point_per_time_unit": 0.40030933123462786,
+          "rate_over_target": 1.0007733280865696,
+          "m_direct": 0.9809104258443465
+        },
+        {
+          "bins": [
+            10500,
+            11000
+          ],
+          "rate_per_point_per_time_unit": 0.4344704044350152,
+          "rate_over_target": 1.086176011087538,
+          "m_direct": 0.982160114422668
+        },
+        {
+          "bins": [
+            11000,
+            11500
+          ],
+          "rate_per_point_per_time_unit": 0.41549203043480004,
+          "rate_over_target": 1.038730076087,
+          "m_direct": 0.9818303084199038
+        },
+        {
+          "bins": [
+            11500,
+            12000
+          ],
+          "rate_per_point_per_time_unit": 0.4098405057878333,
+          "rate_over_target": 1.0246012644695832,
+          "m_direct": 0.9796947034115357
+        },
+        {
+          "bins": [
+            12000,
+            12500
+          ],
+          "rate_per_point_per_time_unit": 0.02499099160382321,
+          "rate_over_target": 0.062477479009558023,
+          "m_direct": 0.6206317204301075
+        },
+        {
+          "bins": [
+            12500,
+            13000
+          ],
+          "rate_per_point_per_time_unit": 0.023135141756899513,
+          "rate_over_target": 0.05783785439224878,
+          "m_direct": 0.582940108892922
+        }
+      ],
+      "last_4000_preview_bins": {
+        "rate_over_target": 1.0022822557760225,
+        "m_direct": 0.9807820702475553,
+        "mean_firing_fraction": 0.047741875,
+        "per_point_rate_over_target": {
+          "q00": 0.934223056426523,
+          "q05": 0.9709621653871165,
+          "q50": 1.0024528302104825,
+          "q95": 1.0286950508966208,
+          "q100": 1.0601857157199868
+        },
+        "points_within_50pct_of_target": 1.0,
+        "input_points_rate_over_target": {
+          "q00": 0.934223056426523,
+          "q05": 0.965713721249889,
+          "q50": 1.0024528302104825,
+          "q95": 1.0339434950338484,
+          "q100": 1.0444403833083038
+        },
+        "points_firing_at_least_0.1_per_bin": 0
+      },
+      "theta_over_G_start": {
+        "q00": 0.3126517041768634,
+        "q05": 0.3444137613474196,
+        "q50": 0.6158673480496544,
+        "q95": 0.8995133510060167,
+        "q100": 0.9373131794938375
+      },
+      "theta_over_G_preview_end": {
+        "q00": 0.3313448924996537,
+        "q05": 0.4479902533679335,
+        "q50": 0.5224070801243227,
+        "q95": 0.5836620334355374,
+        "q100": 0.8337331680297079
+      },
+      "proposed_speed_driven_1000_bins_relative_move": {
+        "q00": -0.011837670400154487,
+        "q05": -0.011837670400142946,
+        "q50": -0.01183767040012973,
+        "q95": -0.008399346484459058,
+        "q100": 0.02349822830220405
+      },
+      "tail_relative_move": {
+        "q00": -0.023535210359794223,
+        "q05": -0.02353521035977868,
+        "q50": -0.023535210359759418,
+        "q95": -0.022587736685085145,
+        "q100": 0.042503863701734534
+      },
+      "tail_points_moving_more_than_5pct": 0,
+      "tail": {
+        "network_quiet_onset_bins": 0,
+        "class": "dies",
+        "tail_events": 1788,
+        "pacemakers": 2,
+        "largest_distinct_points_in_10_bins": 66
+      },
+      "bounds": {
+        "hits_preview_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "hits_driven_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "hits_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "proposed_phase_only": {
+          "points_at_floor": 0,
+          "points_at_ceiling": 0
+        }
+      },
+      "stage1_same_layout_A6_off": {
+        "folder": "2026-10-16T134327Z_fine1016_excitable_N2000_G1.6_s0",
+        "mean_firing_fraction": 0.011967506750675067,
+        "m_direct": 0.9185568969648892,
+        "tail_bins": 1000,
+        "pacemakers": 54,
+        "network_quiet_onset_bins": null,
+        "class": "holds (1,000-bin tail)"
+      }
+    },
+    "2.0": {
+      "seconds": 471.25645539999823,
+      "rate_series": [
+        {
+          "bins": [
+            0,
+            500
+          ],
+          "rate_per_point_per_time_unit": 0.5199486650315598,
+          "rate_over_target": 1.2998716625788993,
+          "m_direct": 0.9875801476169711
+        },
+        {
+          "bins": [
+            500,
+            1000
+          ],
+          "rate_per_point_per_time_unit": 0.40305531720722537,
+          "rate_over_target": 1.0076382930180634,
+          "m_direct": 0.979519553305415
+        },
+        {
+          "bins": [
+            1000,
+            1500
+          ],
+          "rate_per_point_per_time_unit": 0.4228986348012557,
+          "rate_over_target": 1.0572465870031393,
+          "m_direct": 0.9828633836378078
+        },
+        {
+          "bins": [
+            1500,
+            2000
+          ],
+          "rate_per_point_per_time_unit": 0.4462940993873617,
+          "rate_over_target": 1.1157352484684042,
+          "m_direct": 0.9830467015391563
+        },
+        {
+          "bins": [
+            2000,
+            2500
+          ],
+          "rate_per_point_per_time_unit": 0.4353773355819282,
+          "rate_over_target": 1.0884433389548205,
+          "m_direct": 0.9827373374995177
+        },
+        {
+          "bins": [
+            2500,
+            3000
+          ],
+          "rate_per_point_per_time_unit": 0.4216558032295602,
+          "rate_over_target": 1.0541395080739004,
+          "m_direct": 0.9831514379032901
+        },
+        {
+          "bins": [
+            3000,
+            3500
+          ],
+          "rate_per_point_per_time_unit": 0.4134766278861046,
+          "rate_over_target": 1.0336915697152615,
+          "m_direct": 0.9812949348064504
+        },
+        {
+          "bins": [
+            3500,
+            4000
+          ],
+          "rate_per_point_per_time_unit": 0.4231589576304622,
+          "rate_over_target": 1.0578973940761554,
+          "m_direct": 0.9824571848147486
+        },
+        {
+          "bins": [
+            4000,
+            4500
+          ],
+          "rate_per_point_per_time_unit": 0.3546436684854375,
+          "rate_over_target": 0.8866091712135937,
+          "m_direct": 0.9780024625876113
+        },
+        {
+          "bins": [
+            4500,
+            5000
+          ],
+          "rate_per_point_per_time_unit": 0.38119659706449965,
+          "rate_over_target": 0.952991492661249,
+          "m_direct": 0.9788077719522403
+        },
+        {
+          "bins": [
+            5000,
+            5500
+          ],
+          "rate_per_point_per_time_unit": 0.37374800514494616,
+          "rate_over_target": 0.9343700128623653,
+          "m_direct": 0.9801828925786955
+        },
+        {
+          "bins": [
+            5500,
+            6000
+          ],
+          "rate_per_point_per_time_unit": 0.4098153132559746,
+          "rate_over_target": 1.0245382831399363,
+          "m_direct": 0.9814351870824967
+        },
+        {
+          "bins": [
+            6000,
+            6500
+          ],
+          "rate_per_point_per_time_unit": 0.3574232445005132,
+          "rate_over_target": 0.893558111251283,
+          "m_direct": 0.978150036416606
+        },
+        {
+          "bins": [
+            6500,
+            7000
+          ],
+          "rate_per_point_per_time_unit": 0.42794553868361385,
+          "rate_over_target": 1.0698638467090344,
+          "m_direct": 0.9831439728419772
+        },
+        {
+          "bins": [
+            7000,
+            7500
+          ],
+          "rate_per_point_per_time_unit": 0.38712523956191197,
+          "rate_over_target": 0.9678130989047798,
+          "m_direct": 0.979349240780911
+        },
+        {
+          "bins": [
+            7500,
+            8000
+          ],
+          "rate_per_point_per_time_unit": 0.35189768251284,
+          "rate_over_target": 0.8797442062820999,
+          "m_direct": 0.9783558047965637
+        },
+        {
+          "bins": [
+            8000,
+            8500
+          ],
+          "rate_per_point_per_time_unit": 0.3335155317666138,
+          "rate_over_target": 0.8337888294165344,
+          "m_direct": 0.9759039178164971
+        },
+        {
+          "bins": [
+            8500,
+            9000
+          ],
+          "rate_per_point_per_time_unit": 0.3669460215430991,
+          "rate_over_target": 0.9173650538577477,
+          "m_direct": 0.9792205414559352
+        },
+        {
+          "bins": [
+            9000,
+            9500
+          ],
+          "rate_per_point_per_time_unit": 0.436729334791678,
+          "rate_over_target": 1.091823336979195,
+          "m_direct": 0.9831368854192705
+        },
+        {
+          "bins": [
+            9500,
+            10000
+          ],
+          "rate_per_point_per_time_unit": 0.4261904589641249,
+          "rate_over_target": 1.065476147410312,
+          "m_direct": 0.983015447667087
+        },
+        {
+          "bins": [
+            10000,
+            10500
+          ],
+          "rate_per_point_per_time_unit": 0.43568804347485207,
+          "rate_over_target": 1.08922010868713,
+          "m_direct": 0.9829616637434228
+        },
+        {
+          "bins": [
+            10500,
+            11000
+          ],
+          "rate_per_point_per_time_unit": 0.43005331384912443,
+          "rate_over_target": 1.075133284622811,
+          "m_direct": 0.982406467234242
+        },
+        {
+          "bins": [
+            11000,
+            11500
+          ],
+          "rate_per_point_per_time_unit": 0.4029965346328884,
+          "rate_over_target": 1.007491336582221,
+          "m_direct": 0.981391956657637
+        },
+        {
+          "bins": [
+            11500,
+            12000
+          ],
+          "rate_per_point_per_time_unit": 0.42378037341631,
+          "rate_over_target": 1.059450933540775,
+          "m_direct": 0.9804815218468246
+        },
+        {
+          "bins": [
+            12000,
+            12500
+          ],
+          "rate_per_point_per_time_unit": 0.013998650202813608,
+          "rate_over_target": 0.034996625507034015,
+          "m_direct": 0.3143371325734853
+        },
+        {
+          "bins": [
+            12500,
+            13000
+          ],
+          "rate_per_point_per_time_unit": 0.015216289242650423,
+          "rate_over_target": 0.038040723106626054,
+          "m_direct": 0.35871964679911694
+        }
+      ],
+      "last_4000_preview_bins": {
+        "rate_over_target": 1.0174686288870909,
+        "m_direct": 0.9812571894295398,
+        "mean_firing_fraction": 0.04846525,
+        "per_point_rate_over_target": {
+          "q00": 0.9552168329754336,
+          "q05": 0.9919559419360272,
+          "q50": 1.0181981626221654,
+          "q95": 1.0444403833083038,
+          "q100": 1.0706826039944422
+        },
+        "points_within_50pct_of_target": 1.0,
+        "input_points_rate_over_target": {
+          "q00": 0.9552168329754336,
+          "q05": 0.9762106095243441,
+          "q50": 1.0129497184849379,
+          "q95": 1.0444403833083038,
+          "q100": 1.0654341598572143
+        },
+        "points_firing_at_least_0.1_per_bin": 0
+      },
+      "theta_over_G_start": {
+        "q00": 0.2501213633414907,
+        "q05": 0.27553100907793565,
+        "q50": 0.49269387843972356,
+        "q95": 0.7196106808048135,
+        "q100": 0.7498505435950701
+      },
+      "theta_over_G_preview_end": {
+        "q00": 0.3437839293917128,
+        "q05": 0.4619653640708397,
+        "q50": 0.5358405523611727,
+        "q95": 0.5988121096196728,
+        "q100": 0.7670563734416345
+      },
+      "proposed_speed_driven_1000_bins_relative_move": {
+        "q00": -0.01183767040016992,
+        "q05": -0.01183767040014827,
+        "q50": -0.011837670400131173,
+        "q95": -0.009277493836882245,
+        "q100": 0.026787272374759086
+      },
+      "tail_relative_move": {
+        "q00": -0.02353521035980599,
+        "q05": -0.02353521035978412,
+        "q50": -0.023535210359761527,
+        "q95": -0.02277120514702593,
+        "q100": 0.0425326939635422
+      },
+      "tail_points_moving_more_than_5pct": 0,
+      "tail": {
+        "network_quiet_onset_bins": 0,
+        "class": "dies",
+        "tail_events": 2232,
+        "pacemakers": 2,
+        "largest_distinct_points_in_10_bins": 28
+      },
+      "bounds": {
+        "hits_preview_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "hits_driven_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "hits_end": {
+          "points_ever_at_floor": 0,
+          "points_ever_at_ceiling": 0,
+          "floor_steps": 0,
+          "ceiling_steps": 0
+        },
+        "proposed_phase_only": {
+          "points_at_floor": 0,
+          "points_at_ceiling": 0
+        }
+      },
+      "stage1_same_layout_A6_off": {
+        "folder": "2026-10-16T134332Z_fine1016_excitable_N2000_G2_s0",
+        "mean_firing_fraction": 0.15834158415841584,
+        "m_direct": 0.9984044867462689,
+        "tail_bins": 1000,
+        "pacemakers": 1760,
+        "network_quiet_onset_bins": null,
+        "class": "holds (1,000-bin tail)"
+      }
+    }
+  },
+  "same_state_from_every_start": [
+    {
+      "bin": 0,
+      "tau_theta_fast_elapsed": 0.0,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.2468600779315258,
+        "mean_ratio": 1.28,
+        "correlation": 1.0
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.47000362924573563,
+        "mean_ratio": 1.5999999999999999,
+        "correlation": 1.0
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.22314355131420976,
+        "mean_ratio": 1.2499999999999998,
+        "correlation": 0.9999999999999998
+      }
+    },
+    {
+      "bin": 1000,
+      "tau_theta_fast_elapsed": 0.4763316393647575,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.08333514085625629,
+        "mean_ratio": 1.034912891620633,
+        "correlation": 0.9096420045553815
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.08000700850529495,
+        "mean_ratio": 1.0530081884701707,
+        "correlation": 0.8690444208831267
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.03314556100085607,
+        "mean_ratio": 1.0174848501705311,
+        "correlation": 0.9465973322443355
+      }
+    },
+    {
+      "bin": 2000,
+      "tau_theta_fast_elapsed": 0.952663278729515,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.036849636309983766,
+        "mean_ratio": 1.0304925308983899,
+        "correlation": 0.9461979687996567
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.04999892619136106,
+        "mean_ratio": 1.0500326780345257,
+        "correlation": 0.9224794896336423
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.02685031273893234,
+        "mean_ratio": 1.0189619493108801,
+        "correlation": 0.9369386255243409
+      }
+    },
+    {
+      "bin": 3000,
+      "tau_theta_fast_elapsed": 1.4289949180942725,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.03667142792106067,
+        "mean_ratio": 1.0312810576762428,
+        "correlation": 0.9353978415061269
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.029991765810926812,
+        "mean_ratio": 1.0239878765627692,
+        "correlation": 0.9293019403872977
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.023144554450798674,
+        "mean_ratio": 0.9929280373578208,
+        "correlation": 0.9413052952225696
+      }
+    },
+    {
+      "bin": 4000,
+      "tau_theta_fast_elapsed": 1.90532655745903,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.0203762753032463,
+        "mean_ratio": 1.0007832870699376,
+        "correlation": 0.9349285729995386
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.02391902358166057,
+        "mean_ratio": 0.9873277520561857,
+        "correlation": 0.898165509178497
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.023243178622168174,
+        "mean_ratio": 0.9865549962838143,
+        "correlation": 0.9060411033304202
+      }
+    },
+    {
+      "bin": 5000,
+      "tau_theta_fast_elapsed": 2.3816581968237873,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.026685416821650907,
+        "mean_ratio": 0.9799351184189558,
+        "correlation": 0.9142145550261437
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.027634887892095356,
+        "mean_ratio": 1.0196689910240428,
+        "correlation": 0.8810296347933656
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.04121637861046884,
+        "mean_ratio": 1.0405474524366414,
+        "correlation": 0.9063861852313448
+      }
+    },
+    {
+      "bin": 6000,
+      "tau_theta_fast_elapsed": 2.857989836188545,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.046260363373627045,
+        "mean_ratio": 0.9558220907642346,
+        "correlation": 0.8943231294134416
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.02159772391678711,
+        "mean_ratio": 0.9890762883108832,
+        "correlation": 0.9041163366581626
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.03472681272262071,
+        "mean_ratio": 1.0347912000234898,
+        "correlation": 0.9353080972238739
+      }
+    },
+    {
+      "bin": 7000,
+      "tau_theta_fast_elapsed": 3.334321475553302,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.09988436965398795,
+        "mean_ratio": 0.9054601547820742,
+        "correlation": 0.9194792361286909
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.07409444472255294,
+        "mean_ratio": 0.9290756873496832,
+        "correlation": 0.8824904382508266
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.02822242750613696,
+        "mean_ratio": 1.026081249895853,
+        "correlation": 0.9309127027785365
+      }
+    },
+    {
+      "bin": 8000,
+      "tau_theta_fast_elapsed": 3.81065311491806,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.030739124868429044,
+        "mean_ratio": 0.9703673592231803,
+        "correlation": 0.9194088425266825
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.03055377987096697,
+        "mean_ratio": 0.9724909733802374,
+        "correlation": 0.921517682067686
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.020659387215006198,
+        "mean_ratio": 1.0021884641284278,
+        "correlation": 0.927276514509857
+      }
+    },
+    {
+      "bin": 9000,
+      "tau_theta_fast_elapsed": 4.286984754282817,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.03686759142083025,
+        "mean_ratio": 1.038079859375404,
+        "correlation": 0.9148692019659538
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.05000996647911117,
+        "mean_ratio": 1.0505554057626696,
+        "correlation": 0.9120160797332947
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.023138128921077358,
+        "mean_ratio": 1.012017906208846,
+        "correlation": 0.8937769665477792
+      }
+    },
+    {
+      "bin": 10000,
+      "tau_theta_fast_elapsed": 4.763316393647575,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.056862905694816626,
+        "mean_ratio": 1.0576085658945993,
+        "correlation": 0.885687332269158
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.05000905230706652,
+        "mean_ratio": 1.0493743382012355,
+        "correlation": 0.8984809278140404
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.02314426368053836,
+        "mean_ratio": 0.9922142955731466,
+        "correlation": 0.9172017810101241
+      }
+    },
+    {
+      "bin": 11000,
+      "tau_theta_fast_elapsed": 5.239648033012332,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.06686092700671717,
+        "mean_ratio": 1.0649398403925423,
+        "correlation": 0.9133839241285272
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.04000723359112594,
+        "mean_ratio": 1.0375746133855723,
+        "correlation": 0.8947106364047732
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.026853535408484668,
+        "mean_ratio": 0.9743034996259665,
+        "correlation": 0.933221241894695
+      }
+    },
+    {
+      "bin": 12000,
+      "tau_theta_fast_elapsed": 5.71597967237709,
+      "1.25_vs_1.6": {
+        "median_abs_log_ratio": 0.07344346728941364,
+        "mean_ratio": 1.0752679131720784,
+        "correlation": 0.911829697640699
+      },
+      "1.25_vs_2.0": {
+        "median_abs_log_ratio": 0.04614853843494468,
+        "mean_ratio": 1.046705540151327,
+        "correlation": 0.9226231032171258
+      },
+      "1.6_vs_2.0": {
+        "median_abs_log_ratio": 0.026854607921352937,
+        "mean_ratio": 0.9734369707578352,
+        "correlation": 0.9254695008432247
+      }
+    }
+  ]
+}

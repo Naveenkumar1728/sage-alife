@@ -1,0 +1,27 @@
+{
+ "fig1": {
+  "point": 124,
+  "chords": 5,
+  "contacts": 6,
+  "core": 3,
+  "run": "2026-10-20T133404Z_C3_excitable_G1.45_s1",
+  "long_threads": 313,
+  "threads": 6000
+ },
+ "fig2": {
+  "runs": 171,
+  "classes": {
+   "dies": 75,
+   "holds": 77,
+   "saturated": 3,
+   "slow_fade": 16
+  },
+  "early_stopped": 9
+ },
+ "fig3": {},
+ "fig4": {
+  "tail_class": "holds"
+ },
+ "fig5": {},
+ "fig6": {}
+}

@@ -1,0 +1,165 @@
+# Project Sage, Stage 1 -- baseline configuration.
+# Tracks CLAUDE.md v2 as amended by §13 (22 September 2026), §14 (2 October 2026),
+# §14.1 (3 October 2026), §14.2 (9 October 2026) and §15 (14 October 2026).
+#
+# Every value here traces to a section of CLAUDE.md, named in the comment beside
+# it. Nothing was invented. sage/config.py rejects any key that is not in its
+# schema, and any key belonging to a question that is still open, so a design
+# decision cannot be made by editing a .toml (§0, §1 rule 1).
+#
+# firing.G is deliberately absent: it is the primary swept parameter and every
+# declared run sets it explicitly (§6). A run folder cannot be created without it.
+
+[meta]
+name = "baseline"
+
+[arena]
+radius = 1.0                       # R = 1 (§4.1)
+wave_speed = 1.0                   # v0 = 1 (§4.1)
+
+[regions]
+input = [0.0, 0.0, 0.7]            # §4.2
+output_L = [-0.35, 0.0, -0.7]      # §4.2
+output_R = [0.35, 0.0, -0.7]       # §4.2
+n_interior = 6                     # §4.2
+interior_max_radius = 0.6          # interior centres drawn inside this radius (§4.2)
+centre_seed = 20260921             # fixed, independent of run seeds (§4.2)
+default_stiffness = 1.0            # s = 1.0 everywhere for the baseline (§4.2)
+heterogeneity_low = 0.5            # C4: interior-region stiffness uniform in [low, high] (§6)
+heterogeneity_high = 2.0           # C4; input and output regions stay at the default (§6)
+
+[points]
+n0 = 5000                          # §13 D3c: C1, C2 and C4 run at 5,000
+default_type = "excitatory"        # §13.1 hook; every point, value unused in Stage 1
+
+[topology]
+k_local = 3                        # §4.4
+m_near = 8                         # §4.4
+p_long = 0.05                      # §4.4
+min_degree = 3                     # abort if violated (§4.4)
+long_redraw_max = 100              # then fall back to the local rule and report (§4.4)
+
+[point_interior]
+model = "chord"                    # §4.5 chord model
+r_p_factor = 0.4                   # r_p = r_p_factor * d_nn (§4.5)
+rho_max = 0.8                      # chord offset disk radius, as a fraction of r_p (§4.5)
+core_size = 3                      # core of three -- whitelist item A4, a hard rule (§1a)
+s_min_factor = 0.1                 # s_min = s_min_factor * r_p; spacing floor, and the
+                                   # trim at each chord end (§14 E1, E2)
+delta_tolerance = 0.02             # calibrate delta to within 2% of target (§4.5)
+delta_target = "mean_threads_per_point"   # mean contacts per point == mean threads (§4.5)
+extra_contact_order = "gap_ascending"     # §13 D6
+
+[signal]
+alpha = 0.5                        # loss exp(-alpha * L), once on write (§4.9)
+dtype = "float64"                  # precision throughout (§6)
+collapse_tails = true              # §13 D2: tail + free end -> one reflecting stub
+spanning_tail_stiffness = "thread" # a tail spanning the crossing uses the thread's stiffness (§14 E6)
+rounding_warn_rel_error = 0.167    # §13 D4
+rounding_warn_fraction_thread = 0.02      # warn if >2% of thread pieces exceed it (§13 D4)
+rounding_warn_fraction_other = 0.25       # warn if >25% of internal/tail exceed it (§13 D4)
+dt_thread_ok_fraction = 0.98       # §13 D4: at least 98% of thread pieces within tolerance
+dt_internal_ok_fraction = 0.75     # §13 D4: at least 75% of internal pieces within tolerance
+dt_rule_min_saving = 1.2           # §13 D4: keep the old rule below this saving
+internal_delay_percentile = 0.10   # the old v2 §4.10 rule, kept for the D4 comparison
+internal_delay_dt_multiple = 3.0   # the old v2 §4.10 rule, kept for the D4 comparison
+
+[firing]
+mode = "excitable"                 # "excitable" | "linear" (§4.8)
+theta = 1.0                        # §4.8; the nominal threshold. Strike strength A = G * theta
+theta_spread_low = 0.5             # §15 D1: each point's own threshold theta_i is drawn once,
+theta_spread_high = 1.5            # uniform in [low, high] * theta, from the geometry stream
+tau_ref_multiple = 5.0             # tau_ref = 5 * median thread-class delay (§4.8, §13 D7)
+# G                                -> required per run; A = G * theta (§4.8, §6)
+
+[input]
+r_poke = 20.0                      # pokes per time unit (§4.11)
+region = "input"                   # pokes land uniformly among points of this region (§4.11)
+
+[calibration]
+reference_seed = 999               # reference geometry per N0 (§4.10)
+
+[recording]
+bin_width_rule = "median_thread_piece_delay"   # §4.12, §13 D7
+
+[measure]
+transient_fraction = 0.10          # discard the first 10% of bins (§5.1)
+surrogates = 20                    # circular-shift surrogates per run (§5.3)
+mr_max_lag_bins = 500              # lag limit = min(this, trial length // 2), both fits (§14.1, §14.2)
+mr_bootstrap_trials = 10           # trials for the interval; half-width uses t(0.975, 9) (§14.1, §14.2)
+mr_bootstrap_samples = 100         # bootstrap replicates for the interval (§5.1, §14.1, §14.2)
+# The next three belonged to §13 D3a, the rule that chose the run length from the
+# pilot. §14.2 replaced it: the run length is fixed (run.bins_after_transient).
+# Nothing reads them; they are kept so the retirement is visible.
+ci_half_width_target = 0.01        # retired (§13 D3a, replaced by §14.2)
+crossing_window = 0.2              # retired (§13 D3a, replaced by §14.2)
+candidate_run_lengths = [5000, 10000, 20000]   # retired (§13 D3a, replaced by §14.2)
+criterion5_power_samples = 100     # §14 F5: synthetic samples per power check
+criterion5_power_min = 0.80        # §14 F5: below this a run is UNDERPOWERED
+direct_ci_blocks = 10              # §15 D2: m_direct interval, block jackknife over this many
+                                   # contiguous blocks, t(0.975, k-1) (§15 N1, provisional)
+mr_validity_z = 2.0                # §15 D2: m-hat valid if the MR amplitude is > this many SE above 0
+m_disagreement_flag = 0.05         # §15 D2: flag a G where |m_direct - m-hat| exceeds this
+saturation_fraction_of_ceiling = 0.8   # §15 D3: saturated = firing fraction above this x the
+                                       # ceiling bin_steps / (n_ref + 1) (closes OQ-58)
+network_quiet_bins = 10            # §15.1 P2: a stretch of this many bins is network-quiet if
+network_quiet_fraction = 0.01      # at most this share of N0 distinct points fire within it
+pacemaker_min_tail_rate = 0.1      # §15.3 U1 (was §15.1 P3's 100 in 1,000 bins): a pacemaker fires
+                                   # at least this often per tail bin; descriptive only
+
+[layout]
+# §15.2 T2, T3: tests of the layout made before any run (sage/echo.py).
+fade_sample_points = 64            # points whose single-strike passive fade time is measured;
+fade_sample_seed = 20261018        # the median is the "dies quickly" limit (IC-16)
+
+[report]
+shortest_path_sources = 1000       # §4.4
+shortest_path_seed = 20260921      # fixed, so the reported number is reproducible (§4.4)
+null_realisations = 5              # degree-preserving randomisations (§4.4)
+null_swaps_per_thread = 10         # 10 x thread count swaps each (§4.4)
+
+[run]
+bins_after_transient = 20000       # Phase C run length, fixed (§6, §14.2)
+undriven_tail_bins = 2000          # §15.3 U3 (was 1,000 until 19 Oct 2026; the pilots ran with 1,000)
+pilot_bins_after_transient = 5000  # Phase A (§6)
+slow_drive_r_poke = 0.5            # C2 slow drive (§6)
+final_grid = [1.00, 1.15, 1.30, 1.35, 1.375, 1.3875, 1.40, 1.4125, 1.425, 1.4375, 1.45, 1.4625,
+              1.475, 1.4875, 1.50, 1.5125, 1.525, 1.55, 1.60, 1.65, 1.70, 1.80, 1.95]
+                                   # §15.3 U6: Grid B, 23 values (PREREGISTRATION.md §2.4)
+n_max = 10000                      # §15.3 U4 (OQ-48): the large size of C3
+snapshot_interval_minutes = 30.0   # §13 D1: snapshot at least this often
+max_parallel_cap = 3               # §13 D1: min(this, physical cores - 1)
+early_stop_after_bins = 2000       # §13 D3b: first checkpoint, after the transient
+early_stop_below = 0.5             # §15.2 T6 (was 0.85 under §15.1 N4): stop if the m_direct interval is entirely below
+early_stop_above = 1.05            # retired (§13 D3b, replaced by §15 N4); nothing reads it
+early_stop_saturation_bins = 2000  # §15 N4: or if the firing fraction over the last this many
+                                   # bins exceeds 0.8 x the ceiling
+
+[export]
+max_points = 20000                 # §8 viewer caps
+max_threads = 30000                # §8
+max_frames = 1000                  # §8
+
+[dashboard]
+refresh_seconds = 20.0             # §13.1: how often the page reloads itself
+regenerate_seconds = 120.0         # §13.1: how often the queue rewrites it
+
+[homeostasis]
+# Stage 2a, whitelist item A6 (self-steadying points), STAGE2_SPEC.md §2.
+# OFF: the substrate is exactly Stage 1, bit for bit. The rule's five numbers
+# (target_rate, tau_theta, tau_rate, floor, ceiling) are proposals awaiting
+# The author's approval; they are not set here, and the config refuses
+# enabled = true without them. Until A6 is approved only dev runs may switch it on.
+enabled = false
+
+[calming]
+# Stage 2a candidate B1 (calming points), STAGE2_SPEC.md §7. DEV-ONLY switch, not on
+# the whitelist. OFF: the substrate is exactly Stage 1, bit for bit. Its four numbers
+# (fraction, reach_amplitude, raise, duration_rest_periods) are proposals and are
+# not set here; the config refuses enabled = true without them.
+enabled = false
+
+[tiring]
+# Stage 2a candidate B2 (tired threads), STAGE2_SPEC.md §7. DEV-ONLY switch, as B1.
+# Numbers (use_fraction, recovery_rest_periods) are proposals, not set here.
+enabled = false

@@ -1,0 +1,24 @@
+{
+  "degree_histogram": {
+    "3": 453,
+    "4": 1375,
+    "5": 2249,
+    "6": 2382,
+    "7": 1758,
+    "8": 1061,
+    "9": 488,
+    "10": 169,
+    "11": 53,
+    "12": 11,
+    "13": 1
+  },
+  "clustering_coefficient": 0.2682060145410138,
+  "clustering_coefficient_null_mean": 0.0005408744588744584,
+  "clustering_coefficient_null_std": 0.0001541294241729871,
+  "mean_shortest_path": 7.922101210121012,
+  "mean_shortest_path_null_mean": 5.472278267826782,
+  "mean_shortest_path_null_std": 0.0022386513083148653,
+  "shortest_path_sources": 1000,
+  "null_realisations": 5,
+  "null_swaps_each": 300000
+}

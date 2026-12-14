@@ -1,0 +1,96 @@
+{
+ "what": "\u00a714 E11 queue speed. Report only.",
+ "n0": 5000,
+ "excitable": [
+  {
+   "ms_per_bin_block_median": 112.32499999459833,
+   "ms_per_bin_block_min": 85.88160001672804,
+   "ms_per_bin_block_max": 199.7136200312525,
+   "workers": 1,
+   "mode": "excitable",
+   "G": 2.0,
+   "scaled_gains": 0,
+   "ms_per_bin_each": [
+    123.64758733349542
+   ],
+   "ms_per_bin_mean": 123.64758733349542,
+   "ms_per_step_mean": 4.263709908051566,
+   "build_s_mean": 7.594194799894467,
+   "bin_steps": 29,
+   "dt": 0.003026021131182766,
+   "n_lines": 122044,
+   "buffer_mb": 13.626220703125,
+   "events_mean": 76806.0,
+   "bins_timed": 150
+  },
+  {
+   "ms_per_bin_block_median": 193.85769001673907,
+   "ms_per_bin_block_min": 135.62401998788118,
+   "ms_per_bin_block_max": 255.57178002782166,
+   "workers": 3,
+   "mode": "excitable",
+   "G": 2.0,
+   "scaled_gains": 0,
+   "ms_per_bin_each": [
+    192.1997966679434,
+    192.11726866662502,
+    195.35809400025755
+   ],
+   "ms_per_bin_mean": 193.22505311160864,
+   "ms_per_step_mean": 6.66293286591754,
+   "build_s_mean": 3.299326966749504,
+   "bin_steps": 29,
+   "dt": 0.003026021131182766,
+   "n_lines": 122044,
+   "buffer_mb": 13.626220703125,
+   "events_mean": 76806.0,
+   "bins_timed": 150,
+   "throughput_vs_one_worker": 1.7382596478617802
+  }
+ ],
+ "linear_scaled": [
+  {
+   "ms_per_bin_block_median": 202.5740999961272,
+   "ms_per_bin_block_min": 185.93409997411072,
+   "ms_per_bin_block_max": 265.49544003792107,
+   "workers": 1,
+   "mode": "linear",
+   "G": 1.0,
+   "scaled_gains": 0,
+   "ms_per_bin_each": [
+    206.69958866667002
+   ],
+   "ms_per_bin_mean": 206.69958866667002,
+   "ms_per_step_mean": 7.1275720229886215,
+   "build_s_mean": 6.126156699843705,
+   "bin_steps": 29,
+   "dt": 0.003026021131182766,
+   "n_lines": 122044,
+   "buffer_mb": 13.626220703125,
+   "events_mean": 254.0,
+   "bins_timed": 150
+  },
+  {
+   "ms_per_bin_block_median": 206.7607100121677,
+   "ms_per_bin_block_min": 202.30960003100336,
+   "ms_per_bin_block_max": 387.4819600023329,
+   "workers": 1,
+   "mode": "linear",
+   "G": 1.0,
+   "scaled_gains": 25,
+   "ms_per_bin_each": [
+    230.89421399869025
+   ],
+   "ms_per_bin_mean": 230.89421399869025,
+   "ms_per_step_mean": 7.961869448230698,
+   "build_s_mean": 6.180938899982721,
+   "bin_steps": 29,
+   "dt": 0.003026021131182766,
+   "n_lines": 122044,
+   "buffer_mb": 13.626220703125,
+   "events_mean": 21346.0,
+   "bins_timed": 150,
+   "cost_factor_vs_direct_linear": 1.0206670547524117
+  }
+ ]
+}

@@ -1,0 +1,52 @@
+{
+ "what": "\u00a714 E11 queue speed. Report only.",
+ "n0": 40000,
+ "excitable": [
+  {
+   "ms_per_bin_block_median": 3136.02773998864,
+   "ms_per_bin_block_min": 2892.515780031681,
+   "ms_per_bin_block_max": 4251.358499983326,
+   "workers": 1,
+   "mode": "excitable",
+   "G": 2.0,
+   "scaled_gains": 0,
+   "ms_per_bin_each": [
+    3353.98402500432
+   ],
+   "ms_per_bin_mean": 3353.98402500432,
+   "ms_per_step_mean": 119.78514375015428,
+   "build_s_mean": 83.47529489989392,
+   "bin_steps": 28,
+   "dt": 0.0015245766238823882,
+   "n_lines": 978348,
+   "buffer_mb": 137.78909301757812,
+   "events_mean": 20.0,
+   "bins_timed": 20
+  },
+  {
+   "ms_per_bin_block_median": 3781.9929299876094,
+   "ms_per_bin_block_min": 3268.1873000226915,
+   "ms_per_bin_block_max": 4773.188120033592,
+   "workers": 3,
+   "mode": "excitable",
+   "G": 2.0,
+   "scaled_gains": 0,
+   "ms_per_bin_each": [
+    3965.3017949895,
+    3938.964735006448,
+    3882.785420003347
+   ],
+   "ms_per_bin_mean": 3929.0173166664317,
+   "ms_per_step_mean": 140.32204702380113,
+   "build_s_mean": 90.37174076664571,
+   "bin_steps": 28,
+   "dt": 0.0015245766238823882,
+   "n_lines": 978348,
+   "buffer_mb": 137.78909301757812,
+   "events_mean": 20.0,
+   "bins_timed": 20,
+   "throughput_vs_one_worker": 2.4875993673517374
+  }
+ ],
+ "linear_scaled": []
+}

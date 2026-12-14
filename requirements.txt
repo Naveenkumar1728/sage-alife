@@ -1,0 +1,21 @@
+# Project Sage, Stage 1 dependencies (CLAUDE.md v2 §9).
+#
+# Exact pins, installed and verified on 21 September 2026 with Python 3.12.10
+# on Windows 11. Every run also records the resolved versions in its own
+# provenance.json (sage/provenance.py), because mrestimator and powerlaw
+# produce the numbers §7 is judged on.
+#
+# Numba/NumPy compatibility (CLAUDE.md v2 §9 requires this check): numba 0.67.0
+# requires numpy<2.6,>=1.22, satisfied by 2.4.1. Verified by compiling and
+# running both an njit and a parallel prange kernel. NUMBA_NUM_THREADS = 8.
+
+numpy==2.4.1
+scipy==1.18.1          # KD-tree spatial queries, sparse shortest paths
+numba==0.67.0          # per-step kernel
+llvmlite==0.49.0       # numba dependency, pinned because it is version-locked to numba
+mrestimator==0.2.0     # branching ratio, MR estimator (§5.1)
+powerlaw==2.0.0        # ML power-law fitting (§5.2)
+pytest==9.1.1          # tests (§9)
+
+# Pulled in by mrestimator (it plots); not used by the simulation itself.
+matplotlib==3.11.2

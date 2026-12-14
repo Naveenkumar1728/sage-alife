@@ -1,0 +1,9 @@
+{
+  "n0": 10000,
+  "calibration_seed": 999,
+  "fast_bins": 68,
+  "fade_bins_min": 65,
+  "fade_bins_max": 69,
+  "sample_points": 64,
+  "rule": "median single-strike passive fade to 1% energy, reference geometry (\u00a715.3 U2)"
+}

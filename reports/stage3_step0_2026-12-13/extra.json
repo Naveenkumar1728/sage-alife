@@ -1,0 +1,371 @@
+{
+ "101": {
+  "AB": {
+   "real": {
+    "n": 22868,
+    "rest": 0.20285989155151304,
+    "extra": 0.13315382711450574,
+    "added 1 rest": 0.08148113175431392,
+    "added 3 rests": 0.054802629392088714
+   },
+   "placebo": {
+    "n": 72829,
+    "rest": 0.27646953823339604,
+    "extra": -0.0008113959457548305,
+    "added 1 rest": 0.009605855747558895,
+    "added 3 rests": 0.007044474444868464
+   },
+   "poked pairs": {
+    "n": 268,
+    "pair extra": 0.21627907336978083,
+    "lone extra": 0.06059628898212181,
+    "pair added": 0.11289154060080776,
+    "lone added": 0.02437560867746491,
+    "extra: pair - 2 lone": 0.09508649540553721,
+    "se": 0.033273407803402995,
+    "added: pair - 2 lone": 0.06414032324587794,
+    "se added": 0.036871396537735725
+   }
+  },
+  "C": {
+   "struck, not calmed by nose": {
+    "points": 23,
+    "own firings": {
+     "far": 11.723913043478262,
+     "near - far": 1.1576086956521736
+    },
+    "nose strikes in": {
+     "far": 11.840217391304344,
+     "near - far": 14.16413043478261
+    },
+    "crowd strikes in": {
+     "far": 33.257608695652166,
+     "near - far": -0.3641304347826086
+    },
+    "calming in, nose": {
+     "far": 0.0,
+     "near - far": 0.0
+    },
+    "calming in, others": {
+     "far": 10.07391304347826,
+     "near - far": 0.540217391304348
+    }
+   },
+   "struck and calmed by nose": {
+    "points": 5,
+    "own firings": {
+     "far": 11.084999999999999,
+     "near - far": -2.1150000000000007
+    },
+    "nose strikes in": {
+     "far": 15.01,
+     "near - far": 19.6
+    },
+    "crowd strikes in": {
+     "far": 34.21,
+     "near - far": 0.6349999999999991
+    },
+    "calming in, nose": {
+     "far": 10.035,
+     "near - far": 12.685000000000002
+    },
+    "calming in, others": {
+     "far": 11.28,
+     "near - far": -0.4699999999999999
+    }
+   },
+   "only calmed by nose": {
+    "points": 13,
+    "own firings": {
+     "far": 9.661538461538461,
+     "near - far": -2.1923076923076925
+    },
+    "nose strikes in": {
+     "far": 0.0,
+     "near - far": 0.0
+    },
+    "crowd strikes in": {
+     "far": 30.85192307692308,
+     "near - far": -1.5384615384615379
+    },
+    "calming in, nose": {
+     "far": 13.501923076923076,
+     "near - far": 13.29423076923077
+    },
+    "calming in, others": {
+     "far": 13.680769230769233,
+     "near - far": -0.9038461538461535
+    }
+   },
+   "all 1-hop": {
+    "points": 41,
+    "own firings": {
+     "far": 10.99207317073171,
+     "near - far": -0.3036585365853659
+    },
+    "nose strikes in": {
+     "far": 8.472560975609756,
+     "near - far": 10.3359756097561
+    },
+    "crowd strikes in": {
+     "far": 32.610975609756096,
+     "near - far": -0.6146341463414633
+    },
+    "calming in, nose": {
+     "far": 5.504878048780488,
+     "near - far": 5.76219512195122
+    },
+    "calming in, others": {
+     "far": 11.364634146341462,
+     "near - far": -0.04085365853658519
+    }
+   }
+  }
+ },
+ "102": {
+  "AB": {
+   "real": {
+    "n": 21379,
+    "rest": 0.2082417325412788,
+    "extra": 0.11454480071738786,
+    "added 1 rest": 0.06256912035317659,
+    "added 3 rests": 0.04606494284385607
+   },
+   "placebo": {
+    "n": 96345,
+    "rest": 0.285007006071929,
+    "extra": -0.0011938897340538837,
+    "added 1 rest": 0.0026121729272688345,
+    "added 3 rests": -0.0021918692844684977
+   },
+   "poked pairs": {
+    "n": 204,
+    "pair extra": 0.22669091070338565,
+    "lone extra": 0.08480546691003069,
+    "pair added": 0.10915789747343654,
+    "lone added": 0.046116792806003254,
+    "extra: pair - 2 lone": 0.05707997688332428,
+    "se": 0.03369598916093515,
+    "added: pair - 2 lone": 0.016924311861430036,
+    "se added": 0.039840021307867866
+   }
+  },
+  "C": {
+   "struck, not calmed by nose": {
+    "points": 29,
+    "own firings": {
+     "far": 12.079310344827585,
+     "near - far": 0.960344827586207
+    },
+    "nose strikes in": {
+     "far": 13.492241379310347,
+     "near - far": 14.257758620689655
+    },
+    "crowd strikes in": {
+     "far": 36.490517241379315,
+     "near - far": 2.32844827586207
+    },
+    "calming in, nose": {
+     "far": 0.0,
+     "near - far": 0.0
+    },
+    "calming in, others": {
+     "far": 9.075862068965519,
+     "near - far": 0.3724137931034479
+    }
+   },
+   "struck and calmed by nose": {
+    "points": 5,
+    "own firings": {
+     "far": 11.415,
+     "near - far": -1.8350000000000002
+    },
+    "nose strikes in": {
+     "far": 9.54,
+     "near - far": 16.78
+    },
+    "crowd strikes in": {
+     "far": 14.675,
+     "near - far": 1.6599999999999995
+    },
+    "calming in, nose": {
+     "far": 10.31,
+     "near - far": 15.540000000000001
+    },
+    "calming in, others": {
+     "far": 8.004999999999999,
+     "near - far": -0.625
+    }
+   },
+   "only calmed by nose": {
+    "points": 2,
+    "own firings": {
+     "far": 12.9625,
+     "near - far": -3.9125000000000005
+    },
+    "nose strikes in": {
+     "far": 0.0,
+     "near - far": 0.0
+    },
+    "crowd strikes in": {
+     "far": 27.925,
+     "near - far": 5.362499999999999
+    },
+    "calming in, nose": {
+     "far": 9.8,
+     "near - far": 16.2
+    },
+    "calming in, others": {
+     "far": 5.65,
+     "near - far": -0.4500000000000002
+    }
+   },
+   "all 1-hop": {
+    "points": 36,
+    "own firings": {
+     "far": 12.03611111111111,
+     "near - far": 0.30138888888888876
+    },
+    "nose strikes in": {
+     "far": 12.193750000000001,
+     "near - far": 13.815972222222223
+    },
+    "crowd strikes in": {
+     "far": 32.984722222222224,
+     "near - far": 2.404166666666667
+    },
+    "calming in, nose": {
+     "far": 1.976388888888889,
+     "near - far": 3.0583333333333336
+    },
+    "calming in, others": {
+     "far": 8.736805555555556,
+     "near - far": 0.18819444444444416
+    }
+   }
+  }
+ },
+ "103": {
+  "AB": {
+   "real": {
+    "n": 24324,
+    "rest": 0.18339911198815984,
+    "extra": 0.12508382463380702,
+    "added 1 rest": 0.0648511640778249,
+    "added 3 rests": 0.05210148074476347
+   },
+   "placebo": {
+    "n": 96134,
+    "rest": 0.2627374290053467,
+    "extra": -0.0010082385362662712,
+    "added 1 rest": 0.0011483650378813649,
+    "added 3 rests": 0.00041319002767742656
+   },
+   "poked pairs": {
+    "n": 207,
+    "pair extra": 0.39726490277428045,
+    "lone extra": 0.12028636232549228,
+    "pair added": 0.1868553279785164,
+    "lone added": 0.05345545639362524,
+    "extra: pair - 2 lone": 0.1566921781232959,
+    "se": 0.04036821577846145,
+    "added: pair - 2 lone": 0.07994441519126591,
+    "se added": 0.04306642943312884
+   }
+  },
+  "C": {
+   "struck, not calmed by nose": {
+    "points": 31,
+    "own firings": {
+     "far": 11.573118279569893,
+     "near - far": 1.01505376344086
+    },
+    "nose strikes in": {
+     "far": 13.074193548387097,
+     "near - far": 14.6505376344086
+    },
+    "crowd strikes in": {
+     "far": 38.34193548387096,
+     "near - far": 1.1827956989247304
+    },
+    "calming in, nose": {
+     "far": 0.0,
+     "near - far": 0.0
+    },
+    "calming in, others": {
+     "far": 9.831182795698924,
+     "near - far": 0.8591397849462367
+    }
+   },
+   "struck and calmed by nose": {
+    "points": 7,
+    "own firings": {
+     "far": 11.0,
+     "near - far": -3.2904761904761903
+    },
+    "nose strikes in": {
+     "far": 12.071428571428571,
+     "near - far": 10.166666666666666
+    },
+    "crowd strikes in": {
+     "far": 34.93333333333333,
+     "near - far": -8.980952380952383
+    },
+    "calming in, nose": {
+     "far": 14.442857142857141,
+     "near - far": 9.414285714285715
+    },
+    "calming in, others": {
+     "far": 2.314285714285714,
+     "near - far": 0.01904761904761898
+    }
+   },
+   "only calmed by nose": {
+    "points": 6,
+    "own firings": {
+     "far": 8.672222222222222,
+     "near - far": -0.8333333333333335
+    },
+    "nose strikes in": {
+     "far": 0.0,
+     "near - far": 0.0
+    },
+    "crowd strikes in": {
+     "far": 40.711111111111116,
+     "near - far": -4.466666666666668
+    },
+    "calming in, nose": {
+     "far": 20.211111111111112,
+     "near - far": 10.566666666666668
+    },
+    "calming in, others": {
+     "far": 10.81111111111111,
+     "near - far": 0.061111111111110894
+    }
+   },
+   "all 1-hop": {
+    "points": 44,
+    "own firings": {
+     "far": 11.086363636363636,
+     "near - far": 0.07803030303030307
+    },
+    "nose strikes in": {
+     "far": 11.131818181818183,
+     "near - far": 11.939393939393938
+    },
+    "crowd strikes in": {
+     "far": 38.12272727272727,
+     "near - far": -1.2045454545454553
+    },
+    "calming in, nose": {
+     "far": 5.053787878787879,
+     "near - far": 2.938636363636364
+    },
+    "calming in, others": {
+     "far": 8.768939393939394,
+     "near - far": 0.6166666666666667
+    }
+   }
+  }
+ }
+}

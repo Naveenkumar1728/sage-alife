@@ -1,0 +1,545 @@
+{
+ "what": "Stage 2a, 5 Nov: raising the hold rate (OQ-102), 2,000 points, seed 0, G = 2.0, B2 base, A6 real speed (DEV ONLY; nothing counts; no number locked)",
+ "commit": "b183b5818280ce56db536e4f26500aa022a8b745",
+ "tail_bins": 2000,
+ "offsets": [
+  0,
+  100,
+  200,
+  300,
+  400,
+  500,
+  600,
+  700,
+  800,
+  900
+ ],
+ "checks": {
+  "base_stop1_tail_vs_30oct": {
+   "class": true,
+   "onset": true,
+   "tail_events": true
+  },
+  "B1_stop1_tail_vs_29oct": {
+   "class": true,
+   "onset": true,
+   "tail_events": true
+  }
+ },
+ "good_rate_needs_lifetime_bins": 98996.63290501822,
+ "settings": {
+  "t0.45": {
+   "numbers": {
+    "tiring.use_fraction": 0.5,
+    "tiring.recovery_rest_periods": 3.0,
+    "homeostasis.target_rate": 0.45,
+    "homeostasis.tau_theta": 10000.0,
+    "homeostasis.tau_rate": 25.0,
+    "homeostasis.floor": 0.25,
+    "homeostasis.ceiling": 4.0
+   },
+   "run": {
+    "run_folder": "~/sage\\runs\\stage2a_holdrate_2026-11-05\\a6_t0.45_G2.0",
+    "bins": 167950,
+    "target": 0.45,
+    "mean_firings_per_bin_settled": 104.54247097350402,
+    "rate_over_target_settled": 0.975440566883875,
+    "m_direct_settled": 0.9832669131197179,
+    "cv_of_100_bin_means": 0.03144673008806404,
+    "share_of_bins_in_rhythm_settled": 0.9986305448050015,
+    "mean_theta_over_G_end": 0.34662895170262176,
+    "points_at_floor_end": 0,
+    "saturation_settled": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.26508983711138523,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    }
+   },
+   "tail_class_counts": {
+    "dies": 0,
+    "slow_fade": 0,
+    "holds": 50
+   },
+   "onsets_of_tails_that_went_out": [],
+   "lifetime": {
+    "tails": 50,
+    "went_out": 0,
+    "exposure_bins": 100000.0,
+    "mean_lifetime_bins": null,
+    "interval_bins": [
+     27108.503068181686,
+     null
+    ],
+    "per_tail_hold_from_lifetime": null,
+    "per_tail_hold_interval": [
+     0.9288782635358024,
+     1.0
+    ],
+    "conf": 0.95,
+    "rule": "constant-risk (exponential) lifetime; exposure = sum of min(onset, tail length); exact chi-square interval; None = no upper bound (no deaths)"
+   },
+   "hold_share": {
+    "holds": 50,
+    "tails": 50,
+    "share": 1.0,
+    "interval": [
+     0.9288782635358024,
+     1.0
+    ],
+    "conf": 0.95
+   },
+   "held_tails_mean_per_bin": [
+    100.859,
+    106.884
+   ],
+   "held_tail_saturation_busiest": {
+    "ceiling": 0.19718309859154928,
+    "fraction_of_ceiling": 0.27102728571428575,
+    "threshold_fraction_of_ceiling": 0.8,
+    "saturated": false,
+    "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+   },
+   "guard_held_tails": {
+    "tails_checked": 50,
+    "share_of_points_firing_last_500_min": 0.9995,
+    "share_of_points_firing_last_500_median": 1.0,
+    "tails_below_half": 0,
+    "tails_with_a_silent_region": 0,
+    "driven_silent_region_tails": 0
+   }
+  },
+  "t0.50": {
+   "numbers": {
+    "tiring.use_fraction": 0.5,
+    "tiring.recovery_rest_periods": 3.0,
+    "homeostasis.target_rate": 0.5,
+    "homeostasis.tau_theta": 10000.0,
+    "homeostasis.tau_rate": 25.0,
+    "homeostasis.floor": 0.25,
+    "homeostasis.ceiling": 4.0
+   },
+   "run": {
+    "run_folder": "~/sage\\runs\\stage2a_holdrate_2026-11-05\\a6_t0.50_G2.0",
+    "bins": 167950,
+    "target": 0.5,
+    "mean_firings_per_bin_settled": 115.06579339089015,
+    "rate_over_target_settled": 0.966266221948586,
+    "m_direct_settled": 0.9853168644212509,
+    "cv_of_100_bin_means": 0.027365822235127353,
+    "share_of_bins_in_rhythm_settled": 1.0,
+    "mean_theta_over_G_end": 0.33209695328771305,
+    "points_at_floor_end": 0,
+    "saturation_settled": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.2917739760983286,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    }
+   },
+   "tail_class_counts": {
+    "dies": 0,
+    "slow_fade": 0,
+    "holds": 50
+   },
+   "onsets_of_tails_that_went_out": [],
+   "lifetime": {
+    "tails": 50,
+    "went_out": 0,
+    "exposure_bins": 100000.0,
+    "mean_lifetime_bins": null,
+    "interval_bins": [
+     27108.503068181686,
+     null
+    ],
+    "per_tail_hold_from_lifetime": null,
+    "per_tail_hold_interval": [
+     0.9288782635358024,
+     1.0
+    ],
+    "conf": 0.95,
+    "rule": "constant-risk (exponential) lifetime; exposure = sum of min(onset, tail length); exact chi-square interval; None = no upper bound (no deaths)"
+   },
+   "hold_share": {
+    "holds": 50,
+    "tails": 50,
+    "share": 1.0,
+    "interval": [
+     0.9288782635358024,
+     1.0
+    ],
+    "conf": 0.95
+   },
+   "held_tails_mean_per_bin": [
+    111.3725,
+    117.388
+   ],
+   "held_tail_saturation_busiest": {
+    "ceiling": 0.19718309859154928,
+    "fraction_of_ceiling": 0.2976624285714286,
+    "threshold_fraction_of_ceiling": 0.8,
+    "saturated": false,
+    "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+   },
+   "guard_held_tails": {
+    "tails_checked": 50,
+    "share_of_points_firing_last_500_min": 1.0,
+    "share_of_points_firing_last_500_median": 1.0,
+    "tails_below_half": 0,
+    "tails_with_a_silent_region": 0,
+    "driven_silent_region_tails": 0
+   }
+  },
+  "B1": {
+   "numbers": {
+    "calming.fraction": 0.2,
+    "calming.reach_amplitude": 0.1,
+    "calming.raise": 0.5,
+    "calming.duration_rest_periods": 1.0,
+    "calming.strike_excites": false,
+    "tiring.use_fraction": 0.5,
+    "tiring.recovery_rest_periods": 3.0,
+    "homeostasis.target_rate": 0.4,
+    "homeostasis.tau_theta": 10000.0,
+    "homeostasis.tau_rate": 25.0,
+    "homeostasis.floor": 0.25,
+    "homeostasis.ceiling": 4.0
+   },
+   "run": {
+    "run_folder": "~/sage\\runs\\stage2a_b1b2_2026-10-29\\a6_B1B2_G2.0",
+    "bins": 167950,
+    "target": 0.4,
+    "mean_firings_per_bin_settled": 86.04578743673713,
+    "rate_over_target_settled": 0.9032130172109601,
+    "m_direct_settled": 0.9783265139201143,
+    "cv_of_100_bin_means": 0.06447716191555058,
+    "share_of_bins_in_rhythm_settled": 0.9974516225066984,
+    "mean_theta_over_G_end": 0.26515949964144647,
+    "points_at_floor_end": 12,
+    "saturation_settled": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.21818753242886918,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    }
+   },
+   "tail_class_counts": {
+    "dies": 0,
+    "slow_fade": 0,
+    "holds": 50
+   },
+   "onsets_of_tails_that_went_out": [],
+   "lifetime": {
+    "tails": 50,
+    "went_out": 0,
+    "exposure_bins": 100000.0,
+    "mean_lifetime_bins": null,
+    "interval_bins": [
+     27108.503068181686,
+     null
+    ],
+    "per_tail_hold_from_lifetime": null,
+    "per_tail_hold_interval": [
+     0.9288782635358024,
+     1.0
+    ],
+    "conf": 0.95,
+    "rule": "constant-risk (exponential) lifetime; exposure = sum of min(onset, tail length); exact chi-square interval; None = no upper bound (no deaths)"
+   },
+   "hold_share": {
+    "holds": 50,
+    "tails": 50,
+    "share": 1.0,
+    "interval": [
+     0.9288782635358024,
+     1.0
+    ],
+    "conf": 0.95
+   },
+   "held_tails_mean_per_bin": [
+    79.672,
+    92.116
+   ],
+   "held_tail_saturation_busiest": {
+    "ceiling": 0.19718309859154928,
+    "fraction_of_ceiling": 0.23357985714285717,
+    "threshold_fraction_of_ceiling": 0.8,
+    "saturated": false,
+    "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+   },
+   "guard_held_tails": {
+    "tails_checked": 50,
+    "share_of_points_firing_last_500_min": 0.9915,
+    "share_of_points_firing_last_500_median": 0.993,
+    "tails_below_half": 0,
+    "tails_with_a_silent_region": 0,
+    "driven_silent_region_tails": 0
+   }
+  },
+  "B1_dur2": {
+   "numbers": {
+    "calming.fraction": 0.2,
+    "calming.reach_amplitude": 0.1,
+    "calming.raise": 0.5,
+    "calming.duration_rest_periods": 2.0,
+    "calming.strike_excites": false,
+    "tiring.use_fraction": 0.5,
+    "tiring.recovery_rest_periods": 3.0,
+    "homeostasis.target_rate": 0.4,
+    "homeostasis.tau_theta": 10000.0,
+    "homeostasis.tau_rate": 25.0,
+    "homeostasis.floor": 0.25,
+    "homeostasis.ceiling": 4.0
+   },
+   "run": {
+    "run_folder": "~/sage\\runs\\stage2a_holdrate_2026-11-05\\a6_B1_dur2_G2.0",
+    "bins": 167950,
+    "target": 0.4,
+    "mean_firings_per_bin_settled": 75.55108067877345,
+    "rate_over_target_settled": 0.7930512528994443,
+    "m_direct_settled": 0.9745955568389266,
+    "cv_of_100_bin_means": 0.0950834977116402,
+    "share_of_bins_in_rhythm_settled": 0.9595832092884787,
+    "mean_theta_over_G_end": 0.2187123398618963,
+    "points_at_floor_end": 53,
+    "saturation_settled": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.19157595457831839,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    }
+   },
+   "tail_class_counts": {
+    "dies": 0,
+    "slow_fade": 2,
+    "holds": 48
+   },
+   "onsets_of_tails_that_went_out": [
+    474,
+    1319
+   ],
+   "lifetime": {
+    "tails": 50,
+    "went_out": 2,
+    "exposure_bins": 97793.0,
+    "mean_lifetime_bins": 48896.5,
+    "interval_bins": [
+     13535.948472469863,
+     403754.14429983916
+    ],
+    "per_tail_hold_from_lifetime": 0.9599225036927317,
+    "per_tail_hold_interval": [
+     0.8626426956112213,
+     0.9950587388696646
+    ],
+    "conf": 0.95,
+    "rule": "constant-risk (exponential) lifetime; exposure = sum of min(onset, tail length); exact chi-square interval; None = no upper bound (no deaths)"
+   },
+   "hold_share": {
+    "holds": 48,
+    "tails": 50,
+    "share": 0.96,
+    "interval": [
+     0.8628623743960326,
+     0.9951185665738356
+    ],
+    "conf": 0.95
+   },
+   "held_tails_mean_per_bin": [
+    67.5145,
+    85.218
+   ],
+   "held_tail_saturation_busiest": {
+    "ceiling": 0.19718309859154928,
+    "fraction_of_ceiling": 0.21608850000000002,
+    "threshold_fraction_of_ceiling": 0.8,
+    "saturated": false,
+    "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+   },
+   "guard_held_tails": {
+    "tails_checked": 48,
+    "share_of_points_firing_last_500_min": 0.989,
+    "share_of_points_firing_last_500_median": 0.992,
+    "tails_below_half": 0,
+    "tails_with_a_silent_region": 0,
+    "driven_silent_region_tails": 0
+   }
+  },
+  "B1_raise1": {
+   "numbers": {
+    "calming.fraction": 0.2,
+    "calming.reach_amplitude": 0.1,
+    "calming.raise": 1.0,
+    "calming.duration_rest_periods": 1.0,
+    "calming.strike_excites": false,
+    "tiring.use_fraction": 0.5,
+    "tiring.recovery_rest_periods": 3.0,
+    "homeostasis.target_rate": 0.4,
+    "homeostasis.tau_theta": 10000.0,
+    "homeostasis.tau_rate": 25.0,
+    "homeostasis.floor": 0.25,
+    "homeostasis.ceiling": 4.0
+   },
+   "run": {
+    "run_folder": "~/sage\\runs\\stage2a_holdrate_2026-11-05\\a6_B1_raise1_G2.0",
+    "bins": 167950,
+    "target": 0.4,
+    "mean_firings_per_bin_settled": 77.39304554927061,
+    "rate_over_target_settled": 0.8123861523505247,
+    "m_direct_settled": 0.9753769802222807,
+    "cv_of_100_bin_means": 0.08592809450270514,
+    "share_of_bins_in_rhythm_settled": 0.9932003572491813,
+    "mean_theta_over_G_end": 0.22984338348163272,
+    "points_at_floor_end": 44,
+    "saturation_settled": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.1962466512142219,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    }
+   },
+   "tail_class_counts": {
+    "dies": 0,
+    "slow_fade": 0,
+    "holds": 50
+   },
+   "onsets_of_tails_that_went_out": [],
+   "lifetime": {
+    "tails": 50,
+    "went_out": 0,
+    "exposure_bins": 100000.0,
+    "mean_lifetime_bins": null,
+    "interval_bins": [
+     27108.503068181686,
+     null
+    ],
+    "per_tail_hold_from_lifetime": null,
+    "per_tail_hold_interval": [
+     0.9288782635358024,
+     1.0
+    ],
+    "conf": 0.95,
+    "rule": "constant-risk (exponential) lifetime; exposure = sum of min(onset, tail length); exact chi-square interval; None = no upper bound (no deaths)"
+   },
+   "hold_share": {
+    "holds": 50,
+    "tails": 50,
+    "share": 1.0,
+    "interval": [
+     0.9288782635358024,
+     1.0
+    ],
+    "conf": 0.95
+   },
+   "held_tails_mean_per_bin": [
+    69.38,
+    86.3845
+   ],
+   "held_tail_saturation_busiest": {
+    "ceiling": 0.19718309859154928,
+    "fraction_of_ceiling": 0.21904641071428574,
+    "threshold_fraction_of_ceiling": 0.8,
+    "saturated": false,
+    "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+   },
+   "guard_held_tails": {
+    "tails_checked": 50,
+    "share_of_points_firing_last_500_min": 0.99,
+    "share_of_points_firing_last_500_median": 0.992,
+    "tails_below_half": 0,
+    "tails_with_a_silent_region": 0,
+    "driven_silent_region_tails": 0
+   }
+  },
+  "t0.40": {
+   "numbers": {
+    "tiring.use_fraction": 0.5,
+    "tiring.recovery_rest_periods": 3.0,
+    "homeostasis.target_rate": 0.4,
+    "homeostasis.tau_theta": 10000.0,
+    "homeostasis.tau_rate": 25.0,
+    "homeostasis.floor": 0.25,
+    "homeostasis.ceiling": 4.0
+   },
+   "run": {
+    "run_folder": "~/sage\\runs\\stage2a_b1b2_2026-10-29\\a6_B2_G2.0",
+    "bins": 167950,
+    "target": 0.4,
+    "mean_firings_per_bin_settled": 93.86718666269724,
+    "rate_over_target_settled": 0.9853133710357748,
+    "m_direct_settled": 0.9806823903643731,
+    "cv_of_100_bin_means": 0.03490550975684694,
+    "share_of_bins_in_rhythm_settled": 0.9893420660910985,
+    "mean_theta_over_G_end": 0.3631122854857629,
+    "points_at_floor_end": 0,
+    "saturation_settled": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.23802036618041086,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    }
+   },
+   "tail_class_counts": {
+    "dies": 1,
+    "slow_fade": 1,
+    "holds": 48
+   },
+   "onsets_of_tails_that_went_out": [
+    22,
+    1393
+   ],
+   "lifetime": {
+    "tails": 50,
+    "went_out": 2,
+    "exposure_bins": 97415.0,
+    "mean_lifetime_bins": 48707.5,
+    "interval_bins": [
+     13483.627871582341,
+     402193.51044521417
+    ],
+    "per_tail_hold_from_lifetime": 0.9597701616074183,
+    "per_tail_hold_interval": [
+     0.8621482554656108,
+     0.9950396128978323
+    ],
+    "conf": 0.95,
+    "rule": "constant-risk (exponential) lifetime; exposure = sum of min(onset, tail length); exact chi-square interval; None = no upper bound (no deaths)"
+   },
+   "hold_share": {
+    "holds": 48,
+    "tails": 50,
+    "share": 0.96,
+    "interval": [
+     0.8628623743960326,
+     0.9951185665738356
+    ],
+    "conf": 0.95
+   },
+   "held_tails_mean_per_bin": [
+    89.8395,
+    94.6
+   ],
+   "held_tail_saturation_busiest": {
+    "ceiling": 0.19718309859154928,
+    "fraction_of_ceiling": 0.2398785714285714,
+    "threshold_fraction_of_ceiling": 0.8,
+    "saturated": false,
+    "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+   },
+   "guard_held_tails": {
+    "tails_checked": 24,
+    "share_of_points_firing_last_500_min": 1.0,
+    "share_of_points_firing_last_500_median": 1.0,
+    "tails_below_half": 0,
+    "tails_with_a_silent_region": 0,
+    "driven_silent_region_tails": 0
+   }
+  }
+ }
+}

@@ -1,0 +1,344 @@
+{
+ "101": {
+  "settle": {
+   "rate_over_target_last_half": 0.9796010612872043,
+   "theta_log_drift_per_tau_theta_last_half": 0.024829950546286728,
+   "p1a_pass": true,
+   "ignition_tau_theta": 0.4898086803628277,
+   "theta_mean_end": 0.49857944238491,
+   "meals": 5,
+   "vanished": 46,
+   "moves": 101,
+   "windows": 1000
+  },
+  "chance": {
+   "windows": 400,
+   "no_food_windows": 200,
+   "k2": {
+    "observed": 0.06,
+    "nominal": 0.04550026389635843,
+    "count": 12
+   },
+   "k3": {
+    "observed": 0.01,
+    "nominal": 0.0026997960632601918,
+    "count": 2
+   },
+   "k4": {
+    "observed": 0.0,
+    "nominal": 6.334248366623993e-05,
+    "count": 0
+   },
+   "fano_L_minus_R": 1.2933710659565456,
+   "mean_output_firing_per_window": 3350.44,
+   "meals": 0,
+   "vanished": 20,
+   "reach_rate": 0.0,
+   "moves_with_food": 0,
+   "moves_toward_food": 0
+  },
+  "smell": {
+   "d3": {
+    "windows": 40,
+    "smell_rate": 6.666666666666667,
+    "output_toward_mean": -4.95,
+    "output_toward_se": 10.899420709141921,
+    "output_z": -0.4541525767372364,
+    "input_toward_mean": 104.7,
+    "input_toward_se": 6.5421904902147565,
+    "moves_toward": 1,
+    "moves_away": 0
+   },
+   "d2": {
+    "windows": 30,
+    "smell_rate": 13.333333333333334,
+    "output_toward_mean": -8.966666666666667,
+    "output_toward_se": 9.484104467364999,
+    "output_z": -0.9454415751662325,
+    "input_toward_mean": 173.23333333333332,
+    "input_toward_se": 7.495544014721569,
+    "moves_toward": 0,
+    "moves_away": 0
+   },
+   "d1": {
+    "windows": 30,
+    "smell_rate": 20.0,
+    "output_toward_mean": -14.6,
+    "output_toward_se": 14.202444341991143,
+    "output_z": -1.0279920588622509,
+    "input_toward_mean": 246.96666666666667,
+    "input_toward_se": 6.231636624447632,
+    "moves_toward": 0,
+    "moves_away": 0
+   },
+   "none": {
+    "windows": 100,
+    "output_abs_L_minus_R_mean": 55.84
+   }
+  },
+  "nofood": {
+   "firing_cost": 4.485826886974815e-07,
+   "energy_start": 0.9900387728147835,
+   "energy_end": -1.1039714477013869,
+   "floor_reached_window": 96,
+   "rate_over_target_first50": 0.9963392411244923,
+   "rate_over_target_last50": 1.0019761086961765,
+   "rate_over_target_min": 0.9429904111677763,
+   "silent_windows": 0,
+   "hunger_pokes_last50_per_window": 501.2,
+   "signal_mean": -0.0015610422796344847,
+   "signal_mean_first50": -0.0049247578379966695,
+   "signal_mean_last50": 1.7193740693976222e-05,
+   "signal_sd": 0.003666645831010426,
+   "signal_mean_after_warmup": -0.00035070634537879425,
+   "signal_share_negative_after_warmup": 0.3357142857142857,
+   "signal_share_negative": 0.535
+  },
+  "populations": {
+   "input_L": 101,
+   "input_R": 101,
+   "output_L": 149,
+   "output_R": 149,
+   "body": 166,
+   "ear": 152,
+   "voice": 252,
+   "interior_0": 112,
+   "interior_1": 203,
+   "interior_2": 150,
+   "interior_3": 112,
+   "interior_4": 203,
+   "interior_5": 150
+  },
+  "seconds_settle": 6558.507661199954,
+  "inner_share_settle_last10blocks": 0.7574897823897376,
+  "inner_share_per_point_settle_last10blocks": 0.5002220892005971
+ },
+ "102": {
+  "settle": {
+   "rate_over_target_last_half": 0.9769788819063269,
+   "theta_log_drift_per_tau_theta_last_half": 0.02759304862350177,
+   "p1a_pass": true,
+   "ignition_tau_theta": 0.5322920863126648,
+   "theta_mean_end": 0.49938813319085157,
+   "meals": 3,
+   "vanished": 47,
+   "moves": 45,
+   "windows": 1000
+  },
+  "chance": {
+   "windows": 400,
+   "no_food_windows": 200,
+   "k2": {
+    "observed": 0.145,
+    "nominal": 0.04550026389635843,
+    "count": 29
+   },
+   "k3": {
+    "observed": 0.005,
+    "nominal": 0.0026997960632601918,
+    "count": 1
+   },
+   "k4": {
+    "observed": 0.0,
+    "nominal": 6.334248366623993e-05,
+    "count": 0
+   },
+   "fano_L_minus_R": 1.6384072071245184,
+   "mean_output_firing_per_window": 3927.8975,
+   "meals": 0,
+   "vanished": 20,
+   "reach_rate": 0.0,
+   "moves_with_food": 3,
+   "moves_toward_food": 2
+  },
+  "smell": {
+   "d3": {
+    "windows": 40,
+    "smell_rate": 6.666666666666667,
+    "output_toward_mean": 4.35,
+    "output_toward_se": 13.12828957554971,
+    "output_z": 0.3313455248657444,
+    "input_toward_mean": 98.475,
+    "input_toward_se": 5.100023567064703,
+    "moves_toward": 1,
+    "moves_away": 0
+   },
+   "d2": {
+    "windows": 30,
+    "smell_rate": 13.333333333333334,
+    "output_toward_mean": 7.7,
+    "output_toward_se": 13.197975288813735,
+    "output_z": 0.5834228229330238,
+    "input_toward_mean": 162.16666666666666,
+    "input_toward_se": 6.169461932486372,
+    "moves_toward": 1,
+    "moves_away": 0
+   },
+   "d1": {
+    "windows": 30,
+    "smell_rate": 20.0,
+    "output_toward_mean": 14.033333333333333,
+    "output_toward_se": 18.718635580823268,
+    "output_z": 0.7496985168999231,
+    "input_toward_mean": 230.56666666666666,
+    "input_toward_se": 5.9078524276181295,
+    "moves_toward": 1,
+    "moves_away": 2
+   },
+   "none": {
+    "windows": 100,
+    "output_abs_L_minus_R_mean": 69.2
+   }
+  },
+  "nofood": {
+   "firing_cost": 4.4857906523625036e-07,
+   "energy_start": 0.9900285359588638,
+   "energy_end": -1.1825398319652585,
+   "floor_reached_window": 91,
+   "rate_over_target_first50": 0.9955540456574161,
+   "rate_over_target_last50": 1.0047736454339142,
+   "rate_over_target_min": 0.8989287629303645,
+   "silent_windows": 0,
+   "hunger_pokes_last50_per_window": 499.42,
+   "signal_mean": -0.0016876401658280546,
+   "signal_mean_first50": -0.0058146056363364285,
+   "signal_mean_last50": -0.0006498618201991809,
+   "signal_sd": 0.004615195917366501,
+   "signal_mean_after_warmup": -0.00030087680936276214,
+   "signal_share_negative_after_warmup": 0.32857142857142857,
+   "signal_share_negative": 0.53
+  },
+  "populations": {
+   "input_L": 99,
+   "input_R": 99,
+   "output_L": 175,
+   "output_R": 175,
+   "body": 136,
+   "ear": 162,
+   "voice": 212,
+   "interior_0": 105,
+   "interior_1": 200,
+   "interior_2": 166,
+   "interior_3": 105,
+   "interior_4": 200,
+   "interior_5": 166
+  },
+  "seconds_settle": 6489.879559700028,
+  "inner_share_settle_last10blocks": 0.7285455981377236,
+  "inner_share_per_point_settle_last10blocks": 0.4992979334156411
+ },
+ "103": {
+  "settle": {
+   "rate_over_target_last_half": 0.9774744531790355,
+   "theta_log_drift_per_tau_theta_last_half": 0.027349273005636332,
+   "p1a_pass": true,
+   "ignition_tau_theta": 0.5247950146744583,
+   "theta_mean_end": 0.49796221718474726,
+   "meals": 4,
+   "vanished": 47,
+   "moves": 102,
+   "windows": 1000
+  },
+  "chance": {
+   "windows": 400,
+   "no_food_windows": 200,
+   "k2": {
+    "observed": 0.19,
+    "nominal": 0.04550026389635843,
+    "count": 38
+   },
+   "k3": {
+    "observed": 0.045,
+    "nominal": 0.0026997960632601918,
+    "count": 9
+   },
+   "k4": {
+    "observed": 0.005,
+    "nominal": 6.334248366623993e-05,
+    "count": 1
+   },
+   "fano_L_minus_R": 2.1436459208616605,
+   "mean_output_firing_per_window": 4191.54,
+   "meals": 0,
+   "vanished": 20,
+   "reach_rate": 0.0,
+   "moves_with_food": 5,
+   "moves_toward_food": 2
+  },
+  "smell": {
+   "d3": {
+    "windows": 40,
+    "smell_rate": 6.666666666666667,
+    "output_toward_mean": 11.6,
+    "output_toward_se": 13.607256736662091,
+    "output_z": 0.8524863037783412,
+    "input_toward_mean": 109.275,
+    "input_toward_se": 6.604484441921999,
+    "moves_toward": 0,
+    "moves_away": 0
+   },
+   "d2": {
+    "windows": 30,
+    "smell_rate": 13.333333333333334,
+    "output_toward_mean": -12.3,
+    "output_toward_se": 14.620812594364931,
+    "output_z": -0.8412665110515537,
+    "input_toward_mean": 183.73333333333332,
+    "input_toward_se": 7.484840362295119,
+    "moves_toward": 0,
+    "moves_away": 0
+   },
+   "d1": {
+    "windows": 30,
+    "smell_rate": 20.0,
+    "output_toward_mean": 4.233333333333333,
+    "output_toward_se": 15.13948049742133,
+    "output_z": 0.2796221002467282,
+    "input_toward_mean": 233.5,
+    "input_toward_se": 7.236362520544119,
+    "moves_toward": 0,
+    "moves_away": 0
+   },
+   "none": {
+    "windows": 100,
+    "output_abs_L_minus_R_mean": 65.34
+   }
+  },
+  "nofood": {
+   "firing_cost": 4.484809520845902e-07,
+   "energy_start": 0.9900997829827333,
+   "energy_end": -1.2438958709482777,
+   "floor_reached_window": 83,
+   "rate_over_target_first50": 0.9987570740519901,
+   "rate_over_target_last50": 1.0012602736440857,
+   "rate_over_target_min": 0.9465918173304709,
+   "silent_windows": 0,
+   "hunger_pokes_last50_per_window": 501.78,
+   "signal_mean": -0.0016248109068216668,
+   "signal_mean_first50": -0.006045812243013475,
+   "signal_mean_last50": 4.826159155033597e-05,
+   "signal_sd": 0.005389836927780091,
+   "signal_mean_after_warmup": -0.00015463160620572626,
+   "signal_share_negative_after_warmup": 0.05714285714285714,
+   "signal_share_negative": 0.335
+  },
+  "populations": {
+   "input_L": 114,
+   "input_R": 114,
+   "output_L": 187,
+   "output_R": 187,
+   "body": 176,
+   "ear": 148,
+   "voice": 210,
+   "interior_0": 103,
+   "interior_1": 176,
+   "interior_2": 153,
+   "interior_3": 103,
+   "interior_4": 176,
+   "interior_5": 153
+  },
+  "seconds_settle": 6598.997698299994,
+  "inner_share_settle_last10blocks": 0.6994769388971075,
+  "inner_share_per_point_settle_last10blocks": 0.5018743053231665
+ }
+}

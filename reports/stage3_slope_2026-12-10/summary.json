@@ -1,0 +1,888 @@
+{
+ "label": "1-hop response slope from saved runs (development, not counted)",
+ "ceiling_per_window": 42.02040816326531,
+ "conditions": {
+  "built, no calming, target 0.45, x1": {
+   "per_layout": [
+    {
+     "transfer_slope": 0.017908387518616734,
+     "window_slope": 0.0185750738760739,
+     "fire_per_window": 11.140942028985508,
+     "ceiling_share": 0.26513169471602227,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 14.96141304347826,
+     "extra_firing": 0.2679347826086957,
+     "input_per_window": 76.92536231884058,
+     "rate_per_point_tu": 0.4498216847162976,
+     "layout": 101
+    },
+    {
+     "transfer_slope": 0.011536845322229438,
+     "window_slope": 0.0208008445411957,
+     "fire_per_window": 11.159848484848485,
+     "ceiling_share": 0.2655816297996968,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 14.873295454545454,
+     "extra_firing": 0.17159090909090907,
+     "input_per_window": 76.38333333333334,
+     "rate_per_point_tu": 0.4497145376177437,
+     "layout": 102
+    },
+    {
+     "transfer_slope": 0.020864316332779284,
+     "window_slope": 0.02727652826571351,
+     "fire_per_window": 11.266346153846154,
+     "ceiling_share": 0.26811605708521685,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 14.655128205128205,
+     "extra_firing": 0.3057692307692308,
+     "input_per_window": 79.06538461538462,
+     "rate_per_point_tu": 0.4502742298327941,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": 0.01676984972454182,
+   "window_slope_mean": 0.02221748222766104,
+   "fire_per_window_mean": 11.189045555893381,
+   "ceiling_share_mean": 0.26627646053364534,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 14.829945567717308,
+   "extra_firing_mean": 0.2484316408229452,
+   "input_per_window_mean": 77.45802675585286,
+   "rate_per_point_tu_mean": 0.4499368173889451
+  },
+  "built, no calming, target 0.45, x5": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.00517638036809816,
+     "window_slope": -0.0014500455636076554,
+     "fire_per_window": 10.857971014492753,
+     "ceiling_share": 0.258397561782489,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 31.18260869565218,
+     "extra_firing": -0.16141304347826094,
+     "input_per_window": 84.91992753623188,
+     "rate_per_point_tu": 0.4510289982149904,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.014666235306804692,
+     "window_slope": -0.008177033314397668,
+     "fire_per_window": 11.002272727272727,
+     "ceiling_share": 0.2618316481963883,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 31.612500000000008,
+     "extra_firing": -0.46363636363636346,
+     "input_per_window": 84.47424242424242,
+     "rate_per_point_tu": 0.45140730381848393,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.006041368011468356,
+     "window_slope": -0.0007761721922992882,
+     "fire_per_window": 10.924038461538462,
+     "ceiling_share": 0.2599698322561363,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 31.301282051282048,
+     "extra_firing": -0.18910256410256399,
+     "input_per_window": 86.13878205128205,
+     "rate_per_point_tu": 0.45170636795597086,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.008627994562123736,
+   "window_slope_mean": -0.003467750356768204,
+   "fire_per_window_mean": 10.928094067767981,
+   "ceiling_share_mean": 0.2600663474116712,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 31.36546358231141,
+   "extra_firing_mean": -0.27138399040572947,
+   "input_per_window_mean": 85.17765067058545,
+   "rate_per_point_tu_mean": 0.45138088999648174
+  },
+  "built, a2 (unsettled), target 0.45, x1": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.031237009323594037,
+     "window_slope": -0.014782297545335147,
+     "fire_per_window": 7.397463768115942,
+     "ceiling_share": 0.17604454814846096,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 18.303260869565214,
+     "extra_firing": -0.5717391304347825,
+     "input_per_window": 56.88586956521739,
+     "rate_per_point_tu": 0.31647856849979217,
+     "layout": 101
+    },
+    {
+     "transfer_slope": 0.0015292725856248367,
+     "window_slope": -0.0004895378215720069,
+     "fire_per_window": 8.115530303030303,
+     "ceiling_share": 0.19313306694923982,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 19.691477272727273,
+     "extra_firing": 0.030113636363636342,
+     "input_per_window": 57.93219696969697,
+     "rate_per_point_tu": 0.3287396716153871,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.020668807859436984,
+     "window_slope": -0.010994214078043116,
+     "fire_per_window": 8.100961538461538,
+     "ceiling_share": 0.19278636007023572,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 16.96474358974359,
+     "extra_firing": -0.3506410256410255,
+     "input_per_window": 63.78621794871795,
+     "rate_per_point_tu": 0.3250821909269137,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.01679218153246873,
+   "window_slope_mean": -0.008755349814983424,
+   "fire_per_window_mean": 7.871318536535928,
+   "ceiling_share_mean": 0.18732132505597884,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 18.31982724401203,
+   "extra_firing_mean": -0.29742217323739056,
+   "input_per_window_mean": 59.53476149454409,
+   "rate_per_point_tu_mean": 0.32343347701403097
+  },
+  "built, a2 (unsettled), target 0.45, x5": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.05715760861312317,
+     "window_slope": -0.031701296552122255,
+     "fire_per_window": 6.468840579710145,
+     "ceiling_share": 0.15394521049334486,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 35.78967391304347,
+     "extra_firing": -2.0456521739130435,
+     "input_per_window": 63.54673913043478,
+     "rate_per_point_tu": 0.3116816955692031,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.028512836092966735,
+     "window_slope": -0.024149805725098884,
+     "fire_per_window": 7.710606060606061,
+     "ceiling_share": 0.1834966959541996,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 37.40340909090908,
+     "extra_firing": -1.0664772727272724,
+     "input_per_window": 65.9530303030303,
+     "rate_per_point_tu": 0.32993829751149445,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.04350619897187783,
+     "window_slope": -0.038476465907055196,
+     "fire_per_window": 7.413461538461538,
+     "ceiling_share": 0.17642526245003173,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 33.91794871794871,
+     "extra_firing": -1.4756410256410253,
+     "input_per_window": 69.88397435897436,
+     "rate_per_point_tu": 0.32653407360142106,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.04305888122598925,
+   "window_slope_mean": -0.03144252272809211,
+   "fire_per_window_mean": 7.197636059592582,
+   "ceiling_share_mean": 0.17128905629919208,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 35.70367724063376,
+   "extra_firing_mean": -1.5292568240937807,
+   "input_per_window_mean": 66.46124793081314,
+   "rate_per_point_tu_mean": 0.3227180222273729
+  },
+  "built, no calming, target 0.25, x1": {
+   "per_layout": [
+    {
+     "transfer_slope": 0.0060401196941150355,
+     "window_slope": 0.05701977214683444,
+     "fire_per_window": 6.758333333333334,
+     "ceiling_share": 0.16083454751497492,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 19.61521739130435,
+     "extra_firing": 0.11847826086956514,
+     "input_per_window": 52.404347826086955,
+     "rate_per_point_tu": 0.25860807833196664,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.0034564183292837324,
+     "window_slope": 0.023225562140885378,
+     "fire_per_window": 9.363636363636363,
+     "ceiling_share": 0.22283544527352198,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 16.602840909090908,
+     "extra_firing": -0.0573863636363636,
+     "input_per_window": 65.9435606060606,
+     "rate_per_point_tu": 0.32861225344413386,
+     "layout": 102
+    },
+    {
+     "transfer_slope": 0.00709884811143852,
+     "window_slope": 0.031212566140405015,
+     "fire_per_window": 6.851923076923077,
+     "ceiling_share": 0.1630617925056973,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 19.143589743589743,
+     "extra_firing": 0.1358974358974359,
+     "input_per_window": 53.076602564102565,
+     "rate_per_point_tu": 0.27446927130683413,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": 0.0032275164920899414,
+   "window_slope_mean": 0.03715263347604161,
+   "fire_per_window_mean": 7.657964257964257,
+   "ceiling_share_mean": 0.18224392843139806,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 18.453882681328334,
+   "extra_firing_mean": 0.06566311104354582,
+   "input_per_window_mean": 57.14150366541671,
+   "rate_per_point_tu_mean": 0.2872298676943115
+  },
+  "built, no calming, target 0.25, x5": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.0023912405084532437,
+     "window_slope": 0.05699634486882826,
+     "fire_per_window": 6.005797101449275,
+     "ceiling_share": 0.1429257202384723,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 38.86467391304347,
+     "extra_firing": -0.09293478260869559,
+     "input_per_window": 58.10072463768116,
+     "rate_per_point_tu": 0.2563295571084197,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.00904282804948479,
+     "window_slope": 0.08382962829979991,
+     "fire_per_window": 7.235984848484849,
+     "ceiling_share": 0.17220167925000368,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 37.38522727272726,
+     "extra_firing": -0.3380681818181819,
+     "input_per_window": 63.236363636363635,
+     "rate_per_point_tu": 0.2634146919078788,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.005728180690645602,
+     "window_slope": 0.05806347177173176,
+     "fire_per_window": 6.5599358974358974,
+     "ceiling_share": 0.15611309323669692,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 39.27948717948718,
+     "extra_firing": -0.22499999999999992,
+     "input_per_window": 60.04615384615385,
+     "rate_per_point_tu": 0.2785440201800934,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.005720749749527879,
+   "window_slope_mean": 0.06629648164678664,
+   "fire_per_window_mean": 6.600572615790007,
+   "ceiling_share_mean": 0.1570801642417243,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 38.509796121752636,
+   "extra_firing_mean": -0.21866765480895914,
+   "input_per_window_mean": 60.46108070673288,
+   "rate_per_point_tu_mean": 0.2660960897321306
+  },
+  "built, a2, target 0.25, x1": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.03169410348347247,
+     "window_slope": -0.016475484375395408,
+     "fire_per_window": 5.1626811594202895,
+     "ceiling_share": 0.12286128062729197,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 20.76576086956522,
+     "extra_firing": -0.6581521739130435,
+     "input_per_window": 44.51014492753623,
+     "rate_per_point_tu": 0.2003174241118267,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.015190630180167938,
+     "window_slope": -0.013829196945575417,
+     "fire_per_window": 6.844318181818182,
+     "ceiling_share": 0.16288081151485717,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 20.908522727272732,
+     "extra_firing": -0.31761363636363643,
+     "input_per_window": 50.888636363636365,
+     "rate_per_point_tu": 0.24131501049460674,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.012919649960222749,
+     "window_slope": 0.0077549474321360525,
+     "fire_per_window": 5.375,
+     "ceiling_share": 0.12791403593977657,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 20.144230769230774,
+     "extra_firing": -0.2602564102564102,
+     "input_per_window": 46.88333333333333,
+     "rate_per_point_tu": 0.2002847797869602,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.019934794541287718,
+   "window_slope_mean": -0.007516577962944924,
+   "fire_per_window_mean": 5.7939997804128245,
+   "ceiling_share_mean": 0.13788537602730858,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 20.606171455356243,
+   "extra_firing_mean": -0.4120074068443634,
+   "input_per_window_mean": 47.42737154150198,
+   "rate_per_point_tu_mean": 0.21397240479779786
+  },
+  "built, a2, target 0.25, x5": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.02413053267290017,
+     "window_slope": 0.018370578724274656,
+     "fire_per_window": 3.4605072463768116,
+     "ceiling_share": 0.08235301363402805,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 41.035869565217396,
+     "extra_firing": -0.9902173913043479,
+     "input_per_window": 46.38442028985507,
+     "rate_per_point_tu": 0.15322140397474693,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.024157881561013606,
+     "window_slope": 0.041932669937517555,
+     "fire_per_window": 5.438257575757576,
+     "ceiling_share": 0.12941943720841242,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 40.85340909090909,
+     "extra_firing": -0.9869318181818183,
+     "input_per_window": 53.102651515151514,
+     "rate_per_point_tu": 0.20686524385441007,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.01920385632094542,
+     "window_slope": 0.039556911846944015,
+     "fire_per_window": 3.5099358974358976,
+     "ceiling_share": 0.08352931470342835,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 41.22435897435898,
+     "extra_firing": -0.7916666666666667,
+     "input_per_window": 45.2775641025641,
+     "rate_per_point_tu": 0.14680653087778936,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.022497423518286402,
+   "window_slope_mean": 0.03328672016957874,
+   "fire_per_window_mean": 4.136233573190094,
+   "ceiling_share_mean": 0.09843392184862294,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 41.037879210161826,
+   "extra_firing_mean": -0.9229386253842776,
+   "input_per_window_mean": 48.2548786358569,
+   "rate_per_point_tu_mean": 0.16896439290231546
+  },
+  "built, no calming, target 0.15, x1": {
+   "per_layout": [
+    {
+     "transfer_slope": 0.0010506829439135418,
+     "window_slope": 0.05456125729731527,
+     "fire_per_window": 4.925724637681159,
+     "ceiling_share": 0.11722219875977503,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 21.725,
+     "extra_firing": 0.022826086956521698,
+     "input_per_window": 42.09963768115942,
+     "rate_per_point_tu": 0.2231157993815162,
+     "layout": 101
+    },
+    {
+     "transfer_slope": 0.003107092830765313,
+     "window_slope": 0.0841996334542868,
+     "fire_per_window": 4.871212121212121,
+     "ceiling_share": 0.11592491206381443,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 22.30965909090909,
+     "extra_firing": 0.06931818181818182,
+     "input_per_window": 40.4780303030303,
+     "rate_per_point_tu": 0.17130267430122287,
+     "layout": 102
+    },
+    {
+     "transfer_slope": 0.0037408186112552213,
+     "window_slope": 0.04185163899862976,
+     "fire_per_window": 3.7022435897435897,
+     "ceiling_share": 0.0881058455062826,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 23.476282051282055,
+     "extra_firing": 0.08782051282051281,
+     "input_per_window": 34.53397435897436,
+     "rate_per_point_tu": 0.12206476523580367,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": 0.002632864795311359,
+   "window_slope_mean": 0.06020417658341062,
+   "fire_per_window_mean": 4.499726782878957,
+   "ceiling_share_mean": 0.10708431877662401,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 22.50364704739705,
+   "extra_firing_mean": 0.05998826053173878,
+   "input_per_window_mean": 39.03721411438803,
+   "rate_per_point_tu_mean": 0.17216107963951424
+  },
+  "built, no calming, target 0.15, x5": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.0016277251579662417,
+     "window_slope": 0.0580565586434006,
+     "fire_per_window": 3.794202898550725,
+     "ceiling_share": 0.09029428947498082,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 42.403804347826075,
+     "extra_firing": -0.06902173913043481,
+     "input_per_window": 45.678260869565214,
+     "rate_per_point_tu": 0.18373068469073217,
+     "layout": 101
+    },
+    {
+     "transfer_slope": 0.004112853628536286,
+     "window_slope": 0.0692660393983176,
+     "fire_per_window": 3.511742424242424,
+     "ceiling_share": 0.08357230635642486,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 44.345454545454544,
+     "extra_firing": 0.18238636363636365,
+     "input_per_window": 41.657575757575756,
+     "rate_per_point_tu": 0.13239011253895025,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.0004619804524521052,
+     "window_slope": 0.054348032730812276,
+     "fire_per_window": 2.5641025641025643,
+     "ceiling_share": 0.06102041070472348,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 44.40192307692307,
+     "extra_firing": -0.020512820512820492,
+     "input_per_window": 37.39391025641026,
+     "rate_per_point_tu": 0.09576028417117503,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": 0.0006743826727059797,
+   "window_slope_mean": 0.06055687692417683,
+   "fire_per_window_mean": 3.2900159622985714,
+   "ceiling_share_mean": 0.07829566884537638,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 43.71706065673457,
+   "extra_firing_mean": 0.030950601331036113,
+   "input_per_window_mean": 41.576582294517074,
+   "rate_per_point_tu_mean": 0.13729369380028583
+  },
+  "built, a2, target 0.15, x1": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.025726775434154265,
+     "window_slope": 0.010827337322113951,
+     "fire_per_window": 3.686231884057971,
+     "ceiling_share": 0.08772479957204496,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 22.75163043478261,
+     "extra_firing": -0.5853260869565218,
+     "input_per_window": 36.027898550724636,
+     "rate_per_point_tu": 0.15563366162597284,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.006681044587181775,
+     "window_slope": 0.03067946123292026,
+     "fire_per_window": 3.7628787878787877,
+     "ceiling_share": 0.0895488395366977,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 24.237499999999997,
+     "extra_firing": -0.16193181818181823,
+     "input_per_window": 33.7719696969697,
+     "rate_per_point_tu": 0.13574694952583027,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.0029666579154633776,
+     "window_slope": 0.02530755085740922,
+     "fire_per_window": 2.3413461538461537,
+     "ceiling_share": 0.05571926252475062,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 24.416666666666668,
+     "extra_firing": -0.07243589743589747,
+     "input_per_window": 27.958333333333332,
+     "rate_per_point_tu": 0.08269992161771894,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.011791492645599805,
+   "window_slope_mean": 0.022271449804147813,
+   "fire_per_window_mean": 3.2634856085943045,
+   "ceiling_share_mean": 0.07766430054449776,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 23.80193236714976,
+   "extra_firing_mean": -0.27323126752474586,
+   "input_per_window_mean": 32.58606719367589,
+   "rate_per_point_tu_mean": 0.12469351092317403
+  },
+  "built, a2, target 0.15, x5": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.012874395523710665,
+     "window_slope": 0.021785289080044044,
+     "fire_per_window": 1.8746376811594203,
+     "ceiling_share": 0.04461255287849033,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 42.931521739130424,
+     "extra_firing": -0.5527173913043479,
+     "input_per_window": 36.93405797101449,
+     "rate_per_point_tu": 0.095864272141516,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.006031485110956566,
+     "window_slope": 0.03909601098682264,
+     "fire_per_window": 2.3079545454545456,
+     "ceiling_share": 0.0549246103580732,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 44.93465909090909,
+     "extra_firing": -0.27102272727272725,
+     "input_per_window": 35.59015151515152,
+     "rate_per_point_tu": 0.09152441975905837,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.002364816149963951,
+     "window_slope": 0.007359224314087058,
+     "fire_per_window": 0.37884615384615383,
+     "ceiling_share": 0.009015765681622894,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 44.455128205128204,
+     "extra_firing": -0.10512820512820513,
+     "input_per_window": 26.52852564102564,
+     "rate_per_point_tu": 0.02181378031000548,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.007090232261543727,
+   "window_slope_mean": 0.022746841460317913,
+   "fire_per_window_mean": 1.5204794601533733,
+   "ceiling_share_mean": 0.03618430963939547,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 44.10710301172258,
+   "extra_firing_mean": -0.30962277456842674,
+   "input_per_window_mean": 33.017578375730544,
+   "rate_per_point_tu_mean": 0.0697341574035266
+  },
+  "plain sum, no calming, x1": {
+   "per_layout": [
+    {
+     "transfer_slope": 0.008111392072509938,
+     "window_slope": 0.047927455406014355,
+     "fire_per_window": 10.977898550724637,
+     "ceiling_share": 0.2612515925136023,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 16.54945652173913,
+     "extra_firing": 0.13423913043478267,
+     "input_per_window": 77.59710144927536,
+     "rate_per_point_tu": 0.4420955101503063,
+     "layout": 101
+    },
+    {
+     "transfer_slope": 0.006768132534177384,
+     "window_slope": 0.05292499453718586,
+     "fire_per_window": 11.26969696969697,
+     "ceiling_share": 0.2681957996673878,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 16.873863636363634,
+     "extra_firing": 0.11420454545454542,
+     "input_per_window": 77.5155303030303,
+     "rate_per_point_tu": 0.44892738817136524,
+     "layout": 102
+    },
+    {
+     "transfer_slope": 0.028100850831316852,
+     "window_slope": 0.0644855593114726,
+     "fire_per_window": 11.36474358974359,
+     "ceiling_share": 0.2704577153460106,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 16.42435897435897,
+     "extra_firing": 0.4615384615384617,
+     "input_per_window": 79.75608974358974,
+     "rate_per_point_tu": 0.45457696245875023,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": 0.014326791812668058,
+   "window_slope_mean": 0.055112669751557604,
+   "fire_per_window_mean": 11.204113036721731,
+   "ceiling_share_mean": 0.26663503584233356,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 16.61589304415391,
+   "extra_firing_mean": 0.2366607124759299,
+   "input_per_window_mean": 78.28957383196514,
+   "rate_per_point_tu_mean": 0.4485332869268072
+  },
+  "plain sum, no calming, x5": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.002316396420417616,
+     "window_slope": 0.0642340292721565,
+     "fire_per_window": 10.456521739130435,
+     "ceiling_share": 0.24884388791519732,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 32.6125,
+     "extra_firing": -0.0755434782608695,
+     "input_per_window": 83.07210144927537,
+     "rate_per_point_tu": 0.43691664596664187,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.010663021189336975,
+     "window_slope": 0.00875683895923042,
+     "fire_per_window": 11.047348484848484,
+     "ceiling_share": 0.26290435928002703,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 33.25000000000001,
+     "extra_firing": -0.35454545454545444,
+     "input_per_window": 84.80265151515151,
+     "rate_per_point_tu": 0.4517577037894303,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.0002773155851358868,
+     "window_slope": 0.0178377698297717,
+     "fire_per_window": 11.123076923076923,
+     "ceiling_share": 0.2647065416370904,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 32.361538461538466,
+     "extra_firing": -0.008974358974359045,
+     "input_per_window": 86.84711538461538,
+     "rate_per_point_tu": 0.4589139189736794,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.004418911064963492,
+   "window_slope_mean": 0.030276212687052873,
+   "fire_per_window_mean": 10.875649049018614,
+   "ceiling_share_mean": 0.2588182629441049,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 32.74134615384616,
+   "extra_firing_mean": -0.14635443059356099,
+   "input_per_window_mean": 84.90728944968076,
+   "rate_per_point_tu_mean": 0.44919608957658386
+  },
+  "plain sum, a2 unsettled (near-silent), x1": {
+   "per_layout": [
+    {
+     "transfer_slope": 0.03902147461896426,
+     "window_slope": 0.06544678699034673,
+     "fire_per_window": 2.214492753623188,
+     "ceiling_share": 0.05270041035820117,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 25.459782608695654,
+     "extra_firing": 0.9934782608695653,
+     "input_per_window": 26.646014492753622,
+     "rate_per_point_tu": 0.06515833569427838,
+     "layout": 101
+    },
+    {
+     "transfer_slope": 0.04640816603057744,
+     "window_slope": 0.09347441620285173,
+     "fire_per_window": 3.29469696969697,
+     "ceiling_share": 0.07840706727302162,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 25.1596590909091,
+     "extra_firing": 1.1676136363636365,
+     "input_per_window": 29.58560606060606,
+     "rate_per_point_tu": 0.09559153407246983,
+     "layout": 102
+    },
+    {
+     "transfer_slope": 0.024988406034318136,
+     "window_slope": 0.07280909773577486,
+     "fire_per_window": 3.7974358974358973,
+     "ceiling_share": 0.09037122825369547,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 23.498076923076926,
+     "extra_firing": 0.5871794871794872,
+     "input_per_window": 35.503846153846155,
+     "rate_per_point_tu": 0.10452370583373191,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": 0.03680601556128661,
+   "window_slope_mean": 0.07724343364299112,
+   "fire_per_window_mean": 3.1022085402520183,
+   "ceiling_share_mean": 0.07382623529497274,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 24.70583954089389,
+   "extra_firing_mean": 0.9160904614708963,
+   "input_per_window_mean": 30.578488902401944,
+   "rate_per_point_tu_mean": 0.08842452520016005
+  },
+  "plain sum, a2 unsettled (near-silent), x5": {
+   "per_layout": [
+    {
+     "transfer_slope": 0.0016136640103274497,
+     "window_slope": 0.02183469015236658,
+     "fire_per_window": 1.4804347826086957,
+     "ceiling_share": 0.03523132799797284,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 43.78369565217391,
+     "extra_firing": 0.07065217391304347,
+     "input_per_window": 34.04601449275362,
+     "rate_per_point_tu": 0.05725630299110285,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -3.870368459077238e-05,
+     "window_slope": 0.048178024772156505,
+     "fire_per_window": 2.2988636363636363,
+     "ceiling_share": 0.05470826526557464,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 44.040909090909096,
+     "extra_firing": -0.0017045454545454258,
+     "input_per_window": 34.96931818181818,
+     "rate_per_point_tu": 0.0816484584441954,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.0063534143888838105,
+     "window_slope": 0.03016803522531197,
+     "fire_per_window": 2.5919871794871794,
+     "ceiling_share": 0.06168400767113734,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 42.073076923076925,
+     "extra_firing": -0.26730769230769236,
+     "input_per_window": 39.087820512820514,
+     "rate_per_point_tu": 0.08553471266741891,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.0015928180210490444,
+   "window_slope_mean": 0.03339358338327835,
+   "fire_per_window_mean": 2.1237618661531705,
+   "ceiling_share_mean": 0.0505412003115616,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 43.29922722205331,
+   "extra_firing_mean": -0.06612002128306477,
+   "input_per_window_mean": 36.03438439579744,
+   "rate_per_point_tu_mean": 0.07481315803423905
+  },
+  "plain sum, a2 settled, x1": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.02047644539614561,
+     "window_slope": 0.00944224539908741,
+     "fire_per_window": 10.830797101449276,
+     "ceiling_share": 0.25775087808208574,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 16.243478260869562,
+     "extra_firing": -0.3326086956521738,
+     "input_per_window": 75.86811594202898,
+     "rate_per_point_tu": 0.46407119578122236,
+     "layout": 101
+    },
+    {
+     "transfer_slope": 0.019863035928726753,
+     "window_slope": 0.02273791857523268,
+     "fire_per_window": 12.020454545454545,
+     "ceiling_share": 0.2860622985562276,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 17.506249999999998,
+     "extra_firing": 0.3477272727272727,
+     "input_per_window": 79.93939393939394,
+     "rate_per_point_tu": 0.46835550015927,
+     "layout": 102
+    },
+    {
+     "transfer_slope": 0.005893170609378922,
+     "window_slope": 0.056914268989502664,
+     "fire_per_window": 11.20673076923077,
+     "ceiling_share": 0.26669733253633204,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 15.337179487179487,
+     "extra_firing": 0.09038461538461544,
+     "input_per_window": 81.97467948717949,
+     "rate_per_point_tu": 0.4691063196312002,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": 0.0017599203806533553,
+   "window_slope_mean": 0.029698144321274253,
+   "fire_per_window_mean": 11.352660805378198,
+   "ceiling_share_mean": 0.2701701697248818,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 16.362302582683014,
+   "extra_firing_mean": 0.03516773081990478,
+   "input_per_window_mean": 79.26072978953412,
+   "rate_per_point_tu_mean": 0.46717767185723086
+  },
+  "plain sum, a2 settled, x5": {
+   "per_layout": [
+    {
+     "transfer_slope": -0.050324301188555624,
+     "window_slope": -0.028637745108493984,
+     "fire_per_window": 9.964492753623189,
+     "ceiling_share": 0.2371346017132279,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 33.0141304347826,
+     "extra_firing": -1.6614130434782606,
+     "input_per_window": 82.04239130434783,
+     "rate_per_point_tu": 0.4653040455663026,
+     "layout": 101
+    },
+    {
+     "transfer_slope": -0.021851677536475496,
+     "window_slope": -0.013711834436914372,
+     "fire_per_window": 11.59810606060606,
+     "ceiling_share": 0.2760112661338985,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 33.80227272727272,
+     "extra_firing": -0.7386363636363636,
+     "input_per_window": 86.36477272727272,
+     "rate_per_point_tu": 0.47279012638811435,
+     "layout": 102
+    },
+    {
+     "transfer_slope": -0.03857110651117988,
+     "window_slope": 0.007411095604578286,
+     "fire_per_window": 10.386538461538462,
+     "ceiling_share": 0.24717842866215864,
+     "share_near_ceiling": 0.0,
+     "extra_nose_input": 31.277564102564096,
+     "extra_firing": -1.2064102564102561,
+     "input_per_window": 86.67628205128206,
+     "rate_per_point_tu": 0.46891729845979563,
+     "layout": 103
+    }
+   ],
+   "transfer_slope_mean": -0.036915695078736994,
+   "window_slope_mean": -0.011646161313610024,
+   "fire_per_window_mean": 10.649712425255904,
+   "ceiling_share_mean": 0.25344143216976167,
+   "share_near_ceiling_mean": 0.0,
+   "extra_nose_input_mean": 32.69798908820648,
+   "extra_firing_mean": -1.2021532211749602,
+   "input_per_window_mean": 85.02781536096752,
+   "rate_per_point_tu_mean": 0.4690038234714042
+  }
+ }
+}

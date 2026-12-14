@@ -1,0 +1,495 @@
+{
+ "what": "Stage 2a, 30 Oct night: an extra look at the group question (OQ-89), from saved data.",
+ "rows": [
+  {
+   "source": "29oct_B2",
+   "stop": 2,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.03530741649863239,
+   "driven_vs_tail_q1_r": 0.34588143796435056,
+   "tail_q1_vs_q4_r": 0.6018929215273956,
+   "tail_share_from_busiest_25pct_before_stop": 0.26289277875916706,
+   "mean_driven_firings_per_point_in_200_bins": 9.791
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 2,
+   "tail": "ladder x1",
+   "driven_vs_driven_r": 0.03530741649863239,
+   "driven_vs_tail_q1_r": 0.22755682145091585,
+   "tail_q1_vs_q4_r": 0.4734541598202664,
+   "tail_share_from_busiest_25pct_before_stop": 0.26154727793696275,
+   "mean_driven_firings_per_point_in_200_bins": 9.791
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 2,
+   "tail": "ladder x1.05",
+   "driven_vs_driven_r": 0.03530741649863239,
+   "driven_vs_tail_q1_r": 0.3491610180672085,
+   "tail_q1_vs_q4_r": 0.05538574898187107,
+   "tail_share_from_busiest_25pct_before_stop": 0.26781047784967643,
+   "mean_driven_firings_per_point_in_200_bins": 9.791
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 2,
+   "tail": "ladder x1.1",
+   "driven_vs_driven_r": 0.03530741649863239,
+   "driven_vs_tail_q1_r": 0.33204130540796184,
+   "tail_q1_vs_q4_r": 0.3828046653606524,
+   "tail_share_from_busiest_25pct_before_stop": 0.26333013315523646,
+   "mean_driven_firings_per_point_in_200_bins": 9.791
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 2,
+   "tail": "ladder x1.2",
+   "driven_vs_driven_r": 0.03530741649863239,
+   "driven_vs_tail_q1_r": -0.15570658426651238,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.1520912547528517,
+   "mean_driven_firings_per_point_in_200_bins": 9.791
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 2,
+   "tail": "ladder x1.4",
+   "driven_vs_driven_r": 0.03530741649863239,
+   "driven_vs_tail_q1_r": -0.08534652172243727,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.13793103448275862,
+   "mean_driven_firings_per_point_in_200_bins": 9.791
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 3,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.07509196628516455,
+   "driven_vs_tail_q1_r": 0.25204339345332977,
+   "tail_q1_vs_q4_r": 0.49672764408859044,
+   "tail_share_from_busiest_25pct_before_stop": 0.25753906142735533,
+   "mean_driven_firings_per_point_in_200_bins": 9.174
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 3,
+   "tail": "ladder x1",
+   "driven_vs_driven_r": -0.07509196628516455,
+   "driven_vs_tail_q1_r": 0.2677136868719973,
+   "tail_q1_vs_q4_r": 0.49097919892762926,
+   "tail_share_from_busiest_25pct_before_stop": 0.25774398714943125,
+   "mean_driven_firings_per_point_in_200_bins": 9.174
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 3,
+   "tail": "ladder x1.05",
+   "driven_vs_driven_r": -0.07509196628516455,
+   "driven_vs_tail_q1_r": 0.16769740506697275,
+   "tail_q1_vs_q4_r": 0.5124950457514242,
+   "tail_share_from_busiest_25pct_before_stop": 0.25681292456803156,
+   "mean_driven_firings_per_point_in_200_bins": 9.174
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 3,
+   "tail": "ladder x1.1",
+   "driven_vs_driven_r": -0.07509196628516455,
+   "driven_vs_tail_q1_r": 0.1868821309245212,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.25789257892578926,
+   "mean_driven_firings_per_point_in_200_bins": 9.174
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 3,
+   "tail": "ladder x1.2",
+   "driven_vs_driven_r": -0.07509196628516455,
+   "driven_vs_tail_q1_r": -0.07881094130147977,
+   "tail_q1_vs_q4_r": 0.14912920447174682,
+   "tail_share_from_busiest_25pct_before_stop": 0.896,
+   "mean_driven_firings_per_point_in_200_bins": 9.174
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 3,
+   "tail": "ladder x1.4",
+   "driven_vs_driven_r": -0.07509196628516455,
+   "driven_vs_tail_q1_r": -0.05405705222285433,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.1,
+   "mean_driven_firings_per_point_in_200_bins": 9.174
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 4,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.07568174420027264,
+   "driven_vs_tail_q1_r": 0.11110027941284381,
+   "tail_q1_vs_q4_r": 0.40344874223836313,
+   "tail_share_from_busiest_25pct_before_stop": 0.2545774148114989,
+   "mean_driven_firings_per_point_in_200_bins": 9.5915
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 4,
+   "tail": "ladder x1",
+   "driven_vs_driven_r": -0.07568174420027264,
+   "driven_vs_tail_q1_r": 0.1296676334654652,
+   "tail_q1_vs_q4_r": 0.5018359884429926,
+   "tail_share_from_busiest_25pct_before_stop": 0.2542484971026198,
+   "mean_driven_firings_per_point_in_200_bins": 9.5915
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 4,
+   "tail": "ladder x1.05",
+   "driven_vs_driven_r": -0.07568174420027264,
+   "driven_vs_tail_q1_r": 0.013782470566254984,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.25053096239536915,
+   "mean_driven_firings_per_point_in_200_bins": 9.5915
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 4,
+   "tail": "ladder x1.1",
+   "driven_vs_driven_r": -0.07568174420027264,
+   "driven_vs_tail_q1_r": 0.09290003896418521,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.25433328678056577,
+   "mean_driven_firings_per_point_in_200_bins": 9.5915
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 4,
+   "tail": "ladder x1.2",
+   "driven_vs_driven_r": -0.07568174420027264,
+   "driven_vs_tail_q1_r": -0.12353959924205477,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.11594202898550725,
+   "mean_driven_firings_per_point_in_200_bins": 9.5915
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 4,
+   "tail": "ladder x1.4",
+   "driven_vs_driven_r": -0.07568174420027264,
+   "driven_vs_tail_q1_r": -0.05457983762586855,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.07692307692307693,
+   "mean_driven_firings_per_point_in_200_bins": 9.5915
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 5,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.0765723024940845,
+   "driven_vs_tail_q1_r": 0.007008869951553289,
+   "tail_q1_vs_q4_r": 0.46349856766894243,
+   "tail_share_from_busiest_25pct_before_stop": 0.25235837788194576,
+   "mean_driven_firings_per_point_in_200_bins": 9.4955
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 5,
+   "tail": "ladder x1",
+   "driven_vs_driven_r": -0.0765723024940845,
+   "driven_vs_tail_q1_r": 0.0875792608058182,
+   "tail_q1_vs_q4_r": 0.5241521204225218,
+   "tail_share_from_busiest_25pct_before_stop": 0.25336714266648874,
+   "mean_driven_firings_per_point_in_200_bins": 9.4955
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 5,
+   "tail": "ladder x1.05",
+   "driven_vs_driven_r": -0.0765723024940845,
+   "driven_vs_tail_q1_r": 0.04072776260269558,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.25185342781860137,
+   "mean_driven_firings_per_point_in_200_bins": 9.4955
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 5,
+   "tail": "ladder x1.1",
+   "driven_vs_driven_r": -0.0765723024940845,
+   "driven_vs_tail_q1_r": 0.05492324343911369,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.25180994444950366,
+   "mean_driven_firings_per_point_in_200_bins": 9.4955
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 5,
+   "tail": "ladder x1.2",
+   "driven_vs_driven_r": -0.0765723024940845,
+   "driven_vs_tail_q1_r": 0.029643100716577737,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.25072328303734365,
+   "mean_driven_firings_per_point_in_200_bins": 9.4955
+  },
+  {
+   "source": "29oct_B2",
+   "stop": 5,
+   "tail": "ladder x1.4",
+   "driven_vs_driven_r": -0.0765723024940845,
+   "driven_vs_tail_q1_r": -0.10183013114738254,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.075,
+   "mean_driven_firings_per_point_in_200_bins": 9.4955
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x0.5_G2.0",
+   "stop": 1,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.07711476229737534,
+   "driven_vs_tail_q1_r": 0.23337296586961565,
+   "tail_q1_vs_q4_r": 0.5174936868415081,
+   "tail_share_from_busiest_25pct_before_stop": 0.2600778915919761,
+   "mean_driven_firings_per_point_in_200_bins": 9.933
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x0.5_G2.0",
+   "stop": 2,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.04282169612364719,
+   "driven_vs_tail_q1_r": 0.12559460597881875,
+   "tail_q1_vs_q4_r": 0.4505085608637347,
+   "tail_share_from_busiest_25pct_before_stop": 0.2557399693288233,
+   "mean_driven_firings_per_point_in_200_bins": 9.5175
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x0.5_G2.0",
+   "stop": 3,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.020436576311624606,
+   "driven_vs_tail_q1_r": 0.0873834883142754,
+   "tail_q1_vs_q4_r": 0.37775889943445573,
+   "tail_share_from_busiest_25pct_before_stop": 0.25279418938695863,
+   "mean_driven_firings_per_point_in_200_bins": 9.409
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x0.5_G2.0",
+   "stop": 4,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.05588171255016657,
+   "driven_vs_tail_q1_r": -0.040484462920053275,
+   "tail_q1_vs_q4_r": 0.34843889835740854,
+   "tail_share_from_busiest_25pct_before_stop": 0.25127338121749243,
+   "mean_driven_firings_per_point_in_200_bins": 9.5875
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x0.5_G2.0",
+   "stop": 5,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.048835054822309584,
+   "driven_vs_tail_q1_r": 0.03162812835885523,
+   "tail_q1_vs_q4_r": 0.2741002425444644,
+   "tail_share_from_busiest_25pct_before_stop": 0.250156422574906,
+   "mean_driven_firings_per_point_in_200_bins": 9.487
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x2_G2.0",
+   "stop": 1,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.14986502282921124,
+   "driven_vs_tail_q1_r": 0.5662107466176338,
+   "tail_q1_vs_q4_r": 0.78257062713126,
+   "tail_share_from_busiest_25pct_before_stop": 0.2811245483741469,
+   "mean_driven_firings_per_point_in_200_bins": 7.8395
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x2_G2.0",
+   "stop": 2,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.1558712410662817,
+   "driven_vs_tail_q1_r": 0.491629222827949,
+   "tail_q1_vs_q4_r": 0.7225598826769227,
+   "tail_share_from_busiest_25pct_before_stop": 0.27103713524683176,
+   "mean_driven_firings_per_point_in_200_bins": 8.607
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x2_G2.0",
+   "stop": 3,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.10863321948387906,
+   "driven_vs_tail_q1_r": 0.3296739037110557,
+   "tail_q1_vs_q4_r": 0.622086992110912,
+   "tail_share_from_busiest_25pct_before_stop": 0.2632697018829071,
+   "mean_driven_firings_per_point_in_200_bins": 8.626
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x2_G2.0",
+   "stop": 4,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.007769797355452778,
+   "driven_vs_tail_q1_r": 0.293490073460451,
+   "tail_q1_vs_q4_r": 0.5912606054955715,
+   "tail_share_from_busiest_25pct_before_stop": 0.2605359099050015,
+   "mean_driven_firings_per_point_in_200_bins": 8.9885
+  },
+  {
+   "source": "a6_B2_recovery_rest_periods_x2_G2.0",
+   "stop": 5,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.1482567369595045,
+   "driven_vs_tail_q1_r": 0.2804380756834006,
+   "tail_q1_vs_q4_r": 0.4796605919865301,
+   "tail_share_from_busiest_25pct_before_stop": 0.2588876447258827,
+   "mean_driven_firings_per_point_in_200_bins": 9.331
+  },
+  {
+   "source": "a6_B2_target0.2_G2.0",
+   "stop": 1,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.003227960150719994,
+   "driven_vs_tail_q1_r": 0.00844720926742679,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.25502880824825636,
+   "mean_driven_firings_per_point_in_200_bins": 4.4015
+  },
+  {
+   "source": "a6_B2_target0.2_G2.0",
+   "stop": 2,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.08778631470816832,
+   "driven_vs_tail_q1_r": -0.14184450936366183,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.22041259500542887,
+   "mean_driven_firings_per_point_in_200_bins": 4.15
+  },
+  {
+   "source": "a6_B2_target0.2_G2.0",
+   "stop": 3,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.42334465268477833,
+   "driven_vs_tail_q1_r": 0.10612192276767576,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.25074047594729854,
+   "mean_driven_firings_per_point_in_200_bins": 4.9265
+  },
+  {
+   "source": "a6_B2_target0.2_G2.0",
+   "stop": 4,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.2525021260400022,
+   "driven_vs_tail_q1_r": -0.0007054403737570724,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.2450789628489977,
+   "mean_driven_firings_per_point_in_200_bins": 5.056
+  },
+  {
+   "source": "a6_B2_target0.2_G2.0",
+   "stop": 5,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.45357233749862125,
+   "driven_vs_tail_q1_r": -0.22182429027205264,
+   "tail_q1_vs_q4_r": 0.14785218211814785,
+   "tail_share_from_busiest_25pct_before_stop": 0.852994555353902,
+   "mean_driven_firings_per_point_in_200_bins": 5.0405
+  },
+  {
+   "source": "a6_B2_use_fraction_x0.5_G2.0",
+   "stop": 1,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.0693117047123127,
+   "driven_vs_tail_q1_r": 0.256244431657278,
+   "tail_q1_vs_q4_r": 0.5419363284617174,
+   "tail_share_from_busiest_25pct_before_stop": 0.2598069452109643,
+   "mean_driven_firings_per_point_in_200_bins": 9.742
+  },
+  {
+   "source": "a6_B2_use_fraction_x0.5_G2.0",
+   "stop": 2,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.07415417960889555,
+   "driven_vs_tail_q1_r": 0.15097052557439058,
+   "tail_q1_vs_q4_r": 0.5054897468054699,
+   "tail_share_from_busiest_25pct_before_stop": 0.25756546675722586,
+   "mean_driven_firings_per_point_in_200_bins": 9.5395
+  },
+  {
+   "source": "a6_B2_use_fraction_x0.5_G2.0",
+   "stop": 3,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.006646480119029942,
+   "driven_vs_tail_q1_r": 0.08696288159876382,
+   "tail_q1_vs_q4_r": 0.3457980573458435,
+   "tail_share_from_busiest_25pct_before_stop": 0.25225805044070165,
+   "mean_driven_firings_per_point_in_200_bins": 9.4045
+  },
+  {
+   "source": "a6_B2_use_fraction_x0.5_G2.0",
+   "stop": 4,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.04102323999417635,
+   "driven_vs_tail_q1_r": 0.10090864390742636,
+   "tail_q1_vs_q4_r": 0.3705476577772822,
+   "tail_share_from_busiest_25pct_before_stop": 0.2530003138290389,
+   "mean_driven_firings_per_point_in_200_bins": 9.612
+  },
+  {
+   "source": "a6_B2_use_fraction_x0.5_G2.0",
+   "stop": 5,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.08032805117704753,
+   "driven_vs_tail_q1_r": -0.034962647121516095,
+   "tail_q1_vs_q4_r": 0.2990764530666021,
+   "tail_share_from_busiest_25pct_before_stop": 0.2519103673390371,
+   "mean_driven_firings_per_point_in_200_bins": 9.3395
+  },
+  {
+   "source": "a6_B2_use_fraction_x2_G2.0",
+   "stop": 1,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.10158341942566396,
+   "driven_vs_tail_q1_r": 0.506748465664394,
+   "tail_q1_vs_q4_r": null,
+   "tail_share_from_busiest_25pct_before_stop": 0.2663824761482958,
+   "mean_driven_firings_per_point_in_200_bins": 9.0455
+  },
+  {
+   "source": "a6_B2_use_fraction_x2_G2.0",
+   "stop": 2,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.043495525567701296,
+   "driven_vs_tail_q1_r": 0.40895391131558667,
+   "tail_q1_vs_q4_r": 0.6104785310107481,
+   "tail_share_from_busiest_25pct_before_stop": 0.2616060089656894,
+   "mean_driven_firings_per_point_in_200_bins": 9.628
+  },
+  {
+   "source": "a6_B2_use_fraction_x2_G2.0",
+   "stop": 3,
+   "tail": "A6 on",
+   "driven_vs_driven_r": 0.07557377115760447,
+   "driven_vs_tail_q1_r": 0.2142392999576716,
+   "tail_q1_vs_q4_r": 0.27209824675795213,
+   "tail_share_from_busiest_25pct_before_stop": 0.25609914219616886,
+   "mean_driven_firings_per_point_in_200_bins": 8.65
+  },
+  {
+   "source": "a6_B2_use_fraction_x2_G2.0",
+   "stop": 4,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.3408954483280464,
+   "driven_vs_tail_q1_r": 0.18829349913997315,
+   "tail_q1_vs_q4_r": 0.06834140790327255,
+   "tail_share_from_busiest_25pct_before_stop": 0.2551173457188195,
+   "mean_driven_firings_per_point_in_200_bins": 9.402
+  },
+  {
+   "source": "a6_B2_use_fraction_x2_G2.0",
+   "stop": 5,
+   "tail": "A6 on",
+   "driven_vs_driven_r": -0.35438438352917545,
+   "driven_vs_tail_q1_r": 0.09144438129530132,
+   "tail_q1_vs_q4_r": 0.4931097234433121,
+   "tail_share_from_busiest_25pct_before_stop": 0.2525652997240379,
+   "mean_driven_firings_per_point_in_200_bins": 9.067
+  }
+ ]
+}

@@ -1,0 +1,168 @@
+{
+  "verdict": "FAIL",
+  "reasons": [
+    "criterion 4 fails for every seed"
+  ],
+  "summary": {
+    "1": "seeds_disagree",
+    "2": "not_evaluable",
+    "3": "not_evaluable",
+    "4": "fails",
+    "5": "not_evaluable",
+    "6": "holds"
+  },
+  "per_seed": {
+    "1": {
+      "1": {
+        "status": "fails",
+        "reason": "no grid G whose tail fades slowly",
+        "detail": {}
+      },
+      "2": {
+        "status": "not_evaluable",
+        "reason": "no window (criterion 1)",
+        "detail": {}
+      },
+      "3": {
+        "status": "not_evaluable",
+        "reason": "no window (criterion 1)",
+        "detail": {}
+      },
+      "4": {
+        "status": "fails",
+        "reason": "no window at N0 = [5000, 10000]",
+        "detail": {
+          "2000": "window [1.5, 1.5125, 1.525, 1.55]",
+          "5000": "no grid G whose tail fades slowly",
+          "10000": "no grid G whose tail fades slowly"
+        }
+      },
+      "5": {
+        "status": "not_evaluable",
+        "reason": "no window (criterion 1)",
+        "detail": {}
+      },
+      "6": {
+        "status": "holds",
+        "reason": "linear has no window (no grid G whose tail fades slowly)",
+        "detail": {}
+      }
+    },
+    "2": {
+      "1": {
+        "status": "holds",
+        "reason": "window [1.425, 1.4375, 1.45]",
+        "detail": {
+          "window": [
+            1.425,
+            1.4375,
+            1.45
+          ]
+        }
+      },
+      "2": {
+        "status": "holds",
+        "reason": "all 8 grid G below the window die, the lowest included",
+        "detail": {}
+      },
+      "3": {
+        "status": "holds",
+        "reason": "all 12 grid G above the window hold or are saturated",
+        "detail": {}
+      },
+      "4": {
+        "status": "fails",
+        "reason": "no window at N0 = [10000]",
+        "detail": {
+          "2000": "window [1.5, 1.5125, 1.525]",
+          "5000": "window [1.425, 1.4375, 1.45]",
+          "10000": "no grid G whose tail fades slowly"
+        }
+      },
+      "5": {
+        "status": "not_evaluable",
+        "reason": "avalanche fit not possible at G = [1.4625]",
+        "detail": {}
+      },
+      "6": {
+        "status": "holds",
+        "reason": "linear has no window (no grid G whose tail fades slowly)",
+        "detail": {}
+      }
+    },
+    "3": {
+      "1": {
+        "status": "fails",
+        "reason": "the slow-fade grid G are not one contiguous range: [1.4125, 1.4375]",
+        "detail": {}
+      },
+      "2": {
+        "status": "not_evaluable",
+        "reason": "no window (criterion 1)",
+        "detail": {}
+      },
+      "3": {
+        "status": "not_evaluable",
+        "reason": "no window (criterion 1)",
+        "detail": {}
+      },
+      "4": {
+        "status": "fails",
+        "reason": "no window at N0 = [5000, 10000]",
+        "detail": {
+          "2000": "window [1.4875, 1.5, 1.5125, 1.525]",
+          "5000": "the slow-fade grid G are not one contiguous range: [1.4125, 1.4375]",
+          "10000": "no grid G whose tail fades slowly"
+        }
+      },
+      "5": {
+        "status": "not_evaluable",
+        "reason": "no window (criterion 1)",
+        "detail": {}
+      },
+      "6": {
+        "status": "holds",
+        "reason": "linear has no window (no grid G whose tail fades slowly)",
+        "detail": {}
+      }
+    }
+  },
+  "grid": [
+    1.0,
+    1.15,
+    1.3,
+    1.35,
+    1.375,
+    1.3875,
+    1.4,
+    1.4125,
+    1.425,
+    1.4375,
+    1.45,
+    1.4625,
+    1.475,
+    1.4875,
+    1.5,
+    1.5125,
+    1.525,
+    1.55,
+    1.6,
+    1.65,
+    1.7,
+    1.8,
+    1.95
+  ],
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "precedence": [
+    "INVALID",
+    "FAIL",
+    "INCONCLUSIVE",
+    "PASS"
+  ],
+  "note": "the avalanche test cannot tell a power law from a lognormal (\u00a714 F5)",
+  "unfinished_runs": []
+}

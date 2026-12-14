@@ -1,0 +1,332 @@
+{
+ "label": "Stage 3 preliminary luck-fail, dev only, never counts",
+ "reps": 2000,
+ "alpha": 0.05,
+ "101": {
+  "learning_off_lifetimes": [
+   34.0,
+   34.0,
+   34.0,
+   267.0,
+   67.0,
+   34.0,
+   34.0,
+   400.0,
+   34.0,
+   34.0
+  ],
+  "learning_off_share": 0.3958333333333333,
+  "part1": {
+   "pairs10_rmin2": {
+    "learning_off_passes": 0.011,
+    "good_2x_fails": 0.3265,
+    "good_3x_fails": 0.3005
+   },
+   "pairs10_rmin1.5": {
+    "learning_off_passes": 0.024,
+    "good_2x_fails": 0.32799999999999996,
+    "good_3x_fails": 0.2975
+   },
+   "pairs20_rmin2": {
+    "learning_off_passes": 0.0025,
+    "good_2x_fails": 0.11550000000000005,
+    "good_3x_fails": 0.10399999999999998
+   },
+   "pairs20_rmin1.5": {
+    "learning_off_passes": 0.006,
+    "good_2x_fails": 0.09999999999999998,
+    "good_3x_fails": 0.09150000000000003
+   },
+   "pairs30_rmin2": {
+    "learning_off_passes": 0.0005,
+    "good_2x_fails": 0.03300000000000003,
+    "good_3x_fails": 0.02949999999999997
+   },
+   "pairs30_rmin1.5": {
+    "learning_off_passes": 0.0025,
+    "good_2x_fails": 0.03649999999999998,
+    "good_3x_fails": 0.01849999999999996
+   },
+   "pairs40_rmin2": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.010000000000000009,
+    "good_3x_fails": 0.008000000000000007
+   },
+   "pairs40_rmin1.5": {
+    "learning_off_passes": 0.0015,
+    "good_2x_fails": 0.016000000000000014,
+    "good_3x_fails": 0.007000000000000006
+   }
+  },
+  "part2": {
+   "pairs10": {
+    "episodes_per_life": 3,
+    "good_share": 0.5458333333333333,
+    "good_fails": 0.408,
+    "learning_off_passes": 0.0795
+   },
+   "pairs20": {
+    "episodes_per_life": 3,
+    "good_share": 0.5458333333333333,
+    "good_fails": 0.218,
+    "learning_off_passes": 0.0565
+   },
+   "pairs30": {
+    "episodes_per_life": 3,
+    "good_share": 0.5458333333333333,
+    "good_fails": 0.113,
+    "learning_off_passes": 0.0505
+   },
+   "pairs40": {
+    "episodes_per_life": 3,
+    "good_share": 0.5458333333333333,
+    "good_fails": 0.0595,
+    "learning_off_passes": 0.053
+   }
+  },
+  "part3": {
+   "pairs10": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.59375,
+    "good_fails": 0.694,
+    "learning_off_passes": 0.0305
+   },
+   "pairs20": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.59375,
+    "good_fails": 0.4925,
+    "learning_off_passes": 0.029
+   },
+   "pairs30": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.59375,
+    "good_fails": 0.4895,
+    "learning_off_passes": 0.0165
+   },
+   "pairs40": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.59375,
+    "good_fails": 0.47,
+    "learning_off_passes": 0.0085
+   }
+  }
+ },
+ "102": {
+  "learning_off_lifetimes": [
+   34.0,
+   34.0,
+   34.0,
+   34.0,
+   34.0,
+   34.0,
+   34.0,
+   34.0,
+   34.0,
+   34.0
+  ],
+  "learning_off_share": 0.0,
+  "part1": {
+   "pairs10_rmin2": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.0,
+    "good_3x_fails": 0.0
+   },
+   "pairs10_rmin1.5": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.0,
+    "good_3x_fails": 0.0
+   },
+   "pairs20_rmin2": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.0,
+    "good_3x_fails": 0.0
+   },
+   "pairs20_rmin1.5": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.0,
+    "good_3x_fails": 0.0
+   },
+   "pairs30_rmin2": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.0,
+    "good_3x_fails": 0.0
+   },
+   "pairs30_rmin1.5": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.0,
+    "good_3x_fails": 0.0
+   },
+   "pairs40_rmin2": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.0,
+    "good_3x_fails": 0.0
+   },
+   "pairs40_rmin1.5": {
+    "learning_off_passes": 0.0,
+    "good_2x_fails": 0.0,
+    "good_3x_fails": 0.0
+   }
+  },
+  "part2": {
+   "pairs10": {
+    "episodes_per_life": 3,
+    "good_share": 0.15,
+    "good_fails": 0.1975,
+    "learning_off_passes": 0.0
+   },
+   "pairs20": {
+    "episodes_per_life": 3,
+    "good_share": 0.15,
+    "good_fails": 0.009,
+    "learning_off_passes": 0.0
+   },
+   "pairs30": {
+    "episodes_per_life": 3,
+    "good_share": 0.15,
+    "good_fails": 0.0,
+    "learning_off_passes": 0.0
+   },
+   "pairs40": {
+    "episodes_per_life": 3,
+    "good_share": 0.15,
+    "good_fails": 0.0,
+    "learning_off_passes": 0.0
+   }
+  },
+  "part3": {
+   "pairs10": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.16999999999999998,
+    "good_fails": 0.692,
+    "learning_off_passes": 0.0
+   },
+   "pairs20": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.16999999999999998,
+    "good_fails": 0.0915,
+    "learning_off_passes": 0.0295
+   },
+   "pairs30": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.16999999999999998,
+    "good_fails": 0.017,
+    "learning_off_passes": 0.0475
+   },
+   "pairs40": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.16999999999999998,
+    "good_fails": 0.0025,
+    "learning_off_passes": 0.0455
+   }
+  }
+ },
+ "103": {
+  "learning_off_lifetimes": [
+   101.0,
+   34.0,
+   167.0,
+   67.0,
+   67.0,
+   34.0,
+   34.0,
+   34.0,
+   167.0,
+   366.0
+  ],
+  "learning_off_share": 0.41509433962264153,
+  "part1": {
+   "pairs10_rmin2": {
+    "learning_off_passes": 0.042,
+    "good_2x_fails": 0.5680000000000001,
+    "good_3x_fails": 0.26649999999999996
+   },
+   "pairs10_rmin1.5": {
+    "learning_off_passes": 0.0475,
+    "good_2x_fails": 0.51,
+    "good_3x_fails": 0.14300000000000002
+   },
+   "pairs20_rmin2": {
+    "learning_off_passes": 0.0255,
+    "good_2x_fails": 0.40249999999999997,
+    "good_3x_fails": 0.20999999999999996
+   },
+   "pairs20_rmin1.5": {
+    "learning_off_passes": 0.046,
+    "good_2x_fails": 0.3335,
+    "good_3x_fails": 0.05400000000000005
+   },
+   "pairs30_rmin2": {
+    "learning_off_passes": 0.014,
+    "good_2x_fails": 0.32199999999999995,
+    "good_3x_fails": 0.15400000000000003
+   },
+   "pairs30_rmin1.5": {
+    "learning_off_passes": 0.0425,
+    "good_2x_fails": 0.20950000000000002,
+    "good_3x_fails": 0.020499999999999963
+   },
+   "pairs40_rmin2": {
+    "learning_off_passes": 0.009,
+    "good_2x_fails": 0.25049999999999994,
+    "good_3x_fails": 0.127
+   },
+   "pairs40_rmin1.5": {
+    "learning_off_passes": 0.033,
+    "good_2x_fails": 0.16300000000000003,
+    "good_3x_fails": 0.008000000000000007
+   }
+  },
+  "part2": {
+   "pairs10": {
+    "episodes_per_life": 7,
+    "good_share": 0.5650943396226416,
+    "good_fails": 0.2025,
+    "learning_off_passes": 0.0545
+   },
+   "pairs20": {
+    "episodes_per_life": 7,
+    "good_share": 0.5650943396226416,
+    "good_fails": 0.038,
+    "learning_off_passes": 0.056
+   },
+   "pairs30": {
+    "episodes_per_life": 7,
+    "good_share": 0.5650943396226416,
+    "good_fails": 0.005,
+    "learning_off_passes": 0.0635
+   },
+   "pairs40": {
+    "episodes_per_life": 7,
+    "good_share": 0.5650943396226416,
+    "good_fails": 0.0005,
+    "learning_off_passes": 0.055
+   }
+  },
+  "part3": {
+   "pairs10": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.6226415094339623,
+    "good_fails": 0.6575,
+    "learning_off_passes": 0.026
+   },
+   "pairs20": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.6226415094339623,
+    "good_fails": 0.498,
+    "learning_off_passes": 0.026
+   },
+   "pairs30": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.6226415094339623,
+    "good_fails": 0.526,
+    "learning_off_passes": 0.0155
+   },
+   "pairs40": {
+    "episodes_per_third": 3,
+    "good_late_share": 0.6226415094339623,
+    "good_fails": 0.509,
+    "learning_off_passes": 0.0045
+   }
+  }
+ }
+}

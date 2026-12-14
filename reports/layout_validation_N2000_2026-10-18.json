@@ -1,0 +1,1031 @@
+{
+ "what": "\u00a715.2 T2 validation and T3 draft classification. Report only; seed 0.",
+ "sizes": {
+  "2000": {
+   "layout_minutes": 8.898966666667063,
+   "fast_bins": 40,
+   "fade_bins_sample": [
+    39,
+    39,
+    39,
+    40,
+    41,
+    39,
+    40,
+    40,
+    40,
+    39,
+    39,
+    39,
+    40,
+    40,
+    39,
+    40,
+    39,
+    39,
+    40,
+    40,
+    40,
+    40,
+    40,
+    39,
+    40,
+    40,
+    39,
+    38,
+    39,
+    39,
+    39,
+    40,
+    39,
+    40,
+    40,
+    40,
+    40,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    39,
+    40,
+    40,
+    40,
+    39,
+    40,
+    40,
+    40,
+    39,
+    39,
+    39,
+    40,
+    39,
+    40,
+    40,
+    40,
+    39,
+    40,
+    40,
+    39,
+    39
+   ],
+   "echo_window_end_steps": 280,
+   "echo_quantiles": [
+    0.06624661069967926,
+    0.12439603412385788,
+    0.17721142262472386,
+    0.2703200492798447,
+    0.5088723526004062
+   ],
+   "rows": [
+    {
+     "G": 0.5,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.0,
+     "saturated": false,
+     "observed_pacemakers": 0,
+     "lone_predicted": 0,
+     "hits": 0,
+     "misses": 0,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 0.75,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.0,
+     "saturated": false,
+     "observed_pacemakers": 0,
+     "lone_predicted": 0,
+     "hits": 0,
+     "misses": 0,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 1.0,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.018475351808685092,
+     "saturated": false,
+     "observed_pacemakers": 0,
+     "lone_predicted": 0,
+     "hits": 0,
+     "misses": 0,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 1.25,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.3188777066178713,
+     "saturated": false,
+     "observed_pacemakers": 0,
+     "lone_predicted": 1,
+     "hits": 0,
+     "misses": 0,
+     "false_alarms": 1,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 1.275,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.3562395334064792,
+     "saturated": false,
+     "observed_pacemakers": 0,
+     "lone_predicted": 1,
+     "hits": 0,
+     "misses": 0,
+     "false_alarms": 1,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 1.3,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.4491201982651797,
+     "saturated": false,
+     "observed_pacemakers": 6,
+     "lone_predicted": 1,
+     "hits": 1,
+     "misses": 5,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 17
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 12
+     },
+     "group_test": {
+      "group": 6,
+      "still_firing": 5
+     }
+    },
+    {
+     "G": 1.325,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.4912781331983247,
+     "saturated": false,
+     "observed_pacemakers": 5,
+     "lone_predicted": 1,
+     "hits": 1,
+     "misses": 4,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 15
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 11
+     },
+     "group_test": {
+      "group": 5,
+      "still_firing": 5
+     }
+    },
+    {
+     "G": 1.35,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.5301692891561127,
+     "saturated": false,
+     "observed_pacemakers": 5,
+     "lone_predicted": 1,
+     "hits": 1,
+     "misses": 4,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 19
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 15
+     },
+     "group_test": {
+      "group": 5,
+      "still_firing": 5
+     }
+    },
+    {
+     "G": 1.375,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.5566343042071198,
+     "saturated": false,
+     "observed_pacemakers": 6,
+     "lone_predicted": 1,
+     "hits": 1,
+     "misses": 5,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 16
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 11
+     },
+     "group_test": {
+      "group": 6,
+      "still_firing": 6
+     }
+    },
+    {
+     "G": 1.4,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.6758889749240574,
+     "saturated": false,
+     "observed_pacemakers": 7,
+     "lone_predicted": 1,
+     "hits": 1,
+     "misses": 6,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 22
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 16
+     },
+     "group_test": {
+      "group": 7,
+      "still_firing": 7
+     }
+    },
+    {
+     "G": 1.425,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.7686351058581266,
+     "saturated": false,
+     "observed_pacemakers": 20,
+     "lone_predicted": 1,
+     "hits": 1,
+     "misses": 19,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 39
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 21
+     },
+     "group_test": {
+      "group": 20,
+      "still_firing": 15
+     }
+    },
+    {
+     "G": 1.45,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.7386178565351613,
+     "saturated": false,
+     "observed_pacemakers": 14,
+     "lone_predicted": 1,
+     "hits": 1,
+     "misses": 13,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 33
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 20
+     },
+     "group_test": {
+      "group": 14,
+      "still_firing": 13
+     }
+    },
+    {
+     "G": 1.475,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.7699677048789475,
+     "saturated": false,
+     "observed_pacemakers": 13,
+     "lone_predicted": 2,
+     "hits": 2,
+     "misses": 11,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 17,
+      "class": "dies",
+      "largest_distinct": 34
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 25
+     },
+     "group_test": {
+      "group": 13,
+      "still_firing": 12
+     }
+    },
+    {
+     "G": 1.5,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.8192577390114588,
+     "saturated": false,
+     "observed_pacemakers": 22,
+     "lone_predicted": 2,
+     "hits": 2,
+     "misses": 20,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 95,
+      "class": "slow_fade",
+      "largest_distinct": 55
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 5,
+      "class": "dies",
+      "largest_distinct": 35
+     },
+     "group_test": {
+      "group": 22,
+      "still_firing": 20
+     }
+    },
+    {
+     "G": 1.525,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.8167133470732266,
+     "saturated": false,
+     "observed_pacemakers": 19,
+     "lone_predicted": 2,
+     "hits": 2,
+     "misses": 17,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 39,
+      "class": "dies",
+      "largest_distinct": 42
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 6,
+      "class": "dies",
+      "largest_distinct": 26
+     },
+     "group_test": {
+      "group": 19,
+      "still_firing": 18
+     }
+    },
+    {
+     "G": 1.55,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.8446646064351936,
+     "saturated": false,
+     "observed_pacemakers": 20,
+     "lone_predicted": 2,
+     "hits": 2,
+     "misses": 18,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": 55,
+      "class": "slow_fade",
+      "largest_distinct": 59
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 1,
+      "class": "dies",
+      "largest_distinct": 42
+     },
+     "group_test": {
+      "group": 20,
+      "still_firing": 19
+     }
+    },
+    {
+     "G": 1.575,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.864575363427697,
+     "saturated": false,
+     "observed_pacemakers": 21,
+     "lone_predicted": 4,
+     "hits": 2,
+     "misses": 19,
+     "false_alarms": 2,
+     "draft_layout": {
+      "onset": 102,
+      "class": "slow_fade",
+      "largest_distinct": 71
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 72,
+      "class": "slow_fade",
+      "largest_distinct": 53
+     },
+     "group_test": {
+      "group": 21,
+      "still_firing": 20
+     }
+    },
+    {
+     "G": 1.6,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9185568969648892,
+     "saturated": false,
+     "observed_pacemakers": 54,
+     "lone_predicted": 4,
+     "hits": 2,
+     "misses": 52,
+     "false_alarms": 2,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 151
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 286,
+      "class": "slow_fade",
+      "largest_distinct": 99
+     },
+     "group_test": {
+      "group": 54,
+      "still_firing": 39
+     }
+    },
+    {
+     "G": 1.625,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9411280744296531,
+     "saturated": false,
+     "observed_pacemakers": 94,
+     "lone_predicted": 4,
+     "hits": 2,
+     "misses": 92,
+     "false_alarms": 2,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 248
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 432,
+      "class": "slow_fade",
+      "largest_distinct": 174
+     },
+     "group_test": {
+      "group": 94,
+      "still_firing": 40
+     }
+    },
+    {
+     "G": 1.65,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9614236443207838,
+     "saturated": false,
+     "observed_pacemakers": 167,
+     "lone_predicted": 4,
+     "hits": 2,
+     "misses": 165,
+     "false_alarms": 2,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 343
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 194
+     },
+     "group_test": {
+      "group": 167,
+      "still_firing": 105
+     }
+    },
+    {
+     "G": 1.675,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.971894096230168,
+     "saturated": false,
+     "observed_pacemakers": 244,
+     "lone_predicted": 4,
+     "hits": 3,
+     "misses": 241,
+     "false_alarms": 1,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 494
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 263
+     },
+     "group_test": {
+      "group": 244,
+      "still_firing": 173
+     }
+    },
+    {
+     "G": 1.7,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9773600991892784,
+     "saturated": false,
+     "observed_pacemakers": 319,
+     "lone_predicted": 5,
+     "hits": 4,
+     "misses": 315,
+     "false_alarms": 1,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 632
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 325
+     }
+    },
+    {
+     "G": 1.725,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9822001138713254,
+     "saturated": false,
+     "observed_pacemakers": 377,
+     "lone_predicted": 6,
+     "hits": 5,
+     "misses": 372,
+     "false_alarms": 1,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 712
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 355
+     }
+    },
+    {
+     "G": 1.75,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9855925611337119,
+     "saturated": false,
+     "observed_pacemakers": 486,
+     "lone_predicted": 7,
+     "hits": 7,
+     "misses": 479,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 817
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 361
+     }
+    },
+    {
+     "G": 1.775,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.991179437733794,
+     "saturated": false,
+     "observed_pacemakers": 920,
+     "lone_predicted": 9,
+     "hits": 9,
+     "misses": 911,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1315
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 430
+     }
+    },
+    {
+     "G": 1.8,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9942879342594775,
+     "saturated": false,
+     "observed_pacemakers": 1071,
+     "lone_predicted": 10,
+     "hits": 10,
+     "misses": 1061,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1410
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 377
+     }
+    },
+    {
+     "G": 1.825,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9956164787127576,
+     "saturated": false,
+     "observed_pacemakers": 1200,
+     "lone_predicted": 10,
+     "hits": 10,
+     "misses": 1190,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1520
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 359
+     }
+    },
+    {
+     "G": 1.85,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9962134516907649,
+     "saturated": false,
+     "observed_pacemakers": 1298,
+     "lone_predicted": 12,
+     "hits": 12,
+     "misses": 1286,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1597
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 342
+     }
+    },
+    {
+     "G": 1.875,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.99691640532389,
+     "saturated": false,
+     "observed_pacemakers": 1425,
+     "lone_predicted": 12,
+     "hits": 12,
+     "misses": 1413,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1685
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 301
+     }
+    },
+    {
+     "G": 1.9,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9972776088151984,
+     "saturated": false,
+     "observed_pacemakers": 1497,
+     "lone_predicted": 14,
+     "hits": 14,
+     "misses": 1483,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1724
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 275
+     }
+    },
+    {
+     "G": 1.925,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9976322330356522,
+     "saturated": false,
+     "observed_pacemakers": 1569,
+     "lone_predicted": 14,
+     "hits": 14,
+     "misses": 1555,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1763
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 247
+     }
+    },
+    {
+     "G": 1.95,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9979552716501429,
+     "saturated": false,
+     "observed_pacemakers": 1652,
+     "lone_predicted": 15,
+     "hits": 14,
+     "misses": 1638,
+     "false_alarms": 1,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1806
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 207
+     }
+    },
+    {
+     "G": 1.975,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9982569010259272,
+     "saturated": false,
+     "observed_pacemakers": 1708,
+     "lone_predicted": 15,
+     "hits": 14,
+     "misses": 1694,
+     "false_alarms": 1,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1844
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 184
+     }
+    },
+    {
+     "G": 2.0,
+     "source": "finescan_2026-10-16",
+     "m_direct": 0.9984044867462689,
+     "saturated": true,
+     "observed_pacemakers": 1760,
+     "lone_predicted": 16,
+     "hits": 16,
+     "misses": 1744,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1864
+     },
+     "comparison_observed_p3_removed": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 160
+     }
+    },
+    {
+     "G": 2.25,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.9994565596954988,
+     "saturated": true,
+     "observed_pacemakers": 1977,
+     "lone_predicted": 27,
+     "hits": 27,
+     "misses": 1950,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1959
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 20
+     }
+    },
+    {
+     "G": 2.5,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.9998850978002384,
+     "saturated": true,
+     "observed_pacemakers": 1991,
+     "lone_predicted": 59,
+     "hits": 59,
+     "misses": 1932,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1932
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 2.75,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.9999435459548642,
+     "saturated": true,
+     "observed_pacemakers": 1995,
+     "lone_predicted": 101,
+     "hits": 101,
+     "misses": 1894,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1897
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 3
+     }
+    },
+    {
+     "G": 3.0,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.9999736082809094,
+     "saturated": true,
+     "observed_pacemakers": 1999,
+     "lone_predicted": 156,
+     "hits": 156,
+     "misses": 1843,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1844
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 1
+     }
+    },
+    {
+     "G": 3.25,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.9999604337275081,
+     "saturated": true,
+     "observed_pacemakers": 2000,
+     "lone_predicted": 242,
+     "hits": 242,
+     "misses": 1758,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1758
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 3.5,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.9999578986239445,
+     "saturated": true,
+     "observed_pacemakers": 2000,
+     "lone_predicted": 313,
+     "hits": 313,
+     "misses": 1687,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1687
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 3.75,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.999955869552426,
+     "saturated": true,
+     "observed_pacemakers": 2000,
+     "lone_predicted": 384,
+     "hits": 384,
+     "misses": 1616,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1616
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    },
+    {
+     "G": 4.0,
+     "source": "pilotA2_2026-10-14",
+     "m_direct": 0.999955869597196,
+     "saturated": true,
+     "observed_pacemakers": 2000,
+     "lone_predicted": 463,
+     "hits": 463,
+     "misses": 1537,
+     "false_alarms": 0,
+     "draft_layout": {
+      "onset": null,
+      "class": "holds",
+      "largest_distinct": 1537
+     },
+     "comparison_observed_p3_removed": {
+      "onset": 0,
+      "class": "dies",
+      "largest_distinct": 0
+     }
+    }
+   ]
+  }
+ }
+}

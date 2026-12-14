@@ -1,0 +1,54 @@
+{
+ "what": "speed under a 3-worker load, B2 + A6 target 0.45, G 2.0, cold start (DEV ONLY)",
+ "warm_bins": 300,
+ "timed_bins": 1000,
+ "runs": [
+  {
+   "n0": 5000,
+   "seed": 0,
+   "build_s": 4.710756600019522,
+   "ms_per_bin": 228.04451780003728,
+   "firings_per_bin_timed": 72.282
+  },
+  {
+   "n0": 5000,
+   "seed": 1,
+   "build_s": 4.818960000004154,
+   "ms_per_bin": 228.8269188000122,
+   "firings_per_bin_timed": 68.559
+  },
+  {
+   "n0": 5000,
+   "seed": 2,
+   "build_s": 4.7173085999675095,
+   "ms_per_bin": 230.64882439997746,
+   "firings_per_bin_timed": 76.983
+  },
+  {
+   "n0": 10000,
+   "seed": 0,
+   "build_s": 7.234494899981655,
+   "ms_per_bin": 404.96142609999515,
+   "firings_per_bin_timed": 166.646
+  },
+  {
+   "n0": 10000,
+   "seed": 1,
+   "build_s": 6.970363300002646,
+   "ms_per_bin": 406.7930396000156,
+   "firings_per_bin_timed": 170.286
+  },
+  {
+   "n0": 10000,
+   "seed": 2,
+   "build_s": 7.032138100010343,
+   "ms_per_bin": 404.2101092999801,
+   "firings_per_bin_timed": 164.384
+  }
+ ],
+ "mean_ms_per_bin": {
+  "5000": 229.1734203333423,
+  "10000": 405.32152499999694
+ },
+ "ratio_10000_to_5000": 1.7686236231515848
+}

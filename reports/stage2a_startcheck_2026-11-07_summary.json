@@ -1,0 +1,296 @@
+{
+ "what": "Stage 2a start check, 7 Nov 2026 (option A): G 1.00 and 1.45 at target 0.45, 2,000 points, seed 0, B2 + A6, 2 tau_theta (DEV ONLY; nothing counts; no number locked or changed)",
+ "commit": "67f98a793bd51a305d505c60201cb50d64a78b93",
+ "check_t0.45_G2.0_stop1_off0": {
+  "class": true,
+  "onset": true,
+  "tail_events": true
+ },
+ "starts": {
+  "1.00": {
+   "G": 1.0,
+   "bins": 167950,
+   "settled_half_bins": [
+    83975,
+    167950
+   ],
+   "rate_over_target": 0.8469485155028313,
+   "rate_within_5pct": false,
+   "theta_log_drift_per_tau_theta": 0.17329336613897273,
+   "drift_below_5pct": false,
+   "settles": false,
+   "rate_blocks": {
+    "block_bins": 5000,
+    "rate_over_target": [
+     0.02143604544154101,
+     0.021544280022859838,
+     0.02275352155207709,
+     0.023552218117671202,
+     0.024761459646888456,
+     0.027151951003257742,
+     0.031065190951974683,
+     0.035670758998437926,
+     0.04545852415390781,
+     0.05782525812631943,
+     0.10211186302043028,
+     0.18392414370316723,
+     0.25958944661238315,
+     0.3355533276769614,
+     0.41314259357479305,
+     0.4822447754064518,
+     0.5488818213429006,
+     0.6112566641115528,
+     0.6686863061820172,
+     0.7187933189922217,
+     0.7612697938194486,
+     0.7965150789464952,
+     0.8239842692398254,
+     0.8443920861588375,
+     0.8742797595106023,
+     0.8908657760409772,
+     0.9034340502682583,
+     0.9199136983307854,
+     0.9299384598970741,
+     0.9334672804707621,
+     0.9500103763913037,
+     0.9511300444739123,
+     0.9573535328997449,
+     0.9683610720553786
+    ],
+    "first_block_within_5pct_starts_at_bin": 150000
+   },
+   "settles_if_cut_at_1.5_tau_theta": {
+    "settled_half_bins": [
+     62981,
+     125963
+    ],
+    "rate_over_target": 0.6477185873705712,
+    "rate_within_5pct": false,
+    "theta_log_drift_per_tau_theta": 0.39102019669380894,
+    "drift_below_5pct": false,
+    "settles": false
+   },
+   "first_bin_with_activity_above_1pct_of_points": 45903,
+   "mean_theta_over_G_end": 0.3526370459539795,
+   "bounds": {
+    "points_ever_at_floor": 81,
+    "points_ever_at_ceiling": 0,
+    "share_ever_at_a_bound": 0.0405,
+    "below_1pct": false
+   },
+   "tails": {
+    "tails": 25,
+    "held": 25,
+    "classes": {
+     "dies": 0,
+     "slow_fade": 0,
+     "holds": 25
+    },
+    "went_out": [],
+    "busiest_held_saturation": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.2625301071428572,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    },
+    "guard": {
+     "share_of_points_firing_last_500_min": 0.9985,
+     "tails_below_half": 0,
+     "tails_with_a_silent_region": 0,
+     "driven_silent_region_tails": 0
+    }
+   }
+  },
+  "1.45": {
+   "G": 1.45,
+   "bins": 167950,
+   "settled_half_bins": [
+    83975,
+    167950
+   ],
+   "rate_over_target": 0.9418980800213128,
+   "rate_within_5pct": false,
+   "theta_log_drift_per_tau_theta": 0.06752809275360168,
+   "drift_below_5pct": false,
+   "settles": false,
+   "rate_blocks": {
+    "block_bins": 5000,
+    "rate_over_target": [
+     0.03525461569440174,
+     0.04087721558256776,
+     0.05019285402987103,
+     0.07038980012665856,
+     0.13014275346853574,
+     0.21305417498570012,
+     0.29193292529200265,
+     0.3633528200546611,
+     0.4382978031640655,
+     0.5057167506448693,
+     0.576509631281267,
+     0.6344356595350211,
+     0.6913017353372394,
+     0.7409926048434076,
+     0.7810431321583159,
+     0.8108916171271894,
+     0.8369276322747804,
+     0.8618701049283574,
+     0.8821622228121666,
+     0.8978804965785198,
+     0.9113948903356053,
+     0.9240993908462705,
+     0.9326200649549216,
+     0.942605638138319,
+     0.9526117385698976,
+     0.956974711865129,
+     0.9612126555578024,
+     0.9654244736618816,
+     0.9741541524792864,
+     0.9691529683769682,
+     0.9712840699608665,
+     0.977097013423076,
+     0.9844233749102781,
+     0.9856147144017903
+    ],
+    "first_block_within_5pct_starts_at_bin": 120000
+   },
+   "settles_if_cut_at_1.5_tau_theta": {
+    "settled_half_bins": [
+     62981,
+     125963
+    ],
+    "rate_over_target": 0.868929269911366,
+    "rate_within_5pct": false,
+    "theta_log_drift_per_tau_theta": 0.15239637141650433,
+    "drift_below_5pct": false,
+    "settles": false
+   },
+   "first_bin_with_activity_above_1pct_of_points": 14778,
+   "mean_theta_over_G_end": 0.3483763052784239,
+   "bounds": {
+    "points_ever_at_floor": 0,
+    "points_ever_at_ceiling": 0,
+    "share_ever_at_a_bound": 0.0,
+    "below_1pct": true
+   },
+   "tails": {
+    "tails": 25,
+    "held": 25,
+    "classes": {
+     "dies": 0,
+     "slow_fade": 0,
+     "holds": 25
+    },
+    "went_out": [],
+    "busiest_held_saturation": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.2671045357142857,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    },
+    "guard": {
+     "share_of_points_firing_last_500_min": 1.0,
+     "tails_below_half": 0,
+     "tails_with_a_silent_region": 0,
+     "driven_silent_region_tails": 0
+    }
+   }
+  }
+ },
+ "G2.00_from_5_Nov_run": {
+  "G": 2.0,
+  "bins": 167950,
+  "settled_half_bins": [
+   83975,
+   167950
+  ],
+  "rate_over_target": 0.975440566883875,
+  "rate_within_5pct": true,
+  "theta_log_drift_per_tau_theta": 0.02942321049017484,
+  "drift_below_5pct": true,
+  "settles": true,
+  "rate_blocks": {
+   "block_bins": 5000,
+   "rate_over_target": [
+    0.2788085492503592,
+    0.3511596346350538,
+    0.42062570859356024,
+    0.49168171122937093,
+    0.5648520204278408,
+    0.6218114019036096,
+    0.6861624588380659,
+    0.7339368298095025,
+    0.7738194069120197,
+    0.8108113742479356,
+    0.8408334077696134,
+    0.8656321896859221,
+    0.8829702499451157,
+    0.9008905376072658,
+    0.9146605889098802,
+    0.9236701847479372,
+    0.9351206570060808,
+    0.9444717516093333,
+    0.9502119166461732,
+    0.9552989419681581,
+    0.9638065532825123,
+    0.969386232560845,
+    0.9643104039196861,
+    0.9749099284350472,
+    0.9796554549918366,
+    0.9841024033932635,
+    0.9872691979535747,
+    0.9840632150103723,
+    0.9824340979501768,
+    0.9933340667343711,
+    0.9893517805872267,
+    0.9875416505203428,
+    0.9889785578930238,
+    1.0001324446254438
+   ],
+   "first_block_within_5pct_starts_at_bin": 90000
+  },
+  "settles_if_cut_at_1.5_tau_theta": {
+   "settled_half_bins": [
+    62981,
+    125963
+   ],
+   "rate_over_target": 0.9466345169154723,
+   "rate_within_5pct": false,
+   "theta_log_drift_per_tau_theta": 0.0638013867480612,
+   "drift_below_5pct": false,
+   "settles": false
+  },
+  "first_bin_with_activity_above_1pct_of_points": 3,
+  "note": "the 5 Nov run is exactly a 2 tau_theta run at G 2.0; its snapshots are at nearly the same times; no bounds record was kept for it"
+ },
+ "same_state_preview": {
+  "1.00 vs 1.45": {
+   "flagged": 138,
+   "of_points": 2000,
+   "limit": 126,
+   "within_limit": false,
+   "median_abs_mean_difference": 0.013640260055972325,
+   "median_noise_interval": 0.017200317175554605,
+   "same_stop_times": true
+  },
+  "1.00 vs 2.00": {
+   "flagged": 1606,
+   "of_points": 2000,
+   "limit": 126,
+   "within_limit": false,
+   "median_abs_mean_difference": 0.020040614447821514,
+   "median_noise_interval": 0.016189477723751913,
+   "same_stop_times": false
+  },
+  "1.45 vs 2.00": {
+   "flagged": 192,
+   "of_points": 2000,
+   "limit": 126,
+   "within_limit": false,
+   "median_abs_mean_difference": 0.006735818582022268,
+   "median_noise_interval": 0.00991324722582549,
+   "same_stop_times": false
+  }
+ }
+}

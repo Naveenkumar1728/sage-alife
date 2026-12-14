@@ -1,0 +1,26 @@
+{
+  "n0": 10000,
+  "calibration_seed": 999,
+  "dt": 0.002439262094851342,
+  "bin_steps": 28,
+  "n_ref": 141,
+  "delta": 0.004732444727199815,
+  "delta_over_r_p": 0.28124999999999994,
+  "timing": {
+    "rule_used": "d4_quantile",
+    "dt_d4": 0.002439262094851342,
+    "dt_v2": 0.0006930889827988876,
+    "bin_steps_d4": 28,
+    "bin_steps_v2": 99,
+    "saving_vs_v2_rule": 3.5357142857142856,
+    "min_saving_required": 1.2,
+    "median_thread_class_delay": 0.06864871454073024,
+    "d4_search": {
+      "thread_ok_fraction": 0.9999591986617161,
+      "internal_ok_fraction": 0.7504104361716288,
+      "grid_points": 2000,
+      "grid_hi": 1.9126321974147158,
+      "grid_lo": 0.00033652940282307147
+    }
+  }
+}

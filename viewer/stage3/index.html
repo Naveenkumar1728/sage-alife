@@ -1,0 +1,538 @@
+<!doctype html>
+<!-- Stage 3: in development, no results claimed. -->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sage watch window</title>
+<!--
+  Stage 3 watch window (STAGE3_SPEC_DRAFT.md §3.23). Served by scripts/stage3_watch.py on
+  127.0.0.1. It reads each life's layout.json and frames.jsonl, which the simulation writes
+  and never reads back, so nothing here can influence a run. Vendored three.js r128.
+-->
+<style>
+  :root { --bg:#0b0906; --panel:rgba(20,16,9,.94); --line:#2a2013; --amber:#ffb648;
+          --amber-dim:#8a5a1e; --text:#e8ddcb; --muted:#8d8071; }
+  * { box-sizing: border-box; }
+  html, body { margin:0; height:100%; background:var(--bg); color:var(--text); overflow:hidden;
+    font:13px/1.45 ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif; }
+  #gl, #hud { position:fixed; inset:0; }
+  #hud { pointer-events:none; }
+  #controls { position:fixed; left:12px; bottom:12px; width:min(560px, calc(70% - 24px)); padding:10px 12px;
+    background:var(--panel); border:1px solid var(--line); border-radius:10px; }
+  #controls .row { display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:4px 0; }
+  select, button, input[type=number] { background:#1d1509; color:var(--amber); border:1px solid var(--amber-dim);
+    border-radius:6px; padding:4px 9px; font:inherit; }
+  button { cursor:pointer; } button:hover { background:#2a1e0c; } button:disabled { opacity:.45; cursor:default; }
+  input[type=range] { flex:1; accent-color:var(--amber); min-width:120px; }
+  .muted { color:var(--muted); font-size:12px; }
+  label { display:inline-flex; gap:5px; align-items:center; }
+  #msg { color:var(--amber); font-size:12px; min-height:1.2em; }
+  #hidebtn { position:absolute; right:8px; top:6px; padding:1px 7px; font-size:11px; }
+  @media (max-width: 760px) { #controls { width:calc(100% - 24px); } }
+</style>
+</head>
+<body>
+<div id="gl"></div>
+<canvas id="hud"></canvas>
+
+<div id="controls">
+  <button id="hidebtn" title="hide controls (H)">hide</button>
+  <div class="row">
+    <select id="life"></select>
+    <label><input type="radio" name="mode" value="live" checked> live (follow)</label>
+    <label><input type="radio" name="mode" value="replay"> replay</label>
+    <label><input type="checkbox" id="threads" checked> threads</label>
+  </div>
+  <div class="row">
+    <button id="play">Pause</button>
+    <input type="range" id="scrub" min="0" max="0" value="0">
+    <span class="muted" id="pos">bin 0</span>
+  </div>
+  <div class="row">
+    <span class="muted">speed</span>
+    <select id="speed">
+      <option value="30">30 bins/s</option>
+      <option value="60" selected>60 bins/s</option>
+      <option value="120">120 bins/s</option>
+      <option value="240">240 bins/s</option>
+    </select>
+    <span class="muted">clip by rule</span>
+    <select id="rule">
+      <option value="first_meal">first meal</option>
+      <option value="middle_meal">meal nearest the middle of the life</option>
+      <option value="last60">last 60 s before death or the cap</option>
+      <option value="hand">by hand: 30 s from here</option>
+    </select>
+    <button id="clip">Record clip</button>
+  </div>
+  <div id="msg"></div>
+</div>
+
+<script src="/vendor/three.min.js"></script>
+<script src="/vendor/OrbitControls.js"></script>
+<script>
+(function () {
+  "use strict";
+  var $ = function (id) { return document.getElementById(id); };
+  var SPLIT = 0.70;                       // the 3D view's share of the width
+  var CLIP_MAX_S = 60, HAND_S = 30;
+
+  // ------------------------------------------------------------------ 3D scene
+  var scene = new THREE.Scene();
+  scene.background = new THREE.Color(0x0b0906);
+  scene.fog = new THREE.FogExp2(0x0b0906, 0.16);
+  var camera = new THREE.PerspectiveCamera(48, 1, 0.01, 100);
+  camera.position.set(0.0, 0.9, 3.0);
+  var renderer = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+  $("gl").appendChild(renderer.domElement);
+  var controls = new THREE.OrbitControls(camera, renderer.domElement);
+  controls.enableDamping = true; controls.dampingFactor = 0.08;
+  var hud = $("hud"), ctx = hud.getContext("2d");
+
+  function resize() {
+    var w = window.innerWidth, h = window.innerHeight, dpr = Math.min(window.devicePixelRatio, 2);
+    renderer.setSize(w, h);
+    renderer.setViewport(0, 0, Math.round(w * SPLIT), h);
+    camera.aspect = (w * SPLIT) / h; camera.updateProjectionMatrix();
+    hud.width = Math.round(w * dpr); hud.height = Math.round(h * dpr);
+    hud.style.width = w + "px"; hud.style.height = h + "px";
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  }
+  window.addEventListener("resize", resize);
+
+  // Region colours: warm family, each kind distinguishable. Firing flares to near-white.
+  var KIND = { input_L: 0xffd27a, input_R: 0xffd27a, output_L: 0xff7a3d, output_R: 0xff7a3d,
+               body: 0xff6f8e, ear: 0x7fd6c2, voice: 0xb59cff };
+  var INTERIOR = 0xc98a3a, HOT = new THREE.Color(0xfff3dc);
+  function regionHex(name) { return KIND[name] !== undefined ? KIND[name] : INTERIOR; }
+
+  var layout = null, cloud = null, threadObj = null, base = null, cur = null, glow = null;
+  function buildLayout(lay) {
+    layout = lay;
+    [cloud, threadObj].forEach(function (o) { if (o) { scene.remove(o); } });
+    var n = lay.points.length, pos = new Float32Array(n * 3);
+    base = new Float32Array(n * 3); cur = new Float32Array(n * 3); glow = new Float32Array(n);
+    for (var i = 0; i < n; i++) {
+      pos[3 * i] = lay.points[i][0]; pos[3 * i + 1] = lay.points[i][2]; pos[3 * i + 2] = -lay.points[i][1];
+      var c = new THREE.Color(regionHex(lay.region_names[lay.point_region[i]]));
+      base[3 * i] = c.r * 0.5; base[3 * i + 1] = c.g * 0.5; base[3 * i + 2] = c.b * 0.5;
+    }
+    cur.set(base);
+    var g = new THREE.BufferGeometry();
+    g.setAttribute("position", new THREE.BufferAttribute(pos, 3));
+    g.setAttribute("color", new THREE.BufferAttribute(cur, 3));
+    cloud = new THREE.Points(g, new THREE.PointsMaterial({ size: 0.03, vertexColors: true, transparent: true,
+      opacity: 0.95, blending: THREE.AdditiveBlending, depthWrite: false }));
+    scene.add(cloud);
+    var tp = lay.thread_paths, segs = new Float32Array(tp.length * 3 * 6), k = 0;
+    function put(p) { segs[k++] = p[0]; segs[k++] = p[2]; segs[k++] = -p[1]; }
+    for (var t = 0; t < tp.length; t++) {
+      for (var s = 0; s < 3; s++) { put(tp[t][s]); put(tp[t][s + 1]); }
+    }
+    var lg = new THREE.BufferGeometry();
+    lg.setAttribute("position", new THREE.BufferAttribute(segs, 3));
+    threadObj = new THREE.LineSegments(lg, new THREE.LineBasicMaterial({ color: 0x6b4416, transparent: true,
+      opacity: 0.22, blending: THREE.AdditiveBlending, depthWrite: false }));
+    threadObj.visible = $("threads").checked;
+    scene.add(threadObj);
+  }
+
+  // ------------------------------------------------------------------ frames
+  var header = null, recs = [], bytesRead = 0, lifeId = null, polling = null, lastListSig = "";
+  var playBin = 0, playing = true, lastNow = 0, applied = -1;
+  var state = {}, sigHist = [], firingHist = [], energyHist = [], lastMove = null, flash = null;
+
+  function decode(b64) {
+    var s = atob(b64), n = s.length >> 1, out = new Uint16Array(n);
+    for (var i = 0; i < n; i++) { out[i] = s.charCodeAt(2 * i) | (s.charCodeAt(2 * i + 1) << 8); }
+    return out;
+  }
+  function lastBin() { return recs.length ? recs[recs.length - 1].b : 0; }
+
+  function fetchMore() {
+    if (!lifeId) { return Promise.resolve(); }
+    var id = lifeId;
+    return fetch("/api/file?life=" + encodeURIComponent(id) + "&name=frames.jsonl&from=" + bytesRead)
+      .then(function (r) { return r.arrayBuffer(); })
+      .then(function (buf) {
+        if (id !== lifeId || !buf.byteLength) { return; }
+        bytesRead += buf.byteLength;
+        var text = new TextDecoder().decode(buf).split("\n");
+        for (var i = 0; i < text.length; i++) {
+          if (!text[i]) { continue; }
+          var r = JSON.parse(text[i]);
+          if (r.type === "header") { header = r; continue; }
+          recs.push(r);
+        }
+        $("scrub").max = lastBin();
+      });
+  }
+
+  function resetView() {
+    applied = -1; state = {}; sigHist = []; firingHist = []; energyHist = []; lastMove = null; flash = null;
+    if (glow) { glow.fill(0); }
+  }
+
+  function applyRec(r, quiet) {
+    state = r;
+    if (r.f && r.n && glow && !quiet) {
+      var ids = decode(r.f);
+      for (var i = 0; i < ids.length; i++) { glow[ids[i]] = 1.0; }
+    }
+    if (!r.end) {
+      firingHist.push(r.n); energyHist.push(r.E);
+      if (firingHist.length > 400) { firingHist.shift(); energyHist.shift(); }
+    }
+    if (r.end) {
+      lastMove = { mv: r.mv, L: r.L, R: r.R, w: r.w };
+      sigHist.push(r.sig); if (sigHist.length > 40) { sigHist.shift(); }
+    }
+    if (r.ev) { flash = { ev: r.ev, b: r.b }; }
+  }
+
+  // bring the display to bin `b` (replays from the start if going backwards)
+  function seek(b) {
+    if (applied >= 0 && recs[applied] && recs[applied].b > b) { resetView(); }
+    var i = applied + 1;
+    while (i < recs.length && recs[i].b <= b) {
+      applyRec(recs[i], recs[i].b < b - 300);
+      applied = i; i++;
+    }
+  }
+
+  function loadLife(id) {
+    lifeId = id; recs = []; bytesRead = 0; header = null; playBin = 0; resetView();
+    $("msg").textContent = "loading " + id + " ...";
+    return fetch("/api/file?life=" + encodeURIComponent(id) + "&name=layout.json")
+      .then(function (r) { return r.json(); })
+      .then(function (lay) { buildLayout(lay); return fetchMore(); })
+      .then(function () {
+        $("msg").textContent = "";
+        if (mode() === "live") { playBin = Math.max(0, lastBin() - 200); }
+      })
+      .catch(function (e) { $("msg").textContent = "could not load " + id + ": " + e; });
+  }
+
+  function refreshLives(keep) {
+    return fetch("/api/lives").then(function (r) { return r.json(); }).then(function (list) {
+      var sel = $("life"), was = sel.value;
+      var sig = JSON.stringify(list.map(function (x) { return [x.id, x.done]; }));
+      if (keep && sig === lastListSig) { return was; }
+      lastListSig = sig;
+      sel.innerHTML = "";
+      list.forEach(function (x) {
+        var o = document.createElement("option");
+        o.value = x.id;
+        o.textContent = x.id + (x.done ? (x.died ? "  (died, " : "  (cap, ") + x.lived_windows + " windows, " +
+          x.meals + " meals)" : "  (running)");
+        sel.appendChild(o);
+      });
+      if (keep && was) { sel.value = was; }
+      else {
+        var running = list.filter(function (x) { return !x.done; });
+        sel.value = running.length ? running[0].id : (list.length ? list[0].id : "");
+      }
+      return sel.value;
+    });
+  }
+
+  function mode() { return document.querySelector("input[name=mode]:checked").value; }
+
+  // ------------------------------------------------------------------ the HUD
+  var RN = { 1: "food appeared", 2: "ATE", 3: "food vanished", 4: "DIED" };
+  function txt(s, x, y, size, col, align, weight) {
+    ctx.font = (weight || "") + " " + size + "px ui-sans-serif, system-ui, Segoe UI, sans-serif";
+    ctx.fillStyle = col || "#e8ddcb"; ctx.textAlign = align || "left"; ctx.fillText(s, x, y);
+  }
+  function box(x, y, w, h) {
+    ctx.fillStyle = "rgba(20,16,9,.94)"; ctx.strokeStyle = "#2a2013"; ctx.lineWidth = 1;
+    ctx.beginPath(); ctx.rect(x + .5, y + .5, w, h); ctx.fill(); ctx.stroke();
+  }
+
+  function drawHud(label) {
+    var W = window.innerWidth, H = window.innerHeight, px = Math.round(W * SPLIT), pw = W - px;
+    ctx.clearRect(0, 0, W, H);
+    var hd = header || {}, s = state || {};
+    // header line
+    txt("Sage · Stage 3 watch window", 14, 22, 15, "#ffb648", "left", "600");
+    var counts = hd.counts ? "COUNTS" : "DOES NOT COUNT";
+    txt((hd.run || "-") + "  ·  commit " + String(hd.commit || "-").slice(0, 7) + "  ·  " + counts,
+        14, 40, 12, "#8d8071");
+    var tu = (s.b || 0) * (hd.bin_tu || 0);
+    txt("bin " + (s.b || 0).toLocaleString() + "  ·  t = " + tu.toFixed(0) + " time units  ·  window " +
+        ((s.w || 0) + 1) + "  ·  points alive " + (s.alive || hd.n_points || "-") + " / " + (hd.n_points || "-"),
+        14, 56, 12, "#8d8071");
+    // legend
+    var leg = [["input halves", KIND.input_L], ["outputs", KIND.output_L], ["body (hunger)", KIND.body],
+               ["ear", KIND.ear], ["voice", KIND.voice], ["inner", INTERIOR]];
+    leg.forEach(function (l, i) {
+      ctx.fillStyle = "#" + l[1].toString(16).padStart(6, "0");
+      ctx.beginPath(); ctx.arc(20, 80 + i * 16, 4, 0, 6.3); ctx.fill();
+      txt(l[0], 30, 84 + i * 16, 11, "#8d8071");
+    });
+    txt("output_L ←  front view (drag to rotate)  → output_R", px / 2, 74, 11, "#5d5245", "center");
+
+    // side panel
+    box(px, 0, pw - 1, H - 1);
+    var x0 = px + 18, cw = pw - 36, y = 28;
+    txt("TRACK", x0, y, 11, "#8d8071", "left", "600"); y += 14;
+    var tw = cw, tx = x0, ty = y + 34, step = tw / 9;
+    ctx.strokeStyle = "#3a2c18"; ctx.lineWidth = 2;
+    ctx.beginPath(); ctx.moveTo(tx, ty); ctx.lineTo(tx + tw, ty); ctx.stroke();
+    for (var k = -4; k <= 4; k++) {
+      ctx.fillStyle = "#3a2c18"; ctx.fillRect(tx + tw / 2 + k * step - 1, ty - 4, 2, 8);
+    }
+    if (s.food !== null && s.food !== undefined) {
+      var off = s.food - s.pos, fx = tx + tw / 2 + Math.max(-4.4, Math.min(4.4, off)) * step;
+      var left = 1 - (s.age || 0) / (hd.time_limit || 10);
+      ctx.strokeStyle = "rgba(255,182,72,.55)"; ctx.lineWidth = 1.5;
+      ctx.beginPath(); ctx.arc(fx, ty, 6 + 16 * left, 0, 6.3); ctx.stroke();
+      ctx.fillStyle = "#7fd67f"; ctx.beginPath(); ctx.arc(fx, ty, 6, 0, 6.3); ctx.fill();
+      txt("food " + Math.abs(off) + (Math.abs(off) === 1 ? " step " : " steps ") + (off < 0 ? "left" : "right"),
+          tx + tw, y + 4, 11, "#7fd67f", "right");
+    } else {
+      txt("no food", tx + tw, y + 4, 11, "#5d5245", "right");
+    }
+    ctx.fillStyle = "#ffb648"; ctx.beginPath();
+    ctx.moveTo(tx + tw / 2, ty - 9); ctx.lineTo(tx + tw / 2 + 8, ty + 7); ctx.lineTo(tx + tw / 2 - 8, ty + 7);
+    ctx.fill();
+    txt("Sage at " + (s.pos || 0), tx + tw / 2, ty + 24, 11, "#ffb648", "center");
+    // smell bars
+    y = ty + 44;
+    var sm = hd.smell_max || 20;
+    [["smell L", s.sL || 0, x0], ["smell R", s.sR || 0, x0 + cw / 2 + 6]].forEach(function (b) {
+      var bw = cw / 2 - 6;
+      ctx.fillStyle = "#1d1509"; ctx.fillRect(b[2], y, bw, 8);
+      ctx.fillStyle = "#7fd67f"; ctx.fillRect(b[2], y, bw * Math.min(1, b[1] / sm), 8);
+      txt(b[0] + " " + b[1].toFixed(1) + "/tu", b[2], y + 22, 11, "#8d8071");
+    });
+    y += 58;
+
+    // energy tank + hunger
+    txt("ENERGY", x0, y, 11, "#8d8071", "left", "600");
+    txt("HUNGER", x0 + 110, y, 11, "#8d8071", "left", "600");
+    y += 10;
+    var th = Math.min(170, H * 0.22), tank = { x: x0 + 10, y: y, w: 46, h: th };
+    var top = Math.max(2, Math.ceil((s.E || 0) + 0.25)), E = s.E || 0;
+    function ey(v) { return tank.y + tank.h * (1 - v / top); }
+    ctx.strokeStyle = "#5d4527"; ctx.lineWidth = 1; ctx.strokeRect(tank.x + .5, tank.y + .5, tank.w, tank.h);
+    var lvl = ey(Math.max(0, E));
+    var grad = ctx.createLinearGradient(0, lvl, 0, tank.y + tank.h);
+    grad.addColorStop(0, "#ffb648"); grad.addColorStop(1, "#7a4a12");
+    ctx.fillStyle = E > 0 ? grad : "#552222";
+    ctx.fillRect(tank.x + 1, lvl, tank.w - 1, tank.y + tank.h - lvl);
+    ctx.strokeStyle = "#e8ddcb"; ctx.setLineDash([4, 3]);
+    ctx.beginPath(); ctx.moveTo(tank.x - 6, ey(hd.setpoint || 1)); ctx.lineTo(tank.x + tank.w + 6, ey(hd.setpoint || 1)); ctx.stroke();
+    ctx.setLineDash([]);
+    txt("set-point", tank.x + tank.w + 8, ey(hd.setpoint || 1) + 4, 10, "#8d8071");
+    txt("death (0)", tank.x + tank.w + 8, tank.y + tank.h, 10, "#c05a5a");
+    txt(E.toFixed(3), x0 + 58, y - 10, 11, "#ffb648");
+    var hx = x0 + 110, hw = cw - 110, hc = hd.hunger_cap || 20, hv = s.H || 0;
+    ctx.fillStyle = "#1d1509"; ctx.fillRect(hx, y + 6, hw, 10);
+    ctx.fillStyle = "#ff6f8e"; ctx.fillRect(hx, y + 6, hw * Math.min(1, hv / hc), 10);
+    txt(hv.toFixed(1) + " of " + hc + " pokes/tu", hx, y + 32, 11, "#8d8071");
+    txt("into the body region", hx, y + 46, 11, "#5d5245");
+
+    // last move
+    var my = y + 72;
+    txt("LAST MOVE", hx, my, 11, "#8d8071", "left", "600");
+    if (lastMove) {
+      var arrow = lastMove.mv < 0 ? "← left" : (lastMove.mv > 0 ? "right →" : "still (tie)");
+      txt(arrow, hx, my + 22, 17, "#ffb648", "left", "600");
+      txt("output L " + lastMove.L + "  ·  R " + lastMove.R, hx, my + 40, 11, "#8d8071");
+      txt("rule: the side that fired more", hx, my + 54, 10, "#5d5245");
+    }
+    y = tank.y + tank.h + 30;
+
+    // good/bad signal
+    txt("GOOD / BAD SIGNAL (recorded only)", x0, y, 11, "#8d8071", "left", "600");
+    var gy = y + 40, gh = 30;
+    ctx.strokeStyle = "#3a2c18"; ctx.beginPath(); ctx.moveTo(x0, gy); ctx.lineTo(x0 + cw, gy); ctx.stroke();
+    var mx = 1e-6; sigHist.forEach(function (v) { mx = Math.max(mx, Math.abs(v)); });
+    var bw2 = cw / 40;
+    sigHist.forEach(function (v, i) {
+      var hh = gh * v / mx;
+      ctx.fillStyle = v >= 0 ? "#ffb648" : "#8a3b3b";
+      ctx.fillRect(x0 + i * bw2, hh >= 0 ? gy - hh : gy, Math.max(1, bw2 - 1), Math.abs(hh));
+    });
+    txt("last 40 windows; scale ±" + mx.toExponential(1), x0, gy + gh + 14, 10, "#5d5245");
+
+    // event flash
+    if (flash && s.b !== undefined && s.b - flash.b < 400) {
+      var colr = flash.ev === 2 ? "#7fd67f" : (flash.ev === 4 ? "#ff5a5a" : "#ffb648");
+      txt(RN[flash.ev] || "", px / 2, 110, flash.ev === 4 ? 32 : 22, colr, "center", "700");
+    }
+
+    // bottom strip: firing per frame and energy
+    var sx = x0, sw = cw, sh = 54, sy = H - 66;
+    txt("firing per 10 bins (amber) · energy (white)", sx, sy - 6, 10, "#8d8071");
+    if (firingHist.length > 1) {
+      var fm = 1; firingHist.forEach(function (v) { fm = Math.max(fm, v); });
+      ctx.strokeStyle = "#ffb648"; ctx.lineWidth = 1; ctx.beginPath();
+      firingHist.forEach(function (v, i) {
+        var X = sx + sw * i / 399, Y = sy + sh - sh * v / fm;
+        if (i) { ctx.lineTo(X, Y); } else { ctx.moveTo(X, Y); }
+      });
+      ctx.stroke();
+      var em = 1.2; energyHist.forEach(function (v) { em = Math.max(em, v); });
+      ctx.strokeStyle = "#e8ddcb"; ctx.beginPath();
+      energyHist.forEach(function (v, i) {
+        var X = sx + sw * i / 399, Y = sy + sh - sh * Math.max(0, v) / em;
+        if (i) { ctx.lineTo(X, Y); } else { ctx.moveTo(X, Y); }
+      });
+      ctx.stroke();
+    }
+    if (label) {                                  // burned into every clip frame
+      ctx.fillStyle = "rgba(0,0,0,.78)"; ctx.fillRect(0, H - 22, W, 22);
+      txt(label, 10, H - 7, 11, "#fff0d0");
+    }
+  }
+
+  // ------------------------------------------------------------------ clips (from saved frames)
+  var rec = null;
+  function ruleRange(rule, speed) {
+    var end = lastBin(), wb = header.window_bins, maxBins = CLIP_MAX_S * speed;
+    var meals = recs.filter(function (r) { return r.end && r.ev === 2; });
+    function mealClip(m) {
+      var spawn = null;
+      for (var i = 0; i < recs.length && recs[i].b <= m.b; i++) {
+        if (recs[i].end && recs[i].ev === 1) { spawn = recs[i].b; }
+      }
+      var to = Math.min(end, m.b + wb), from = Math.max(spawn === null ? 0 : spawn - wb, to - maxBins);
+      return [from, to];
+    }
+    if (rule === "first_meal") {
+      return meals.length ? mealClip(meals[0]) : null;
+    }
+    if (rule === "middle_meal") {
+      if (!meals.length) { return null; }
+      var mid = end / 2, best = meals[0];
+      meals.forEach(function (m) { if (Math.abs(m.b - mid) < Math.abs(best.b - mid)) { best = m; } });
+      return mealClip(best);
+    }
+    if (rule === "last60") { return [Math.max(0, end - maxBins), end]; }
+    return [playBin, Math.min(end, playBin + HAND_S * speed)];
+  }
+  var RULE_TEXT = { first_meal: "first meal (spawn - 1 window to meal + 1 window)",
+                    middle_meal: "meal nearest the middle of the life",
+                    last60: "last 60 s before death or the cap", hand: "chosen by hand" };
+
+  function recordClip() {
+    if (!header || rec) { return; }
+    if (mode() === "live") { setMode("replay"); }
+    var rule = $("rule").value, speed = +$("speed").value, rng = ruleRange(rule, speed);
+    if (!rng || rng[1] <= rng[0]) { $("msg").textContent = "no window for that rule in this life yet"; return; }
+    var comp = document.createElement("canvas");
+    comp.width = hud.width; comp.height = hud.height;
+    var cc = comp.getContext("2d");
+    var stream = comp.captureStream(30), chunks = [];
+    var mime = MediaRecorder.isTypeSupported("video/webm;codecs=vp9") ? "video/webm;codecs=vp9" : "video/webm";
+    var mr = new MediaRecorder(stream, { mimeType: mime, videoBitsPerSecond: 6e6 });
+    mr.ondataavailable = function (e) { if (e.data.size) { chunks.push(e.data); } };
+    var label = hd(rule, speed, rng);
+    rec = { from: rng[0], to: rng[1], speed: speed, rule: rule, label: label, comp: comp, cc: cc, mr: mr,
+            bytes: bytesRead };
+    resetView(); seek(rng[0]); playBin = rng[0]; playing = true; $("play").textContent = "Pause";
+    mr.onstop = function () {
+      var blob = new Blob(chunks, { type: "video/webm" });
+      var meta = { life: lifeId, run: header.run, commit: header.commit, counts: !!header.counts,
+                   layout: header.layout, life_index: header.life, bins: [rec.from, rec.to],
+                   speed_bins_per_second: rec.speed, rule: rec.rule, rule_text: RULE_TEXT[rec.rule],
+                   chosen_by_hand: rec.rule === "hand", label: rec.label, frame_bytes: rec.bytes,
+                   duration_s: (rec.to - rec.from) / rec.speed };
+      $("msg").textContent = "saving clip ...";
+      fetch("/api/clip", { method: "POST", headers: { "X-Clip-Meta": encodeURIComponent(JSON.stringify(meta)) }, body: blob })
+        .then(function (r) { return r.json(); })
+        .then(function (j) { $("msg").textContent = j.clip_id ? ("saved " + j.clip_id + " (" + j.saved_to + ")") : ("not saved: " + j.error); })
+        .catch(function (e) { $("msg").textContent = "not saved: " + e; });
+      rec = null; setButtons();
+    };
+    mr.start(500);
+    setButtons();
+    $("msg").textContent = "recording " + RULE_TEXT[rule] + ", bins " + rng[0] + "-" + rng[1] + " ...";
+  }
+  function hd(rule, speed, rng) {
+    return header.run + " · commit " + String(header.commit).slice(0, 7) + " · " +
+      (header.counts ? "COUNTS" : "does not count") + " · layout " + header.layout + " · bins " + rng[0] +
+      "–" + rng[1] + " · speed " + speed + " bins/s · window chosen: " + RULE_TEXT[rule];
+  }
+  function setButtons() { $("clip").disabled = !!rec; $("life").disabled = !!rec; $("scrub").disabled = !!rec; }
+
+  // ------------------------------------------------------------------ loop and controls
+  function setMode(m) {
+    document.querySelector("input[name=mode][value=" + m + "]").checked = true;
+  }
+  $("play").onclick = function () { playing = !playing; this.textContent = playing ? "Pause" : "Play"; };
+  $("scrub").oninput = function () { setMode("replay"); playBin = +this.value; seek(playBin); };
+  $("threads").onchange = function () { if (threadObj) { threadObj.visible = this.checked; } };
+  $("life").onchange = function () { loadLife(this.value); };
+  $("clip").onclick = recordClip;
+  $("hidebtn").onclick = function () { $("controls").style.display = "none"; };
+  window.addEventListener("keydown", function (e) {
+    if (e.key === "h" || e.key === "H") {
+      var c = $("controls"); c.style.display = c.style.display === "none" ? "" : "none";
+    }
+  });
+  document.querySelectorAll("input[name=mode]").forEach(function (r) {
+    r.onchange = function () { if (mode() === "live") { playing = true; $("play").textContent = "Pause"; } };
+  });
+
+  function tick(now) {
+    requestAnimationFrame(tick);
+    var dt = lastNow ? Math.min(0.1, (now - lastNow) / 1000) : 0;
+    lastNow = now;
+    step(dt);
+  }
+  // test hook: advance the display by dt seconds without the browser's animation clock
+  // (used to check clip recording in a hidden test page; the page never writes to a run)
+  window.sageWatchStep = function (dt) { step(dt); };
+
+  function step(dt) {
+    controls.update();
+    if (recs.length) {
+      var speed = rec ? rec.speed : +$("speed").value;
+      if (mode() === "live" && !rec) {
+        // follow the newest frames; catch up faster if far behind
+        var lag = lastBin() - playBin;
+        playBin = Math.min(lastBin(), playBin + Math.max(speed, lag / 2) * dt * (playing ? 1 : 0));
+      } else if (playing) {
+        playBin = Math.min(rec ? rec.to : lastBin(), playBin + speed * dt);
+      }
+      seek(playBin);
+      $("scrub").value = playBin;
+      $("pos").textContent = "bin " + Math.round(playBin).toLocaleString() + " / " + lastBin().toLocaleString();
+    }
+    if (glow && cloud) {
+      var decay = Math.exp(-dt / 0.25);
+      for (var i = 0; i < glow.length; i++) {
+        var g = glow[i] *= decay;
+        cur[3 * i] = base[3 * i] + (HOT.r - base[3 * i]) * g;
+        cur[3 * i + 1] = base[3 * i + 1] + (HOT.g - base[3 * i + 1]) * g;
+        cur[3 * i + 2] = base[3 * i + 2] + (HOT.b - base[3 * i + 2]) * g;
+      }
+      cloud.geometry.attributes.color.needsUpdate = true;
+    }
+    renderer.render(scene, camera);
+    drawHud(rec ? rec.label : null);
+    if (rec) {
+      rec.cc.drawImage(renderer.domElement, 0, 0, rec.comp.width, rec.comp.height);
+      rec.cc.drawImage(hud, 0, 0);
+      if (playBin >= rec.to && !rec.stopping) {
+        rec.stopping = true; rec.mr.stop(); playing = false; $("play").textContent = "Play";
+      }
+    }
+  }
+
+  resize();
+  refreshLives(false).then(function (id) { if (id) { loadLife(id); } });
+  polling = setInterval(function () {
+    fetchMore();
+    refreshLives(true);
+  }, 1500);
+  requestAnimationFrame(tick);
+})();
+</script>
+</body>
+</html>

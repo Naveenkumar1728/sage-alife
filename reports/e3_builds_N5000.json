@@ -1,0 +1,859 @@
+{
+ "what": "\u00a714 E3 build matrix and \u00a714 E4 reference constants",
+ "n0": 5000,
+ "seeds": [
+  999,
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19
+ ],
+ "aborts": [],
+ "invariant_failures": [],
+ "build_seconds_mean": 4.740408233311471,
+ "build_seconds_max": 8.386466600000858,
+ "peak_memory_mb": 151.51953125,
+ "reference": {
+  "delta_over_r_p": 0.28125,
+  "dt": 0.003026021131182766,
+  "bin_steps": 29,
+  "n_ref": 144,
+  "timing": {
+   "rule_used": "d4_quantile",
+   "dt_d4": 0.003026021131182766,
+   "dt_v2": 0.0008648031064778429,
+   "bin_steps_d4": 29,
+   "bin_steps_v2": 101,
+   "saving_vs_v2_rule": 3.4827586206896552,
+   "min_saving_required": 1.2,
+   "median_thread_class_delay": 0.08712999962143392,
+   "d4_search": {
+    "thread_ok_fraction": 1.0,
+    "internal_ok_fraction": 0.7502964895635673,
+    "grid_points": 2000,
+    "grid_hi": 1.8983281721207867,
+    "grid_lo": 0.00042240125172883226
+   }
+  },
+  "pieces": 75896,
+  "lines": 122044,
+  "core": {
+   "core_contacts": 15000,
+   "core_chords": 15000,
+   "core_gap_over_r_p": {
+    "q000": 2.88444702601989e-05,
+    "q025": 0.22270985733769855,
+    "q050": 0.45212138603832447,
+    "q075": 0.7280441028974909,
+    "q100": 1.532805275886285
+   },
+   "core_gap_mean_over_r_p": 0.49824777854996244,
+   "core_contact_ends_on_trim_line_as_placed": 0.20693333333333333,
+   "core_contact_ends_on_trim_line": 0.19396666666666668,
+   "core_contacts_touching_a_trim_line": 0.2880666666666667,
+   "core_spacing_adjustments": 2134,
+   "core_spacing_adjustments_fraction_of_core_chords": 0.14226666666666668,
+   "core_coin_flips": 433,
+   "core_coin_flips_fraction_of_core_chords": 0.028866666666666665
+  },
+  "extras_within_delta": 20663,
+  "extras_accepted": 15448,
+  "extras_skipped_by_spacing_floor": 5215
+ },
+ "builds": [
+  {
+   "seed": 999,
+   "reference": true,
+   "built": true,
+   "seconds": {
+    "geometry": 0.3183728000149131,
+    "interior": 5.1128082000650465,
+    "lines": 2.9552855999208987,
+    "total": 8.386466600000858
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999976,
+     "contact_spacing_over_s_min": 0.9999999999999976,
+     "internal_piece_over_s_min": 0.9999999999999023,
+     "tail_piece_over_s_min": 0.9999999999999023
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0896,
+   "unconnected_chord_fraction": 0.0944,
+   "core_spacing_adjustments": 2134,
+   "core_coin_flips": 433,
+   "core_coin_flips_fraction_of_core_chords": 0.028866666666666665,
+   "core_contact_ends_on_trim_line": 0.19396666666666668,
+   "extras_skipped_by_spacing_floor": 5215,
+   "n_lines": 122044,
+   "buffer_mb": 13.626220703125,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24970351043643263,
+    "tail": 0.2560755171721229
+   },
+   "warnings": [
+    "25.6% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 0,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.43691609986126423,
+    "interior": 1.99062140006572,
+    "lines": 1.7560387998819351,
+    "total": 4.183576299808919
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999979,
+     "contact_spacing_over_s_min": 0.9999999999999979,
+     "internal_piece_over_s_min": 0.9999999999999452,
+     "tail_piece_over_s_min": 0.9999999999999452
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.093,
+   "unconnected_chord_fraction": 0.09556666666666666,
+   "core_spacing_adjustments": 2065,
+   "core_coin_flips": 467,
+   "core_coin_flips_fraction_of_core_chords": 0.031133333333333332,
+   "core_contact_ends_on_trim_line": 0.1954,
+   "extras_skipped_by_spacing_floor": 5408,
+   "n_lines": 122182,
+   "buffer_mb": 13.612396240234375,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.251087374619049,
+    "tail": 0.25697912128422534
+   },
+   "warnings": [
+    "25.1% of internal pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)",
+    "25.7% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 1,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.4659440000541508,
+    "interior": 1.7414097997825593,
+    "lines": 2.4091626000590622,
+    "total": 4.616516399895772
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999983,
+     "contact_spacing_over_s_min": 0.9999999999999983,
+     "internal_piece_over_s_min": 0.9999999999999453,
+     "tail_piece_over_s_min": 0.9999999999999453
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.1218,
+   "unconnected_chord_fraction": 0.09506666666666666,
+   "core_spacing_adjustments": 2034,
+   "core_coin_flips": 472,
+   "core_coin_flips_fraction_of_core_chords": 0.031466666666666664,
+   "core_contact_ends_on_trim_line": 0.19743333333333332,
+   "extras_skipped_by_spacing_floor": 5376,
+   "n_lines": 122690,
+   "buffer_mb": 13.507003784179688,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24581743469327855,
+    "tail": 0.2666956783717738
+   },
+   "warnings": [
+    "26.7% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 2,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.7207510001026094,
+    "interior": 2.633291200036183,
+    "lines": 2.373230899916962,
+    "total": 5.727273100055754
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.999999999999999,
+     "contact_spacing_over_s_min": 0.9999999999999973,
+     "internal_piece_over_s_min": 0.9999999999999123,
+     "tail_piece_over_s_min": 0.9999999999999123
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.1232,
+   "unconnected_chord_fraction": 0.09296666666666667,
+   "core_spacing_adjustments": 2042,
+   "core_coin_flips": 452,
+   "core_coin_flips_fraction_of_core_chords": 0.030133333333333335,
+   "core_contact_ends_on_trim_line": 0.19483333333333333,
+   "extras_skipped_by_spacing_floor": 5144,
+   "n_lines": 122728,
+   "buffer_mb": 13.648956298828125,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24423150407101496,
+    "tail": 0.2655685014061872
+   },
+   "warnings": [
+    "26.6% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 3,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 1.2743108998984098,
+    "interior": 3.459942600224167,
+    "lines": 2.4532535998150706,
+    "total": 7.187507099937648
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.999999999999999,
+     "contact_spacing_over_s_min": 0.9999999999999973,
+     "internal_piece_over_s_min": 0.9999999999999387,
+     "tail_piece_over_s_min": 0.9999999999999387
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.105,
+   "unconnected_chord_fraction": 0.09456666666666666,
+   "core_spacing_adjustments": 2078,
+   "core_coin_flips": 440,
+   "core_coin_flips_fraction_of_core_chords": 0.029333333333333333,
+   "core_contact_ends_on_trim_line": 0.19223333333333334,
+   "extras_skipped_by_spacing_floor": 5277,
+   "n_lines": 122346,
+   "buffer_mb": 13.776382446289062,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24440050756927437,
+    "tail": 0.26013321283930785
+   },
+   "warnings": [
+    "26.0% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 4,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.44582240004092455,
+    "interior": 2.0714187999255955,
+    "lines": 1.7394935998599976,
+    "total": 4.256734799826518
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 1.0,
+     "contact_spacing_over_s_min": 0.9999999999999967,
+     "internal_piece_over_s_min": 0.9999999999999573,
+     "tail_piece_over_s_min": 0.9999999999999573
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0778,
+   "unconnected_chord_fraction": 0.0955,
+   "core_spacing_adjustments": 2002,
+   "core_coin_flips": 432,
+   "core_coin_flips_fraction_of_core_chords": 0.0288,
+   "core_contact_ends_on_trim_line": 0.19376666666666667,
+   "extras_skipped_by_spacing_floor": 5318,
+   "n_lines": 121826,
+   "buffer_mb": 13.404754638671875,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24239812145171358,
+    "tail": 0.26305039343713377
+   },
+   "warnings": [
+    "26.3% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 5,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.38380539999343455,
+    "interior": 1.6660014998633415,
+    "lines": 1.6085932001005858,
+    "total": 3.658400099957362
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.999999999999999,
+     "contact_spacing_over_s_min": 0.9999999999999973,
+     "internal_piece_over_s_min": 0.9999999999999747,
+     "tail_piece_over_s_min": 0.9999999999999747
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.1084,
+   "unconnected_chord_fraction": 0.09593333333333333,
+   "core_spacing_adjustments": 1973,
+   "core_coin_flips": 439,
+   "core_coin_flips_fraction_of_core_chords": 0.029266666666666667,
+   "core_contact_ends_on_trim_line": 0.19893333333333332,
+   "extras_skipped_by_spacing_floor": 5204,
+   "n_lines": 122458,
+   "buffer_mb": 13.717697143554688,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24009186738119073,
+    "tail": 0.26025791324736225
+   },
+   "warnings": [
+    "26.0% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 6,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.5446611000224948,
+    "interior": 1.603542200056836,
+    "lines": 1.579736900050193,
+    "total": 3.727940200129524
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999986,
+     "contact_spacing_over_s_min": 0.9999999999999953,
+     "internal_piece_over_s_min": 0.9999999999999369,
+     "tail_piece_over_s_min": 0.9999999999999369
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0206,
+   "unconnected_chord_fraction": 0.0997,
+   "core_spacing_adjustments": 2042,
+   "core_coin_flips": 466,
+   "core_coin_flips_fraction_of_core_chords": 0.031066666666666666,
+   "core_contact_ends_on_trim_line": 0.19646666666666668,
+   "extras_skipped_by_spacing_floor": 5115,
+   "n_lines": 120720,
+   "buffer_mb": 13.507080078125,
+   "rounding_over_threshold": {
+    "thread": 8.221655841486475e-05,
+    "internal": 0.2416483417176251,
+    "tail": 0.2568183341151243
+   },
+   "warnings": [
+    "25.7% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 7,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.45016849995590746,
+    "interior": 1.5929225001018494,
+    "lines": 1.5555316000245512,
+    "total": 3.598622600082308
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 1.0,
+     "contact_spacing_over_s_min": 0.9999999999999967,
+     "internal_piece_over_s_min": 0.9999999999999243,
+     "tail_piece_over_s_min": 0.9999999999999243
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.119,
+   "unconnected_chord_fraction": 0.09226666666666666,
+   "core_spacing_adjustments": 2020,
+   "core_coin_flips": 433,
+   "core_coin_flips_fraction_of_core_chords": 0.028866666666666665,
+   "core_contact_ends_on_trim_line": 0.19523333333333334,
+   "extras_skipped_by_spacing_floor": 5293,
+   "n_lines": 122608,
+   "buffer_mb": 13.462188720703125,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24559750279757347,
+    "tail": 0.26199558321622163
+   },
+   "warnings": [
+    "26.2% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 8,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.4555810000747442,
+    "interior": 1.7034086999483407,
+    "lines": 1.5947346999309957,
+    "total": 3.7537243999540806
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999996,
+     "contact_spacing_over_s_min": 0.999999999999998,
+     "internal_piece_over_s_min": 0.9999999999999276,
+     "tail_piece_over_s_min": 0.9999999999999276
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0584,
+   "unconnected_chord_fraction": 0.09653333333333333,
+   "core_spacing_adjustments": 2034,
+   "core_coin_flips": 455,
+   "core_coin_flips_fraction_of_core_chords": 0.030333333333333334,
+   "core_contact_ends_on_trim_line": 0.1952,
+   "extras_skipped_by_spacing_floor": 5264,
+   "n_lines": 121434,
+   "buffer_mb": 13.601760864257812,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24181600955794505,
+    "tail": 0.2614256537315432
+   },
+   "warnings": [
+    "26.1% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 9,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.5075554000213742,
+    "interior": 1.5529306000098586,
+    "lines": 1.6101657000835985,
+    "total": 3.6706517001148313
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.999999999999999,
+     "contact_spacing_over_s_min": 0.9999999999999973,
+     "internal_piece_over_s_min": 0.9999999999999578,
+     "tail_piece_over_s_min": 0.9999999999999578
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0826,
+   "unconnected_chord_fraction": 0.09366666666666666,
+   "core_spacing_adjustments": 2067,
+   "core_coin_flips": 428,
+   "core_coin_flips_fraction_of_core_chords": 0.028533333333333334,
+   "core_contact_ends_on_trim_line": 0.19166666666666668,
+   "extras_skipped_by_spacing_floor": 5165,
+   "n_lines": 121906,
+   "buffer_mb": 13.626754760742188,
+   "rounding_over_threshold": {
+    "thread": 8.118860112040269e-05,
+    "internal": 0.2482756570341301,
+    "tail": 0.26020151976701367
+   },
+   "warnings": [
+    "26.0% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 10,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.3889552999753505,
+    "interior": 1.7657674001529813,
+    "lines": 1.589271100005135,
+    "total": 3.7439938001334667
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999983,
+     "contact_spacing_over_s_min": 0.9999999999999983,
+     "internal_piece_over_s_min": 0.9999999999999072,
+     "tail_piece_over_s_min": 0.9999999999999072
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0828,
+   "unconnected_chord_fraction": 0.09443333333333333,
+   "core_spacing_adjustments": 2000,
+   "core_coin_flips": 446,
+   "core_coin_flips_fraction_of_core_chords": 0.029733333333333334,
+   "core_contact_ends_on_trim_line": 0.1956,
+   "extras_skipped_by_spacing_floor": 5033,
+   "n_lines": 121916,
+   "buffer_mb": 13.159774780273438,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.241228721666023,
+    "tail": 0.2540341479745564
+   },
+   "warnings": [
+    "25.4% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 11,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.3753407998010516,
+    "interior": 1.5994359001051635,
+    "lines": 1.5941174998879433,
+    "total": 3.5688941997941583
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.999999999999998,
+     "contact_spacing_over_s_min": 0.999999999999998,
+     "internal_piece_over_s_min": 0.9999999999999388,
+     "tail_piece_over_s_min": 0.9999999999999388
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.1046,
+   "unconnected_chord_fraction": 0.09376666666666666,
+   "core_spacing_adjustments": 1986,
+   "core_coin_flips": 450,
+   "core_coin_flips_fraction_of_core_chords": 0.03,
+   "core_contact_ends_on_trim_line": 0.20093333333333332,
+   "extras_skipped_by_spacing_floor": 5220,
+   "n_lines": 122366,
+   "buffer_mb": 13.566085815429688,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24259428807702532,
+    "tail": 0.2646753507685095
+   },
+   "warnings": [
+    "26.5% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 12,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.6320960000157356,
+    "interior": 1.6104747001081705,
+    "lines": 1.579877199837938,
+    "total": 3.822447899961844
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 1.0,
+     "contact_spacing_over_s_min": 0.9999999999999968,
+     "internal_piece_over_s_min": 0.9999999999999771,
+     "tail_piece_over_s_min": 0.9999999999999771
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.1404,
+   "unconnected_chord_fraction": 0.0931,
+   "core_spacing_adjustments": 2033,
+   "core_coin_flips": 432,
+   "core_coin_flips_fraction_of_core_chords": 0.0288,
+   "core_contact_ends_on_trim_line": 0.18873333333333334,
+   "extras_skipped_by_spacing_floor": 5209,
+   "n_lines": 123110,
+   "buffer_mb": 13.588546752929688,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24791648390209667,
+    "tail": 0.25716104392106937
+   },
+   "warnings": [
+    "25.7% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 13,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.9812923001591116,
+    "interior": 2.8379468000493944,
+    "lines": 2.823776099830866,
+    "total": 6.643015200039372
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999998,
+     "contact_spacing_over_s_min": 0.9999999999999964,
+     "internal_piece_over_s_min": 0.9999999999999503,
+     "tail_piece_over_s_min": 0.9999999999999503
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.1522,
+   "unconnected_chord_fraction": 0.09266666666666666,
+   "core_spacing_adjustments": 1997,
+   "core_coin_flips": 400,
+   "core_coin_flips_fraction_of_core_chords": 0.02666666666666667,
+   "core_contact_ends_on_trim_line": 0.19486666666666666,
+   "extras_skipped_by_spacing_floor": 5218,
+   "n_lines": 123336,
+   "buffer_mb": 13.42449951171875,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.2492857559325987,
+    "tail": 0.2676023313458833
+   },
+   "warnings": [
+    "26.8% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 14,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.6166326999664307,
+    "interior": 2.7201487000565976,
+    "lines": 3.0765577000565827,
+    "total": 6.413339100079611
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999988,
+     "contact_spacing_over_s_min": 0.9999999999999988,
+     "internal_piece_over_s_min": 0.9999999999999272,
+     "tail_piece_over_s_min": 0.9999999999999272
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0764,
+   "unconnected_chord_fraction": 0.09306666666666667,
+   "core_spacing_adjustments": 2055,
+   "core_coin_flips": 438,
+   "core_coin_flips_fraction_of_core_chords": 0.0292,
+   "core_contact_ends_on_trim_line": 0.19243333333333335,
+   "extras_skipped_by_spacing_floor": 5251,
+   "n_lines": 121808,
+   "buffer_mb": 13.293914794921875,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24475503635713433,
+    "tail": 0.2528801071667783
+   },
+   "warnings": [
+    "25.3% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 15,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 1.3502442000899464,
+    "interior": 2.795129199977964,
+    "lines": 1.8530591998714954,
+    "total": 5.998432599939406
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999978,
+     "contact_spacing_over_s_min": 0.9999999999999978,
+     "internal_piece_over_s_min": 0.9999999999999521,
+     "tail_piece_over_s_min": 0.9999999999999521
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0526,
+   "unconnected_chord_fraction": 0.09793333333333333,
+   "core_spacing_adjustments": 1956,
+   "core_coin_flips": 421,
+   "core_coin_flips_fraction_of_core_chords": 0.028066666666666667,
+   "core_contact_ends_on_trim_line": 0.19993333333333332,
+   "extras_skipped_by_spacing_floor": 5239,
+   "n_lines": 121364,
+   "buffer_mb": 13.644119262695312,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24175233086301698,
+    "tail": 0.26145958986731
+   },
+   "warnings": [
+    "26.1% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 16,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.5596723000053316,
+    "interior": 1.8289528999011964,
+    "lines": 2.0892392999958247,
+    "total": 4.477864499902353
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999993,
+     "contact_spacing_over_s_min": 0.9999999999999961,
+     "internal_piece_over_s_min": 0.999999999999911,
+     "tail_piece_over_s_min": 0.999999999999911
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.088,
+   "unconnected_chord_fraction": 0.09403333333333333,
+   "core_spacing_adjustments": 1996,
+   "core_coin_flips": 417,
+   "core_coin_flips_fraction_of_core_chords": 0.0278,
+   "core_contact_ends_on_trim_line": 0.1998,
+   "extras_skipped_by_spacing_floor": 5227,
+   "n_lines": 122002,
+   "buffer_mb": 13.53668212890625,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.23898400640930537,
+    "tail": 0.264232404029586
+   },
+   "warnings": [
+    "26.4% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 17,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.4093989999964833,
+    "interior": 1.5080573000013828,
+    "lines": 1.495484699960798,
+    "total": 3.412940999958664
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999978,
+     "contact_spacing_over_s_min": 0.9999999999999978,
+     "internal_piece_over_s_min": 0.9999999999999912,
+     "tail_piece_over_s_min": 0.9999999999999912
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0946,
+   "unconnected_chord_fraction": 0.09443333333333333,
+   "core_spacing_adjustments": 2040,
+   "core_coin_flips": 435,
+   "core_coin_flips_fraction_of_core_chords": 0.029,
+   "core_contact_ends_on_trim_line": 0.19283333333333333,
+   "extras_skipped_by_spacing_floor": 5224,
+   "n_lines": 122118,
+   "buffer_mb": 13.502151489257812,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.2410077266940999,
+    "tail": 0.26255562619198985
+   },
+   "warnings": [
+    "26.3% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 18,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.5269911999348551,
+    "interior": 1.8018332999199629,
+    "lines": 2.1333763001020998,
+    "total": 4.462200799956918
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.9999999999999996,
+     "contact_spacing_over_s_min": 0.9999999999999963,
+     "internal_piece_over_s_min": 0.9999999999999184,
+     "tail_piece_over_s_min": 0.9999999999999184
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0848,
+   "unconnected_chord_fraction": 0.0957,
+   "core_spacing_adjustments": 2046,
+   "core_coin_flips": 416,
+   "core_coin_flips_fraction_of_core_chords": 0.027733333333333332,
+   "core_contact_ends_on_trim_line": 0.19013333333333332,
+   "extras_skipped_by_spacing_floor": 5272,
+   "n_lines": 121956,
+   "buffer_mb": 13.739822387695312,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24333461846436727,
+    "tail": 0.25641111483093404
+   },
+   "warnings": [
+    "25.6% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  },
+  {
+   "seed": 19,
+   "reference": false,
+   "built": true,
+   "seconds": {
+    "geometry": 0.609365199925378,
+    "interior": 1.8575110000092536,
+    "lines": 1.771154300076887,
+    "total": 4.238030500011519
+   },
+   "invariants": {
+    "minima": {
+     "contact_to_chord_end_over_s_min": 0.999999999999999,
+     "contact_spacing_over_s_min": 0.9999999999999973,
+     "internal_piece_over_s_min": 0.9999999999999518,
+     "tail_piece_over_s_min": 0.9999999999999518
+    },
+    "failed": []
+   },
+   "mean_contacts_per_point": 6.0768,
+   "unconnected_chord_fraction": 0.09783333333333333,
+   "core_spacing_adjustments": 1939,
+   "core_coin_flips": 392,
+   "core_coin_flips_fraction_of_core_chords": 0.026133333333333335,
+   "core_contact_ends_on_trim_line": 0.18886666666666665,
+   "extras_skipped_by_spacing_floor": 5235,
+   "n_lines": 121820,
+   "buffer_mb": 13.252716064453125,
+   "rounding_over_threshold": {
+    "thread": 0.0,
+    "internal": 0.24339079607156633,
+    "tail": 0.25386831000066984
+   },
+   "warnings": [
+    "25.4% of tail pieces exceed 16.7% relative rounding error, above the 25% limit for that class (\u00a713 D4)"
+   ]
+  }
+ ]
+}

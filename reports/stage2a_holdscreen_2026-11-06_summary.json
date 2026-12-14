@@ -1,0 +1,891 @@
+{
+ "what": "Stage 2a, 5 Nov: 200 tails each, A6 target 0.45 vs 0.40 (OQ-107), 2,000 points, seed 0, G = 2.0, B2 base (DEV ONLY; nothing counts; no number locked)",
+ "commit": "18bc100e84bb2c7b4c5ca78f21f80e452dfd9c66",
+ "tail_bins": 2000,
+ "new_offsets": [
+  0,
+  100,
+  200,
+  300,
+  400,
+  500,
+  600,
+  700,
+  800,
+  900,
+  1000,
+  1100,
+  1200,
+  1300,
+  1400,
+  1500,
+  1600,
+  1700,
+  1800,
+  1900,
+  2000,
+  2100,
+  2200,
+  2300,
+  2400,
+  2500,
+  2600,
+  2700,
+  2800,
+  2900
+ ],
+ "checks": {
+  "t0.45": {
+   "class": true,
+   "onset": true,
+   "tail_events": true
+  },
+  "t0.40": {
+   "class": true,
+   "onset": true,
+   "tail_events": true
+  }
+ },
+ "good_rate_needs_lifetime_bins": 98996.63290501822,
+ "settings": {
+  "t0.45": {
+   "tails": 200,
+   "snapshots": 10,
+   "tail_class_counts": {
+    "dies": 0,
+    "slow_fade": 1,
+    "holds": 199
+   },
+   "went_out": [
+    {
+     "stop": 7,
+     "offset": 800,
+     "onset": 1120,
+     "class": "slow_fade"
+    }
+   ],
+   "lifetime_tails_independent": {
+    "tails": 200,
+    "went_out": 1,
+    "exposure_bins": 399120.0,
+    "mean_lifetime_bins": 399120.0,
+    "interval_bins": [
+     71634.16105364612,
+     15764397.938702289
+    ],
+    "per_tail_hold_from_lifetime": 0.9950015099834817,
+    "per_tail_hold_interval": [
+     0.9724665109116339,
+     0.9998731398975723
+    ],
+    "conf": 0.95,
+    "rule": "constant-risk (exponential) lifetime; exposure = sum of min(onset, tail length); exact chi-square interval; None = no upper bound (no deaths)"
+   },
+   "hold_share_tails_independent": {
+    "holds": 199,
+    "tails": 200,
+    "share": 0.995,
+    "interval": [
+     0.9724581015427943,
+     0.999873418972133
+    ],
+    "conf": 0.95
+   },
+   "per_snapshot": {
+    "1": {
+     "tails": 10,
+     "went_out": 0
+    },
+    "2": {
+     "tails": 10,
+     "went_out": 0
+    },
+    "3": {
+     "tails": 10,
+     "went_out": 0
+    },
+    "4": {
+     "tails": 10,
+     "went_out": 0
+    },
+    "5": {
+     "tails": 10,
+     "went_out": 0
+    },
+    "6": {
+     "tails": 30,
+     "went_out": 0
+    },
+    "7": {
+     "tails": 30,
+     "went_out": 1
+    },
+    "8": {
+     "tails": 30,
+     "went_out": 0
+    },
+    "9": {
+     "tails": 30,
+     "went_out": 0
+    },
+    "10": {
+     "tails": 30,
+     "went_out": 0
+    }
+   },
+   "troughs": [
+    292,
+    315,
+    233,
+    386,
+    217,
+    576,
+    448,
+    291,
+    378,
+    293,
+    301,
+    362,
+    445,
+    296,
+    312,
+    498,
+    239,
+    316,
+    251,
+    428,
+    284,
+    448,
+    295,
+    306,
+    475,
+    509,
+    410,
+    402,
+    282,
+    126,
+    374,
+    389,
+    194,
+    384,
+    563,
+    341,
+    401,
+    340,
+    345,
+    423,
+    478,
+    533,
+    387,
+    407,
+    415,
+    287,
+    509,
+    211,
+    380,
+    526,
+    333,
+    441,
+    220,
+    302,
+    436,
+    408,
+    483,
+    381,
+    295,
+    432,
+    489,
+    531,
+    480,
+    409,
+    407,
+    348,
+    343,
+    431,
+    368,
+    268,
+    396,
+    457,
+    457,
+    340,
+    432,
+    422,
+    429,
+    344,
+    434,
+    425,
+    363,
+    197,
+    337,
+    507,
+    453,
+    323,
+    489,
+    476,
+    1,
+    500,
+    309,
+    440,
+    447,
+    121,
+    484,
+    318,
+    171,
+    287,
+    478,
+    146,
+    309,
+    120,
+    384,
+    479,
+    417,
+    316,
+    612,
+    290,
+    500,
+    435,
+    384,
+    498,
+    378,
+    440,
+    467,
+    268,
+    340,
+    316,
+    315,
+    453,
+    229,
+    370,
+    335,
+    433,
+    373,
+    435,
+    383,
+    228,
+    377,
+    594,
+    395,
+    369,
+    57,
+    466,
+    202,
+    251,
+    337,
+    291,
+    415,
+    430,
+    337,
+    522,
+    408,
+    128,
+    474,
+    289,
+    446,
+    418,
+    472,
+    471,
+    233,
+    489,
+    362,
+    310,
+    509,
+    182,
+    378,
+    404,
+    405,
+    398,
+    524,
+    444,
+    557,
+    492,
+    331,
+    454,
+    516,
+    278,
+    118,
+    340,
+    216,
+    518,
+    400,
+    518,
+    494,
+    432,
+    451,
+    591,
+    211,
+    463,
+    134,
+    452,
+    576,
+    295,
+    484,
+    424,
+    443,
+    282,
+    374,
+    359,
+    416,
+    115,
+    240,
+    497,
+    430,
+    477,
+    251,
+    325,
+    290,
+    211
+   ],
+   "trough_snapshot_medians": {
+    "1": 304.0,
+    "2": 314.0,
+    "3": 354.0,
+    "4": 379.0,
+    "5": 411.0,
+    "6": 415.5,
+    "7": 373.5,
+    "8": 375.0,
+    "9": 406.5,
+    "10": 420.0
+   },
+   "effective_states": {
+    "icc": -0.016882696089100514,
+    "groups": 10,
+    "tails": 200,
+    "size_weighted_tails_per_group": 25.0,
+    "design_effect": 1.0,
+    "n_eff": 200.0,
+    "n_eff_floor_is_groups": false,
+    "rule": "ICC(1), one-way ANOVA (snapshots as groups); DEFF = 1 + (m_w - 1) max(ICC, 0); n_eff = tails / DEFF, not below the number of snapshots",
+    "tails_with_saved_firings": 200,
+    "trough_median": 386.5,
+    "trough_below_50": 1
+   },
+   "hold_share_effective": {
+    "effective_holds": 199.0,
+    "effective_tails": 200.0,
+    "interval": [
+     0.9724581015427943,
+     0.999873418972133
+    ],
+    "conf": 0.95
+   },
+   "lifetime_effective": {
+    "interval_bins": [
+     71634.16105364612,
+     15764397.938702289
+    ],
+    "per_tail_hold_interval": [
+     0.9724665109116339,
+     0.9998731398975723
+    ],
+    "conf": 0.95
+   },
+   "held_tail_saturation_busiest": {
+    "ceiling": 0.19718309859154928,
+    "fraction_of_ceiling": 0.2726983214285714,
+    "threshold_fraction_of_ceiling": 0.8,
+    "saturated": false,
+    "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+   },
+   "guard_held_tails": {
+    "tails_checked": 199,
+    "share_of_points_firing_last_500_min": 0.9995,
+    "tails_below_half": 0,
+    "tails_with_a_silent_region": 0,
+    "driven_silent_region_tails": 0
+   },
+   "continuation": {
+    "bins": 83975,
+    "mean_firings_per_bin": 106.79177136052397,
+    "saturation": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.27079342023561437,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    },
+    "mean_theta_over_G_end": 0.3450455742018585
+   }
+  },
+  "t0.40": {
+   "tails": 200,
+   "snapshots": 10,
+   "tail_class_counts": {
+    "dies": 1,
+    "slow_fade": 21,
+    "holds": 178
+   },
+   "went_out": [
+    {
+     "stop": 3,
+     "offset": 900,
+     "onset": 22,
+     "class": "dies"
+    },
+    {
+     "stop": 4,
+     "offset": 400,
+     "onset": 1393,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 6,
+     "offset": 0,
+     "onset": 1422,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 6,
+     "offset": 600,
+     "onset": 1316,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 6,
+     "offset": 1900,
+     "onset": 1347,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 6,
+     "offset": 2400,
+     "onset": 990,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 7,
+     "offset": 800,
+     "onset": 1573,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 7,
+     "offset": 1100,
+     "onset": 234,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 7,
+     "offset": 1200,
+     "onset": 101,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 7,
+     "offset": 2000,
+     "onset": 475,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 7,
+     "offset": 2100,
+     "onset": 1736,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 7,
+     "offset": 2400,
+     "onset": 385,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 7,
+     "offset": 2500,
+     "onset": 626,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 8,
+     "offset": 500,
+     "onset": 175,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 8,
+     "offset": 600,
+     "onset": 1467,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 8,
+     "offset": 1800,
+     "onset": 717,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 8,
+     "offset": 2400,
+     "onset": 944,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 8,
+     "offset": 2800,
+     "onset": 1720,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 9,
+     "offset": 0,
+     "onset": 1232,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 9,
+     "offset": 200,
+     "onset": 1191,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 10,
+     "offset": 1700,
+     "onset": 1064,
+     "class": "slow_fade"
+    },
+    {
+     "stop": 10,
+     "offset": 2300,
+     "onset": 1551,
+     "class": "slow_fade"
+    }
+   ],
+   "lifetime_tails_independent": {
+    "tails": 200,
+    "went_out": 22,
+    "exposure_bins": 377681.0,
+    "mean_lifetime_bins": 17167.31818181818,
+    "interval_bins": [
+     11338.957671597756,
+     27393.432302801757
+    ],
+    "per_tail_hold_from_lifetime": 0.8900297116782661,
+    "per_tail_hold_interval": [
+     0.8382968076464425,
+     0.9295913471654433
+    ],
+    "conf": 0.95,
+    "rule": "constant-risk (exponential) lifetime; exposure = sum of min(onset, tail length); exact chi-square interval; None = no upper bound (no deaths)"
+   },
+   "hold_share_tails_independent": {
+    "holds": 178,
+    "tails": 200,
+    "share": 0.89,
+    "interval": [
+     0.8382037844304998,
+     0.9297668364707883
+    ],
+    "conf": 0.95
+   },
+   "per_snapshot": {
+    "1": {
+     "tails": 10,
+     "went_out": 0
+    },
+    "2": {
+     "tails": 10,
+     "went_out": 0
+    },
+    "3": {
+     "tails": 10,
+     "went_out": 1
+    },
+    "4": {
+     "tails": 10,
+     "went_out": 1
+    },
+    "5": {
+     "tails": 10,
+     "went_out": 0
+    },
+    "6": {
+     "tails": 30,
+     "went_out": 4
+    },
+    "7": {
+     "tails": 30,
+     "went_out": 7
+    },
+    "8": {
+     "tails": 30,
+     "went_out": 5
+    },
+    "9": {
+     "tails": 30,
+     "went_out": 2
+    },
+    "10": {
+     "tails": 30,
+     "went_out": 2
+    }
+   },
+   "troughs": [
+    332,
+    367,
+    261,
+    57,
+    325,
+    160,
+    105,
+    214,
+    226,
+    287,
+    294,
+    289,
+    232,
+    23,
+    0,
+    70,
+    201,
+    32,
+    216,
+    186,
+    326,
+    158,
+    370,
+    220,
+    263,
+    0,
+    91,
+    315,
+    301,
+    322,
+    40,
+    0,
+    163,
+    175,
+    338,
+    301,
+    242,
+    343,
+    336,
+    114,
+    224,
+    41,
+    130,
+    297,
+    7,
+    271,
+    202,
+    224,
+    410,
+    0,
+    416,
+    232,
+    314,
+    81,
+    73,
+    236,
+    117,
+    66,
+    318,
+    90,
+    205,
+    253,
+    134,
+    1,
+    213,
+    67,
+    1,
+    1,
+    77,
+    368,
+    353,
+    422,
+    250,
+    215,
+    233,
+    2,
+    1,
+    413,
+    349,
+    1,
+    1,
+    320,
+    429,
+    346,
+    274,
+    169,
+    324,
+    57,
+    148,
+    230,
+    0,
+    3,
+    288,
+    378,
+    177,
+    361,
+    150,
+    268,
+    256,
+    185,
+    307,
+    285,
+    208,
+    0,
+    243,
+    225,
+    234,
+    321,
+    76,
+    0,
+    50,
+    206,
+    366,
+    17,
+    302,
+    0,
+    163,
+    1,
+    116,
+    106,
+    251,
+    32,
+    222,
+    307,
+    74,
+    50,
+    389,
+    222,
+    231,
+    191,
+    184,
+    288,
+    336,
+    210,
+    265,
+    320,
+    287,
+    212,
+    53,
+    269,
+    306,
+    234,
+    281,
+    330,
+    49,
+    161,
+    83,
+    217,
+    363,
+    115,
+    294,
+    52,
+    163,
+    421,
+    150,
+    253,
+    283,
+    314,
+    289,
+    187,
+    176,
+    374,
+    0,
+    278,
+    225,
+    198,
+    205,
+    359,
+    1,
+    187,
+    259,
+    80,
+    240,
+    324,
+    269
+   ],
+   "trough_snapshot_medians": {
+    "1": 325.0,
+    "2": 214.0,
+    "3": 232.0,
+    "4": 186.0,
+    "5": 263.0,
+    "6": 224.0,
+    "7": 214.0,
+    "8": 216.5,
+    "9": 222.0,
+    "10": 221.0
+   },
+   "effective_states": {
+    "icc": -0.024967325181647418,
+    "groups": 10,
+    "tails": 200,
+    "size_weighted_tails_per_group": 25.0,
+    "design_effect": 1.0,
+    "n_eff": 200.0,
+    "n_eff_floor_is_groups": false,
+    "rule": "ICC(1), one-way ANOVA (snapshots as groups); DEFF = 1 + (m_w - 1) max(ICC, 0); n_eff = tails / DEFF, not below the number of snapshots",
+    "tails_with_saved_firings": 175,
+    "trough_median": 222.0,
+    "trough_below_50": 27
+   },
+   "hold_share_effective": {
+    "effective_holds": 178.0,
+    "effective_tails": 200.0,
+    "interval": [
+     0.8382037844304998,
+     0.9297668364707883
+    ],
+    "conf": 0.95
+   },
+   "lifetime_effective": {
+    "interval_bins": [
+     11338.957671597756,
+     27393.432302801757
+    ],
+    "per_tail_hold_interval": [
+     0.8382968076464425,
+     0.9295913471654433
+    ],
+    "conf": 0.95
+   },
+   "held_tail_saturation_busiest": {
+    "ceiling": 0.19718309859154928,
+    "fraction_of_ceiling": 0.24290367857142858,
+    "threshold_fraction_of_ceiling": 0.8,
+    "saturated": false,
+    "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+   },
+   "guard_held_tails": {
+    "tails_checked": 154,
+    "share_of_points_firing_last_500_min": 1.0,
+    "tails_below_half": 0,
+    "tails_with_a_silent_region": 0,
+    "driven_silent_region_tails": 0
+   },
+   "continuation": {
+    "bins": 83975,
+    "mean_firings_per_bin": 94.93319440309617,
+    "saturation": {
+     "ceiling": 0.19718309859154928,
+     "fraction_of_ceiling": 0.24072345723642244,
+     "threshold_fraction_of_ceiling": 0.8,
+     "saturated": false,
+     "rule": "saturated = mean firing fraction > 0.8 x bin_steps / (n_ref + 1) (\u00a715 D3)"
+    },
+    "mean_theta_over_G_end": 0.3614965174816716
+   }
+  }
+ },
+ "t0.45_vs_t0.40": {
+  "fisher_exact_tails_independent_p": 3.272884443908175e-06,
+  "snapshot_permutation": {
+   "difference_in_share_out": -0.105,
+   "p_two_sided": 0.0006062049405702656,
+   "splits": 184756
+  },
+  "troughs": {
+   "median": [
+    386.5,
+    222.0
+   ],
+   "mann_whitney_tails_independent_p": 3.499865388232634e-32,
+   "snapshot_medians_permutation": {
+    "difference": 143.5,
+    "p_two_sided": 3.247526467340709e-05,
+    "splits": 184756
+   }
+  }
+ }
+}

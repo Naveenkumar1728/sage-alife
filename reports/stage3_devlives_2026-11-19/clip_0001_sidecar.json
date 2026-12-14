@@ -1,0 +1,28 @@
+{
+ "life": "layout103/life00",
+ "run": "stage3_devlife_L103_00",
+ "commit": "d067b3f997338e07fca9a13f2ca71d17122b5517",
+ "counts": false,
+ "layout": 103,
+ "life_index": 0,
+ "bins": [
+  1917,
+  3834
+ ],
+ "speed_bins_per_second": 60,
+ "rule": "first_meal",
+ "rule_text": "first meal (spawn - 1 window to meal + 1 window)",
+ "chosen_by_hand": false,
+ "label": "stage3_devlife_L103_00 \u00b7 commit d067b3f \u00b7 does not count \u00b7 layout 103 \u00b7 bins 1917\u20133834 \u00b7 speed 60 bins/s \u00b7 window chosen: first meal (spawn - 1 window to meal + 1 window)",
+ "frame_bytes": 6299357,
+ "duration_s": 31.95,
+ "clip_id": "clip_0001",
+ "video": "clip_0001.webm",
+ "video_bytes": 24510951,
+ "video_sha256": "d83b3287a985f8d58e50be037374edf5f13627ca04e79e5ff052f5271c037479",
+ "frame_file": "layout103/life00/frames.jsonl",
+ "frame_file_bytes_used": 6299357,
+ "frame_file_sha256_of_bytes_used": "239972a6bca5af8377ac688e04e047dfd8ffeafeb01fb0bd7f226d586fc29421",
+ "saved": "2026-11-19 14:02:33",
+ "note": "Rendered from saved frames by the watch window; one continuous render, no editing."
+}

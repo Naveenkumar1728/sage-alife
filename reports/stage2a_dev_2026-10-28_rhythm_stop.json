@@ -1,0 +1,76 @@
+[
+  {
+    "G": 1.6,
+    "found_rhythm": true,
+    "pokes_stopped_after_bin": 2237,
+    "activity_last_12_driven_bins": [
+      35,
+      26,
+      43,
+      35,
+      26,
+      42,
+      41,
+      51,
+      47,
+      49,
+      45,
+      53
+    ],
+    "tail": {
+      "network_quiet_onset_bins": null,
+      "class": "holds",
+      "tail_events": 685690,
+      "pacemakers": 1998,
+      "largest_distinct_points_in_10_bins": 2000
+    },
+    "tail_activity_mean_by_500_bins": [
+      337.482,
+      352.258,
+      345.028,
+      336.612
+    ],
+    "tail_relative_theta_move": {
+      "q05": 0.048303140549406466,
+      "q50": 0.05583238087038911,
+      "q95": 0.06348403976619811
+    }
+  },
+  {
+    "G": 2.0,
+    "found_rhythm": true,
+    "pokes_stopped_after_bin": 2187,
+    "activity_last_12_driven_bins": [
+      43,
+      48,
+      45,
+      30,
+      28,
+      28,
+      32,
+      31,
+      43,
+      50,
+      51,
+      52
+    ],
+    "tail": {
+      "network_quiet_onset_bins": null,
+      "class": "holds",
+      "tail_events": 675781,
+      "pacemakers": 1997,
+      "largest_distinct_points_in_10_bins": 2000
+    },
+    "tail_activity_mean_by_500_bins": [
+      320.046,
+      351.52,
+      344.346,
+      335.65
+    ],
+    "tail_relative_theta_move": {
+      "q05": 0.04683254703669254,
+      "q50": 0.054493421061861724,
+      "q95": 0.06189099156494344
+    }
+  }
+]

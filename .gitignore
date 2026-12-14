@@ -1,0 +1,25 @@
+# Run outputs (IMPLEMENTATION_PLAN.md IC-8). Every run writes its own folder here:
+# resolved config, seeds, git hash, recorded series, event log, snapshots.
+# These are reproducible from config + seed + git hash and must not fill the repo.
+runs/*
+# except the frozen reference files the code and tests read (public copy)
+!runs/phaseC/
+runs/phaseC/*
+!runs/phaseC/reference_N*.json
+!runs/phaseC/passive_fade_N*.json
+!runs/phaseC/topology_N*_s*.json
+!runs/phaseC/verdict.json
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Numba
+.numba_cache/
+
+# Viewer data exports
+viewer/*.json

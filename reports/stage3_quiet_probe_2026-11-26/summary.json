@@ -1,0 +1,4189 @@
+{
+ "label": "Stage 3 quiet-background ports probe (development run, not counted)",
+ "data": "..\\sage-s3dev9\\runs\\stage3_quiet_probe",
+ "settles": {
+  "101_t0.25": {
+   "summary": {
+    "label": "Stage 3 quiet-background ports probe (development run, not counted)",
+    "layout": 101,
+    "target": 0.25,
+    "status": "settled",
+    "windows": 350,
+    "world_seed": 101700,
+    "rule": {
+     "chunk": 50,
+     "min": 100,
+     "max": 400,
+     "rate_tol": 0.05,
+     "theta_tol": 0.005
+    },
+    "seconds_last_session": 1945.2585109999636
+   },
+   "chunks": [
+    {
+     "windows": 50,
+     "done": 50,
+     "rate": 0.4024495357125564,
+     "rate_over_target": 1.6097981428502257,
+     "theta_mean_start": 0.49748888744683717,
+     "theta_mean_end": 0.5374000856339198,
+     "theta_change": 0.08022530591971799,
+     "rest_fraction_end": 0.3345,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 100,
+     "rate": 0.3399091169161631,
+     "rate_over_target": 1.3596364676646524,
+     "theta_mean_start": 0.5374000856339198,
+     "theta_mean_end": 0.562248790789081,
+     "theta_change": 0.04623874431625641,
+     "rest_fraction_end": 0.1565,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 150,
+     "rate": 0.23428227510177216,
+     "rate_over_target": 0.9371291004070886,
+     "theta_mean_start": 0.562248790789081,
+     "theta_mean_end": 0.5578792098811461,
+     "theta_change": -0.007771614593963583,
+     "rest_fraction_end": 0.1345,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 200,
+     "rate": 0.2148951054155065,
+     "rate_over_target": 0.859580421662026,
+     "theta_mean_start": 0.5578792098811461,
+     "theta_mean_end": 0.5480003877738175,
+     "theta_change": -0.017707815477535416,
+     "rest_fraction_end": 0.174,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 250,
+     "rate": 0.3076193094176836,
+     "rate_over_target": 1.2304772376707345,
+     "theta_mean_start": 0.5480003877738175,
+     "theta_mean_end": 0.5642457590090485,
+     "theta_change": 0.029644817043334104,
+     "rest_fraction_end": 0.266,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 300,
+     "rate": 0.23149798798176893,
+     "rate_over_target": 0.9259919519270757,
+     "theta_mean_start": 0.5642457590090485,
+     "theta_mean_end": 0.5589236633254981,
+     "theta_change": -0.009432229837043393,
+     "rest_fraction_end": 0.3235,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 350,
+     "rate": 0.24227859725167508,
+     "rate_over_target": 0.9691143890067003,
+     "theta_mean_start": 0.5589236633254981,
+     "theta_mean_end": 0.5568097477199115,
+     "theta_change": -0.0037821186403330653,
+     "rest_fraction_end": 0.2135,
+     "settled": true
+    }
+   ]
+  },
+  "101_t0.15": {
+   "summary": {
+    "label": "Stage 3 quiet-background ports probe (development run, not counted)",
+    "layout": 101,
+    "target": 0.15,
+    "status": "not settled",
+    "windows": 400,
+    "world_seed": 101700,
+    "rule": {
+     "chunk": 50,
+     "min": 100,
+     "max": 400,
+     "rate_tol": 0.05,
+     "theta_tol": 0.005
+    },
+    "seconds_last_session": 2204.23824169999
+   },
+   "chunks": [
+    {
+     "windows": 50,
+     "done": 50,
+     "rate": 0.24150469508293604,
+     "rate_over_target": 1.610031300552907,
+     "theta_mean_start": 0.49748888744683717,
+     "theta_mean_end": 0.5408264842939923,
+     "theta_change": 0.08711269324942705,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 100,
+     "rate": 0.2142272446504468,
+     "rate_over_target": 1.4281816310029787,
+     "theta_mean_start": 0.5408264842939923,
+     "theta_mean_end": 0.5703587129590296,
+     "theta_change": 0.05460573681703007,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 150,
+     "rate": 0.1823255887050577,
+     "rate_over_target": 1.2155039247003847,
+     "theta_mean_start": 0.5703587129590296,
+     "theta_mean_end": 0.5833669717069934,
+     "theta_change": 0.02280715355513152,
+     "rest_fraction_end": 0.0485,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 200,
+     "rate": 0.21647292147100702,
+     "rate_over_target": 1.4431528098067135,
+     "theta_mean_start": 0.5833669717069934,
+     "theta_mean_end": 0.618583412036513,
+     "theta_change": 0.06036755942228367,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 250,
+     "rate": 0.08910999283979291,
+     "rate_over_target": 0.5940666189319528,
+     "theta_mean_start": 0.618583412036513,
+     "theta_mean_end": 0.5861279705625473,
+     "theta_change": -0.052467364695595764,
+     "rest_fraction_end": 0.2335,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 300,
+     "rate": 0.21644531069042638,
+     "rate_over_target": 1.442968737936176,
+     "theta_mean_start": 0.5861279705625473,
+     "theta_mean_end": 0.6224621293854193,
+     "theta_change": 0.06199014660228497,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 350,
+     "rate": 0.14290739794188462,
+     "rate_over_target": 0.9527159862792308,
+     "theta_mean_start": 0.6224621293854193,
+     "theta_mean_end": 0.6186023436023751,
+     "theta_change": -0.006200836325344294,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 400,
+     "rate": 0.04001442356121916,
+     "rate_over_target": 0.2667628237414611,
+     "theta_mean_start": 0.6186023436023751,
+     "theta_mean_end": 0.5616531361810446,
+     "theta_change": -0.09206109225143233,
+     "rest_fraction_end": 0.1685,
+     "settled": false
+    }
+   ]
+  },
+  "102_t0.25": {
+   "summary": {
+    "label": "Stage 3 quiet-background ports probe (development run, not counted)",
+    "layout": 102,
+    "target": 0.25,
+    "status": "settled",
+    "windows": 100,
+    "world_seed": 102700,
+    "rule": {
+     "chunk": 50,
+     "min": 100,
+     "max": 400,
+     "rate_tol": 0.05,
+     "theta_tol": 0.005
+    },
+    "seconds_last_session": 555.022054500063
+   },
+   "chunks": [
+    {
+     "windows": 50,
+     "done": 50,
+     "rate": 0.34056257205657203,
+     "rate_over_target": 1.3622502882262881,
+     "theta_mean_start": 0.49798403711919925,
+     "theta_mean_end": 0.5211759130406135,
+     "theta_change": 0.04657152477331916,
+     "rest_fraction_end": 0.2465,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 100,
+     "rate": 0.25084674266896584,
+     "rate_over_target": 1.0033869706758634,
+     "theta_mean_start": 0.5211759130406135,
+     "theta_mean_end": 0.5229124083481504,
+     "theta_change": 0.0033318794366492543,
+     "rest_fraction_end": 0.0,
+     "settled": true
+    }
+   ]
+  },
+  "102_t0.15": {
+   "summary": {
+    "label": "Stage 3 quiet-background ports probe (development run, not counted)",
+    "layout": 102,
+    "target": 0.15,
+    "status": "not settled",
+    "windows": 400,
+    "world_seed": 102700,
+    "rule": {
+     "chunk": 50,
+     "min": 100,
+     "max": 400,
+     "rate_tol": 0.05,
+     "theta_tol": 0.005
+    },
+    "seconds_last_session": 2145.764848599909
+   },
+   "chunks": [
+    {
+     "windows": 50,
+     "done": 50,
+     "rate": 0.19150717363872743,
+     "rate_over_target": 1.2767144909248496,
+     "theta_mean_start": 0.49798403711919925,
+     "theta_mean_end": 0.5193038669149096,
+     "theta_change": 0.04281227550795408,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 100,
+     "rate": 0.24775793665009477,
+     "rate_over_target": 1.6517195776672986,
+     "theta_mean_start": 0.5193038669149096,
+     "theta_mean_end": 0.5630553288365612,
+     "theta_change": 0.08425021400585964,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 150,
+     "rate": 0.21766418659837836,
+     "rate_over_target": 1.4510945773225223,
+     "theta_mean_start": 0.5630553288365612,
+     "theta_mean_end": 0.5931323080409565,
+     "theta_change": 0.05341744880834942,
+     "rest_fraction_end": 0.2115,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 200,
+     "rate": 0.10010908741690254,
+     "rate_over_target": 0.6673939161126836,
+     "theta_mean_start": 0.5931323080409565,
+     "theta_mean_end": 0.5711026278279936,
+     "theta_change": -0.037141258222342044,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 250,
+     "rate": 0.12442698229613741,
+     "rate_over_target": 0.8295132153075828,
+     "theta_mean_start": 0.5711026278279936,
+     "theta_mean_end": 0.5595755431161837,
+     "theta_change": -0.020183911174860847,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 300,
+     "rate": 0.2166229800611193,
+     "rate_over_target": 1.444153200407462,
+     "theta_mean_start": 0.5595755431161837,
+     "theta_mean_end": 0.5888863149867991,
+     "theta_change": 0.05238036621005371,
+     "rest_fraction_end": 0.178,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 350,
+     "rate": 0.10468967589960977,
+     "rate_over_target": 0.6979311726640651,
+     "theta_mean_start": 0.5888863149867991,
+     "theta_mean_end": 0.5677847119574572,
+     "theta_change": -0.035833067422894604,
+     "rest_fraction_end": 0.0815,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 400,
+     "rate": 0.16353065025443514,
+     "rate_over_target": 1.0902043350295676,
+     "theta_mean_start": 0.5677847119574572,
+     "theta_mean_end": 0.5754014275390009,
+     "theta_change": 0.013414795117122624,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    }
+   ]
+  },
+  "103_t0.25": {
+   "summary": {
+    "label": "Stage 3 quiet-background ports probe (development run, not counted)",
+    "layout": 103,
+    "target": 0.25,
+    "status": "settled",
+    "windows": 150,
+    "world_seed": 103700,
+    "rule": {
+     "chunk": 50,
+     "min": 100,
+     "max": 400,
+     "rate_tol": 0.05,
+     "theta_tol": 0.005
+    },
+    "seconds_last_session": 831.5012256000191
+   },
+   "chunks": [
+    {
+     "windows": 50,
+     "done": 50,
+     "rate": 0.40512578064767885,
+     "rate_over_target": 1.6205031225907154,
+     "theta_mean_start": 0.4968403093003154,
+     "theta_mean_end": 0.537268751151363,
+     "theta_change": 0.08137109870972759,
+     "rest_fraction_end": 0.216,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 100,
+     "rate": 0.31536393329243817,
+     "rate_over_target": 1.2614557331697527,
+     "theta_mean_start": 0.537268751151363,
+     "theta_mean_end": 0.5552394440592587,
+     "theta_change": 0.03344823771973471,
+     "rest_fraction_end": 0.195,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 150,
+     "rate": 0.25531088568574595,
+     "rate_over_target": 1.0212435427429838,
+     "theta_mean_start": 0.5552394440592587,
+     "theta_mean_end": 0.5567692266603641,
+     "theta_change": 0.002755176379259705,
+     "rest_fraction_end": 0.0115,
+     "settled": true
+    }
+   ]
+  },
+  "103_t0.15": {
+   "summary": {
+    "label": "Stage 3 quiet-background ports probe (development run, not counted)",
+    "layout": 103,
+    "target": 0.15,
+    "status": "settled",
+    "windows": 250,
+    "world_seed": 103700,
+    "rule": {
+     "chunk": 50,
+     "min": 100,
+     "max": 400,
+     "rate_tol": 0.05,
+     "theta_tol": 0.005
+    },
+    "seconds_last_session": 1338.3513678999152
+   },
+   "chunks": [
+    {
+     "windows": 50,
+     "done": 50,
+     "rate": 0.26520354825842773,
+     "rate_over_target": 1.768023655056185,
+     "theta_mean_start": 0.4968403093003154,
+     "theta_mean_end": 0.5509223278490524,
+     "theta_change": 0.10885191385718884,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 100,
+     "rate": 0.2371241847203785,
+     "rate_over_target": 1.5808278981358568,
+     "theta_mean_start": 0.5509223278490524,
+     "theta_mean_end": 0.5922997118213654,
+     "theta_change": 0.07510565805866198,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 150,
+     "rate": 0.17198355067451968,
+     "rate_over_target": 1.1465570044967979,
+     "theta_mean_start": 0.5922997118213654,
+     "theta_mean_end": 0.6031444161636482,
+     "theta_change": 0.018309487791129397,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 200,
+     "rate": 0.18239041401598619,
+     "rate_over_target": 1.215936093439908,
+     "theta_mean_start": 0.6031444161636482,
+     "theta_mean_end": 0.6185976636390106,
+     "theta_change": 0.02562113991480519,
+     "rest_fraction_end": 0.0,
+     "settled": false
+    },
+    {
+     "windows": 50,
+     "done": 250,
+     "rate": 0.14717986611956133,
+     "rate_over_target": 0.9811991074637422,
+     "theta_mean_start": 0.6185976636390106,
+     "theta_mean_end": 0.6172347289526925,
+     "theta_change": -0.002203265169642532,
+     "rest_fraction_end": 0.0,
+     "settled": true
+    }
+   ]
+  }
+ },
+ "runs": {
+  "101_t0.45_none_x1": {
+   "nose": {
+    "lean": 0.33579163996607087,
+    "se": 0.0134662469308212,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.012255332294313095,
+    "se": 0.0035148968634182223,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": 0.005020991609012412,
+    "se": 0.0022400635465073373,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": 0.0019193815309914986,
+    "se": 0.001638349593679335,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": 0.0018030206187042153,
+    "se": 0.0018012729761028043,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": 0.0009237353522046632,
+    "se": 0.0018589811241026607,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": -0.0032637846119866172,
+    "se": 0.004429652410176363,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.0011256694467306693,
+    "se": 0.002752336576263096,
+    "points": 298
+   },
+   "move_toward": 0.4666666666666667,
+   "move_tie": 0.06666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.2777216468805255,
+   "nose_firings_per_point_window": 16.495833333333334,
+   "firings_per_window": 22482.302631578947,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.4498216847162976,
+   "resting_fraction": 0.2657071053981781,
+   "theta_mean_end": 0.4974597420075594,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "102_t0.45_none_x1": {
+   "nose": {
+    "lean": 0.3312889789744734,
+    "se": 0.011248061192774729,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.007661884791258525,
+    "se": 0.002980744059539336,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": 0.0014758404913259486,
+    "se": 0.002154460469991575,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": -0.00048568651495614623,
+    "se": 0.0018355213967697832,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": -0.0004196766164209914,
+    "se": 0.0016861482757219196,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": -0.0010572708237166842,
+    "se": 0.0016763563289321091,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": 0.011738760038172973,
+    "se": 0.004697711099988874,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.0013985424722386874,
+    "se": 0.0023378833904592407,
+    "points": 350
+   },
+   "move_toward": 0.5833333333333334,
+   "move_tie": 0.03333333333333333,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.2666920296747195,
+   "nose_firings_per_point_window": 16.428125,
+   "firings_per_window": 22476.947368421053,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.4497145376177437,
+   "resting_fraction": 0.26563313603401184,
+   "theta_mean_end": 0.49791163540063543,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "103_t0.45_none_x1": {
+   "nose": {
+    "lean": 0.3362584403381893,
+    "se": 0.009022825035160957,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.013741878943537086,
+    "se": 0.0030568427350074643,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.0016829549685859133,
+    "se": 0.002632047236043092,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": -0.0016716842859913206,
+    "se": 0.0022154273169375967,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": -0.0007523457770719361,
+    "se": 0.00218586310850936,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -0.0015426492833203187,
+    "se": 0.0021368131962250713,
+    "points": 984
+   },
+   "muscle": {
+    "lean": 0.0018474158413962292,
+    "se": 0.005329577928334408,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.00010148470356573271,
+    "se": 0.0027143746954322923,
+    "points": 374
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.06666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.2672293438253586,
+   "nose_firings_per_point_window": 16.414583333333333,
+   "firings_per_window": 22504.92105263158,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.4502742298327941,
+   "resting_fraction": 0.2659493088722229,
+   "theta_mean_end": 0.4968939175033621,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "101_t0.45_none_x5": {
+   "nose": {
+    "lean": 0.5352351278629469,
+    "se": 0.010513080600363062,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.0072078791653797,
+    "se": 0.002844267777921812,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": -0.0005044705726041654,
+    "se": 0.001892253965699492,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": 0.0006154097482359289,
+    "se": 0.0014842653430289742,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": -8.919981678010003e-05,
+    "se": 0.001665747898105515,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": 0.0009956559562671469,
+    "se": 0.001732612124053016,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": 0.0018200227677611395,
+    "se": 0.003876832322194618,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.0021542629052802723,
+    "se": 0.002173589246417288,
+    "points": 298
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.05,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 4.669451965269349,
+   "nose_firings_per_point_window": 22.314583333333335,
+   "firings_per_window": 22542.644736842107,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.4510289982149904,
+   "resting_fraction": 0.26641708612442017,
+   "theta_mean_end": 0.49777643191489507,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "102_t0.45_none_x5": {
+   "nose": {
+    "lean": 0.5282858847546047,
+    "se": 0.006446488655711636,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.01991869465211394,
+    "se": 0.002656507488822907,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": -0.0026267147327825417,
+    "se": 0.0022483131894195,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": -0.000472563282200765,
+    "se": 0.0018505404406414013,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.0004206025380077763,
+    "se": 0.0017614694620617457,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": -0.0017465960563006755,
+    "se": 0.0016974711158112773,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": -0.000728274471732493,
+    "se": 0.005476096052745476,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0008756073945771494,
+    "se": 0.002422612691857529,
+    "points": 350
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.016666666666666666,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 4.649150570165231,
+   "nose_firings_per_point_window": 22.380208333333332,
+   "firings_per_window": 22561.552631578947,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.45140730381848393,
+   "resting_fraction": 0.2666035294532776,
+   "theta_mean_end": 0.4982822636847761,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "103_t0.45_none_x5": {
+   "nose": {
+    "lean": 0.53759743524792,
+    "se": 0.004553797664299787,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.008462256082812697,
+    "se": 0.0028134477703527553,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.0012271842702182428,
+    "se": 0.0025122612639298996,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 9.862876770740103e-05,
+    "se": 0.0021584289547330374,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": -0.000975013437148925,
+    "se": 0.002042605774280776,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -0.0010622366080884627,
+    "se": 0.0019663421621407984,
+    "points": 984
+   },
+   "muscle": {
+    "lean": -0.0010512141470896917,
+    "se": 0.005814626257402185,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.003004734061043815,
+    "se": 0.002978715750768666,
+    "points": 374
+   },
+   "move_toward": 0.5166666666666667,
+   "move_tie": 0.03333333333333333,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 4.679969985461708,
+   "nose_firings_per_point_window": 22.211458333333333,
+   "firings_per_window": 22576.5,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.45170636795597086,
+   "resting_fraction": 0.26680463552474976,
+   "theta_mean_end": 0.49715788505908004,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "101_t0.45_a2_x1": {
+   "nose": {
+    "lean": 0.4925850353314989,
+    "se": 0.014139057092438371,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.043030470738668655,
+    "se": 0.007469884979294268,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": 0.0011970351464907908,
+    "se": 0.0026222364542511675,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": 0.0035692967009356424,
+    "se": 0.0016019718149746127,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": 0.0010684639495335824,
+    "se": 0.001849732400810626,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": -0.0036493932172847465,
+    "se": 0.001918764162769737,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": -0.005154130693643472,
+    "se": 0.005294499725081418,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.004966021031502182,
+    "se": 0.003011820862198663,
+    "points": 298
+   },
+   "move_toward": 0.38333333333333336,
+   "move_tie": 0.016666666666666666,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.518157262905162,
+   "nose_firings_per_point_window": 13.883333333333333,
+   "firings_per_window": 15817.75,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.31647856849979217,
+   "resting_fraction": 0.18693667650222778,
+   "theta_mean_end": 0.47085955562944526,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 418,
+    "reached_pairs": 5363,
+    "reached_per_calming_point_mean": 12.830143540669857,
+    "longest_delay_steps": 602,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2212,
+    "reached_per_calming_point_local": 5.291866028708134,
+    "share_pairs_crossing_mirror": 0.07233273056057866,
+    "calming_points_reaching_any": 418
+   }
+  },
+  "102_t0.45_a2_x1": {
+   "nose": {
+    "lean": 0.5412556473257757,
+    "se": 0.011032013530462122,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.002215750524355506,
+    "se": 0.00629034567759348,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": 0.0029058286749056783,
+    "se": 0.002823102401541401,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": 0.0021023016228669186,
+    "se": 0.002078122013609313,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.0018652082381683185,
+    "se": 0.0016914186710773375,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": 0.0028168195863030494,
+    "se": 0.001983150816469089,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": 0.005344249163909947,
+    "se": 0.006904442440853718,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.0040743782734458224,
+    "se": 0.002851712289220751,
+    "points": 350
+   },
+   "move_toward": 0.5666666666666667,
+   "move_tie": 0.08333333333333333,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.51237792414263,
+   "nose_firings_per_point_window": 13.759375,
+   "firings_per_window": 16430.565789473683,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.3287396716153871,
+   "resting_fraction": 0.19416214525699615,
+   "theta_mean_end": 0.4736685727297228,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 396,
+    "reached_pairs": 4918,
+    "reached_per_calming_point_mean": 12.419191919191919,
+    "longest_delay_steps": 480,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2063,
+    "reached_per_calming_point_local": 5.209595959595959,
+    "share_pairs_crossing_mirror": 0.07125545322346098,
+    "calming_points_reaching_any": 396
+   }
+  },
+  "103_t0.45_a2_x1": {
+   "nose": {
+    "lean": 0.40852438589888035,
+    "se": 0.009298658502491822,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.022325320137450984,
+    "se": 0.005234033661461674,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.0048822849325732935,
+    "se": 0.0027508470017830315,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.0037021253759307315,
+    "se": 0.0021746488134757195,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": -7.470479230577143e-05,
+    "se": 0.001914038637631868,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -2.669935614627028e-05,
+    "se": 0.001547120441008261,
+    "points": 984
+   },
+   "muscle": {
+    "lean": -0.001707158893962057,
+    "se": 0.007100388131694513,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0002668017152540605,
+    "se": 0.0031478062158745786,
+    "points": 374
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.06666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.3488921912996488,
+   "nose_firings_per_point_window": 15.420833333333333,
+   "firings_per_window": 16247.763157894737,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.3250821909269137,
+   "resting_fraction": 0.1920185387134552,
+   "theta_mean_end": 0.4718890645375025,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 394,
+    "reached_pairs": 4988,
+    "reached_per_calming_point_mean": 12.65989847715736,
+    "longest_delay_steps": 595,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2080,
+    "reached_per_calming_point_local": 5.279187817258883,
+    "share_pairs_crossing_mirror": 0.0625,
+    "calming_points_reaching_any": 394
+   }
+  },
+  "101_t0.45_a2_x5": {
+   "nose": {
+    "lean": 0.6769264613513973,
+    "se": 0.007898347008691924,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.15868304569750583,
+    "se": 0.006305207920885475,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": -0.008088065163906477,
+    "se": 0.0033977449177511553,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": -0.0022423933887304737,
+    "se": 0.00226868488036387,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": -0.0001530981217992347,
+    "se": 0.0026561410310693904,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": -0.0006577454829722607,
+    "se": 0.002420763761967838,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": 0.003514520922850338,
+    "se": 0.005576828266488721,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.004255707029283778,
+    "se": 0.0032399401313894494,
+    "points": 298
+   },
+   "move_toward": 0.4166666666666667,
+   "move_tie": 0.06666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.166520324363411,
+   "nose_firings_per_point_window": 20.167708333333334,
+   "firings_per_window": 15578.0,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.3116816955692031,
+   "resting_fraction": 0.18410390615463257,
+   "theta_mean_end": 0.4699450287588568,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 418,
+    "reached_pairs": 5363,
+    "reached_per_calming_point_mean": 12.830143540669857,
+    "longest_delay_steps": 602,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2212,
+    "reached_per_calming_point_local": 5.291866028708134,
+    "share_pairs_crossing_mirror": 0.07233273056057866,
+    "calming_points_reaching_any": 418
+   }
+  },
+  "102_t0.45_a2_x5": {
+   "nose": {
+    "lean": 0.7099180248979908,
+    "se": 0.004451573241024451,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.0693951085523235,
+    "se": 0.0050552251782142316,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": -0.0021611609336058294,
+    "se": 0.002752064975316368,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": 0.001160568648606898,
+    "se": 0.0019075828377322897,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.00020224359115034174,
+    "se": 0.0015250420332748164,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": 0.0009681862451110905,
+    "se": 0.00189042348914082,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": -0.002700873817296014,
+    "se": 0.006270605294515713,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.000915952850383722,
+    "se": 0.0028384892224697944,
+    "points": 350
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.06666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.176833376522415,
+   "nose_firings_per_point_window": 20.098958333333332,
+   "firings_per_window": 16490.473684210527,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.32993829751149445,
+   "resting_fraction": 0.1948811262845993,
+   "theta_mean_end": 0.4739152959690963,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 396,
+    "reached_pairs": 4918,
+    "reached_per_calming_point_mean": 12.419191919191919,
+    "longest_delay_steps": 480,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2063,
+    "reached_per_calming_point_local": 5.209595959595959,
+    "share_pairs_crossing_mirror": 0.07125545322346098,
+    "calming_points_reaching_any": 396
+   }
+  },
+  "103_t0.45_a2_x5": {
+   "nose": {
+    "lean": 0.6023903672732028,
+    "se": 0.004362466861590178,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.10190233237206474,
+    "se": 0.004341781229647984,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": -0.01074156513177649,
+    "se": 0.0028764530504182613,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": -6.524303680513488e-05,
+    "se": 0.0019770639411516083,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": 0.0011055792470843345,
+    "se": 0.001873904838721135,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -0.0011550473996566751,
+    "se": 0.0015727789662535352,
+    "points": 984
+   },
+   "muscle": {
+    "lean": 0.002568823328312172,
+    "se": 0.006168104067324949,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.0016280928033721984,
+    "se": 0.00290977525873921,
+    "points": 374
+   },
+   "move_toward": 0.5166666666666667,
+   "move_tie": 0.06666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 4.879994131742383,
+   "nose_firings_per_point_window": 21.301041666666666,
+   "firings_per_window": 16320.328947368422,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.32653407360142106,
+   "resting_fraction": 0.1928803026676178,
+   "theta_mean_end": 0.4722067543293698,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 394,
+    "reached_pairs": 4988,
+    "reached_per_calming_point_mean": 12.65989847715736,
+    "longest_delay_steps": 595,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2080,
+    "reached_per_calming_point_local": 5.279187817258883,
+    "share_pairs_crossing_mirror": 0.0625,
+    "calming_points_reaching_any": 394
+   }
+  },
+  "101_t0.25_none_x1": {
+   "nose": {
+    "lean": 0.5328299214242094,
+    "se": 0.028497870898679528,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.007081486731415527,
+    "se": 0.0044803128129408945,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": 0.0008211517167086013,
+    "se": 0.0027451952108474053,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": -0.00048177897257639657,
+    "se": 0.002085135250908052,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": 8.165888896385573e-05,
+    "se": 0.0024617458902772634,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": -0.0009126561412965695,
+    "se": 0.0029051253109574266,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": 0.0010160387436469677,
+    "se": 0.006722411188667162,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0007581238163355691,
+    "se": 0.003915808807114193,
+    "points": 298
+   },
+   "move_toward": 0.43333333333333335,
+   "move_tie": 0.06666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.5399954334424233,
+   "nose_firings_per_point_window": 13.686458333333333,
+   "firings_per_window": 12925.355263157895,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.25860807833196664,
+   "resting_fraction": 0.1527704894542694,
+   "theta_mean_end": 0.5621447286295039,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "102_t0.25_none_x1": {
+   "nose": {
+    "lean": 0.4016022220742276,
+    "se": 0.013587028387021562,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.0021008367881864415,
+    "se": 0.003790303234965029,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": -0.0005999957782727777,
+    "se": 0.002302198853823702,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": -0.0013050342337589393,
+    "se": 0.001635694816145588,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": -0.0009791111031856037,
+    "se": 0.001722373242540784,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": -0.002202896431217953,
+    "se": 0.0019273891876641167,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": -0.002887983770398531,
+    "se": 0.005252529781955365,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0011910367952610815,
+    "se": 0.002262951288813427,
+    "points": 350
+   },
+   "move_toward": 0.45,
+   "move_tie": 0.13333333333333333,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.3773441809156095,
+   "nose_firings_per_point_window": 15.108333333333333,
+   "firings_per_window": 16424.197368421053,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.32861225344413386,
+   "resting_fraction": 0.19406908750534058,
+   "theta_mean_end": 0.5537640960494807,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "103_t0.25_none_x1": {
+   "nose": {
+    "lean": 0.5356900166128424,
+    "se": 0.012182178149053487,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.010548113390971784,
+    "se": 0.004254165789703792,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.0035745124697155184,
+    "se": 0.003168415483693068,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.003816727409796314,
+    "se": 0.0028119703456204585,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": 0.0017114018464069597,
+    "se": 0.002594907129961408,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": 0.0020909388208172758,
+    "se": 0.002396160481822804,
+    "points": 984
+   },
+   "muscle": {
+    "lean": 0.009907437370545901,
+    "se": 0.005634434677542992,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.003539415745712664,
+    "se": 0.0038484325492306806,
+    "points": 374
+   },
+   "move_toward": 0.5666666666666667,
+   "move_tie": 0.21666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.5428416904890674,
+   "nose_firings_per_point_window": 13.482291666666667,
+   "firings_per_window": 13718.105263157895,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.27446927130683413,
+   "resting_fraction": 0.16208243370056152,
+   "theta_mean_end": 0.5672893169541707,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "101_t0.25_none_x5": {
+   "nose": {
+    "lean": 0.7865853353444561,
+    "se": 0.016417055119547237,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.009293565545538453,
+    "se": 0.007001849192239132,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": -0.008074024184044348,
+    "se": 0.010656889997380247,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": -0.004714358184521983,
+    "se": 0.012709335805591963,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": -0.0012826806748306371,
+    "se": 0.0048728832667644,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": -0.0009679727729691445,
+    "se": 0.005910373171063331,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": 0.005327678898683545,
+    "se": 0.006510833534155512,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.00029211777358491894,
+    "se": 0.00308179960322552,
+    "points": 298
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.18333333333333332,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.358313691879151,
+   "nose_firings_per_point_window": 19.445833333333333,
+   "firings_per_window": 12811.473684210527,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.2563295571084197,
+   "resting_fraction": 0.15141555666923523,
+   "theta_mean_end": 0.5598647006458091,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "102_t0.25_none_x5": {
+   "nose": {
+    "lean": 0.7029701018368881,
+    "se": 0.02164987934214595,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.058490725904848016,
+    "se": 0.037121092844342465,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": -0.004242827140742262,
+    "se": 0.0028471271576915565,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": 0.0013344024922251271,
+    "se": 0.004274813200097907,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.00154355411584748,
+    "se": 0.0062625765350115825,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": -0.0008420518521505237,
+    "se": 0.0041312587833562476,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": -0.006287297191744947,
+    "se": 0.004491750448334835,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0001553336525994425,
+    "se": 0.0032482154951956202,
+    "points": 350
+   },
+   "move_toward": 0.3,
+   "move_tie": 0.25,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.148814432989691,
+   "nose_firings_per_point_window": 20.208333333333332,
+   "firings_per_window": 13165.592105263158,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.2634146919078788,
+   "resting_fraction": 0.1555929183959961,
+   "theta_mean_end": 0.5290251058044525,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "103_t0.25_none_x5": {
+   "nose": {
+    "lean": 0.7946815571479556,
+    "se": 0.017227997769243886,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.013827002421022019,
+    "se": 0.003337225953846837,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.002968240051435908,
+    "se": 0.00314545106152004,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.021971282289639286,
+    "se": 0.0076169672548580545,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": 0.026388998625647336,
+    "se": 0.008539963110992038,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -0.022893815989288427,
+    "se": 0.006857102550235635,
+    "points": 984
+   },
+   "muscle": {
+    "lean": -0.0015039367944890219,
+    "se": 0.005664805715981349,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0008929478105105066,
+    "se": 0.003398231251844209,
+    "points": 374
+   },
+   "move_toward": 0.38333333333333336,
+   "move_tie": 0.21666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.4405735470504855,
+   "nose_firings_per_point_window": 19.10625,
+   "firings_per_window": 13921.763157894737,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.2785440201800934,
+   "resting_fraction": 0.1645091474056244,
+   "theta_mean_end": 0.5691401205360664,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "101_t0.25_a2_x1": {
+   "nose": {
+    "lean": 0.6234074908295169,
+    "se": 0.01816203497985608,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.06877698061582035,
+    "se": 0.012550106897853975,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": 0.0004291353679604093,
+    "se": 0.003540740739048798,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": 0.0023740025571369894,
+    "se": 0.002130650866233147,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": -3.656268537532287e-05,
+    "se": 0.002898826453423664,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": -0.0005294619529237765,
+    "se": 0.0029689611736250132,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": 0.001964404389427854,
+    "se": 0.009686445023607566,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.005524583290974238,
+    "se": 0.004911413164110408,
+    "points": 298
+   },
+   "move_toward": 0.3,
+   "move_tie": 0.13333333333333333,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.701766190075694,
+   "nose_firings_per_point_window": 12.385416666666666,
+   "firings_per_window": 10011.96052631579,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.2003174241118267,
+   "resting_fraction": 0.1183336153626442,
+   "theta_mean_end": 0.537215132168921,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 418,
+    "reached_pairs": 5363,
+    "reached_per_calming_point_mean": 12.830143540669857,
+    "longest_delay_steps": 602,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2212,
+    "reached_per_calming_point_local": 5.291866028708134,
+    "share_pairs_crossing_mirror": 0.07233273056057866,
+    "calming_points_reaching_any": 418
+   }
+  },
+  "102_t0.25_a2_x1": {
+   "nose": {
+    "lean": 0.6051918872497266,
+    "se": 0.01128890866040746,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.026360051353343586,
+    "se": 0.005955474963703341,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": -0.0003297703188956157,
+    "se": 0.003359275623328088,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": 0.004546954151655715,
+    "se": 0.002334408695793529,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.0020660186202536776,
+    "se": 0.002048162257216304,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": 0.0031334025679955607,
+    "se": 0.0026359796877210547,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": 0.0004070983618702662,
+    "se": 0.005425804134608371,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.00015084895961826796,
+    "se": 0.0032644709399453505,
+    "points": 350
+   },
+   "move_toward": 0.5333333333333333,
+   "move_tie": 0.11666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.59816,
+   "nose_firings_per_point_window": 13.020833333333334,
+   "firings_per_window": 12061.03947368421,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.24131501049460674,
+   "resting_fraction": 0.142539843916893,
+   "theta_mean_end": 0.5197638007765575,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 396,
+    "reached_pairs": 4918,
+    "reached_per_calming_point_mean": 12.419191919191919,
+    "longest_delay_steps": 480,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2063,
+    "reached_per_calming_point_local": 5.209595959595959,
+    "share_pairs_crossing_mirror": 0.07125545322346098,
+    "calming_points_reaching_any": 396
+   }
+  },
+  "103_t0.25_a2_x1": {
+   "nose": {
+    "lean": 0.5715278997615671,
+    "se": 0.011035874929696836,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.030253691046607138,
+    "se": 0.006523862915505079,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.012197692589070438,
+    "se": 0.003620211294431686,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.006191526538248879,
+    "se": 0.002653457725157672,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": 0.0007055046286116445,
+    "se": 0.0027146849623789727,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": 0.0022595039487810498,
+    "se": 0.0025655639746062805,
+    "points": 984
+   },
+   "muscle": {
+    "lean": -0.0007986327200270212,
+    "se": 0.006330046994355463,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.0010032244109413335,
+    "se": 0.004016527039310554,
+    "points": 374
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.06666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.572609859820444,
+   "nose_firings_per_point_window": 13.227083333333333,
+   "firings_per_window": 10010.328947368422,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.2002847797869602,
+   "resting_fraction": 0.11828169226646423,
+   "theta_mean_end": 0.5371093057081291,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 394,
+    "reached_pairs": 4988,
+    "reached_per_calming_point_mean": 12.65989847715736,
+    "longest_delay_steps": 595,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2080,
+    "reached_per_calming_point_local": 5.279187817258883,
+    "share_pairs_crossing_mirror": 0.0625,
+    "calming_points_reaching_any": 394
+   }
+  },
+  "101_t0.25_a2_x5": {
+   "nose": {
+    "lean": 0.8514144407884126,
+    "se": 0.017015307844310906,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.1122853005820543,
+    "se": 0.02275487694482323,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": 0.03596399832264709,
+    "se": 0.012986180549324166,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": 0.06596891309679266,
+    "se": 0.0183010789052442,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": 0.01297065939920726,
+    "se": 0.004833240165019801,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": -0.023760489043045674,
+    "se": 0.00875352764293036,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": -0.01173010612290509,
+    "se": 0.007040327962129654,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.004035233479637277,
+    "se": 0.004340817590604529,
+    "points": 298
+   },
+   "move_toward": 0.18333333333333332,
+   "move_tie": 0.25,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.629410771568462,
+   "nose_firings_per_point_window": 18.509375,
+   "firings_per_window": 7658.078947368421,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.15322140397474693,
+   "resting_fraction": 0.0905337929725647,
+   "theta_mean_end": 0.5197177677896662,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 418,
+    "reached_pairs": 5363,
+    "reached_per_calming_point_mean": 12.830143540669857,
+    "longest_delay_steps": 602,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2212,
+    "reached_per_calming_point_local": 5.291866028708134,
+    "share_pairs_crossing_mirror": 0.07233273056057866,
+    "calming_points_reaching_any": 418
+   }
+  },
+  "102_t0.25_a2_x5": {
+   "nose": {
+    "lean": 0.8266435589615662,
+    "se": 0.0132536610218699,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.048598754062172504,
+    "se": 0.02498224137618179,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": 0.011055488835100661,
+    "se": 0.006845570656854209,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": -0.005285268610974454,
+    "se": 0.01158846887588558,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": -0.007365812341071559,
+    "se": 0.01388041141562371,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": 0.01761925010381619,
+    "se": 0.011045115667018723,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": 0.0031954375911840208,
+    "se": 0.005651181272462983,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0008327883639199368,
+    "se": 0.003604461112813332,
+    "points": 350
+   },
+   "move_toward": 0.4166666666666667,
+   "move_tie": 0.21666666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.492521720004399,
+   "nose_firings_per_point_window": 18.94375,
+   "firings_per_window": 10339.223684210527,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.20686524385441007,
+   "resting_fraction": 0.12216459959745407,
+   "theta_mean_end": 0.5057408576232673,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 396,
+    "reached_pairs": 4918,
+    "reached_per_calming_point_mean": 12.419191919191919,
+    "longest_delay_steps": 480,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2063,
+    "reached_per_calming_point_local": 5.209595959595959,
+    "share_pairs_crossing_mirror": 0.07125545322346098,
+    "calming_points_reaching_any": 396
+   }
+  },
+  "103_t0.25_a2_x5": {
+   "nose": {
+    "lean": 0.8633382724749069,
+    "se": 0.015415994415302905,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.0687493290535364,
+    "se": 0.009691340147990024,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": -0.04064181475627766,
+    "se": 0.022598852393543447,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.0004724245906684438,
+    "se": 0.009925354900622931,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": -0.001843799987996303,
+    "se": 0.012550087084758264,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -0.00923569800229486,
+    "se": 0.012495380907299163,
+    "points": 984
+   },
+   "muscle": {
+    "lean": 0.005934272389766267,
+    "se": 0.007166718298468608,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.006397331779368848,
+    "se": 0.013835937400818201,
+    "points": 374
+   },
+   "move_toward": 0.4,
+   "move_tie": 0.31666666666666665,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.652920183538209,
+   "nose_firings_per_point_window": 18.388541666666665,
+   "firings_per_window": 7337.460526315789,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.14680653087778936,
+   "resting_fraction": 0.08670851588249207,
+   "theta_mean_end": 0.5161131745672719,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 394,
+    "reached_pairs": 4988,
+    "reached_per_calming_point_mean": 12.65989847715736,
+    "longest_delay_steps": 595,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2080,
+    "reached_per_calming_point_local": 5.279187817258883,
+    "share_pairs_crossing_mirror": 0.0625,
+    "calming_points_reaching_any": 394
+   }
+  },
+  "101_t0.15_none_x1": {
+   "nose": {
+    "lean": 0.6610865983113083,
+    "se": 0.029680482168264955,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.00346955628253272,
+    "se": 0.0064211110910918886,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": 0.005183595920873918,
+    "se": 0.0073593023021137505,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": 0.0017452519341991102,
+    "se": 0.009186584024456003,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": -0.001070628046199628,
+    "se": 0.005122058516821413,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": -0.0014858512510806943,
+    "se": 0.006327887874105279,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": 0.010265725666336555,
+    "se": 0.0075171803378297555,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.00021385436458889502,
+    "se": 0.00522351069556956,
+    "points": 298
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.13333333333333333,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.7103972950126796,
+   "nose_firings_per_point_window": 12.322916666666666,
+   "firings_per_window": 11151.434210526315,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.2231157993815162,
+   "resting_fraction": 0.131815105676651,
+   "theta_mean_end": 0.6196781445886632,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "102_t0.15_none_x1": {
+   "nose": {
+    "lean": 0.673319791126217,
+    "se": 0.024548583753202076,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.023395448977068564,
+    "se": 0.022526530286334452,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": -0.0008134698969814128,
+    "se": 0.003792902815698419,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": 0.004208034696114582,
+    "se": 0.0046530769088271515,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.007384743853582711,
+    "se": 0.007707738146602188,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": -0.0075883750958084285,
+    "se": 0.015294581120526682,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": -0.011884071307654372,
+    "se": 0.006456754212133557,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0018319940554530735,
+    "se": 0.003960893403698911,
+    "points": 350
+   },
+   "move_toward": 0.26666666666666666,
+   "move_tie": 0.25,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.7208200534068394,
+   "nose_firings_per_point_window": 12.092708333333333,
+   "firings_per_window": 8561.78947368421,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.17130267430122287,
+   "resting_fraction": 0.10118415206670761,
+   "theta_mean_end": 0.5918560612560043,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "103_t0.15_none_x1": {
+   "nose": {
+    "lean": 0.7826350094883175,
+    "se": 0.015993566202443216,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.011197335441287235,
+    "se": 0.005812567900887464,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.0079401370175495,
+    "se": 0.004019337077705611,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.011541342559979198,
+    "se": 0.005231815286244918,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": 0.011569362415883619,
+    "se": 0.005640058071511313,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -0.0003902304201940793,
+    "se": 0.004681719543519519,
+    "points": 984
+   },
+   "muscle": {
+    "lean": 0.004912874540080576,
+    "se": 0.007270615846799042,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.004938930269820113,
+    "se": 0.004819492836162451,
+    "points": 374
+   },
+   "move_toward": 0.21666666666666667,
+   "move_tie": 0.6333333333333333,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.8236529680365297,
+   "nose_firings_per_point_window": 11.40625,
+   "firings_per_window": 6100.855263157895,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.12206476523580367,
+   "resting_fraction": 0.07209992408752441,
+   "theta_mean_end": 0.5965400878866235,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "101_t0.15_none_x5": {
+   "nose": {
+    "lean": 0.9171068920166796,
+    "se": 0.011576788636211114,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.00417521552175279,
+    "se": 0.011647282638786664,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": -0.002407629917485249,
+    "se": 0.01592017730675698,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": -0.00625268790213207,
+    "se": 0.019127473054373453,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": 0.011555062262403222,
+    "se": 0.01278706321108355,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": 0.006919357330189425,
+    "se": 0.007376895307077298,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": 0.009354196207023071,
+    "se": 0.005066662296349125,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.0015853394905866974,
+    "se": 0.002424477721740921,
+    "points": 298
+   },
+   "move_toward": 0.36666666666666664,
+   "move_tie": 0.4166666666666667,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.769350559464759,
+   "nose_firings_per_point_window": 18.060416666666665,
+   "firings_per_window": 9182.947368421053,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.18373068469073217,
+   "resting_fraction": 0.10854422301054001,
+   "theta_mean_end": 0.5899644111061518,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "102_t0.15_none_x5": {
+   "nose": {
+    "lean": 0.9485183873793527,
+    "se": 0.008981835654605766,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.036317247830903406,
+    "se": 0.024234101587373037,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": 0.0025896145973229785,
+    "se": 0.0016364587247407775,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": 0.00860034491435575,
+    "se": 0.004532317698354523,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.01302311375732177,
+    "se": 0.007564185865542575,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": -0.019871976357903404,
+    "se": 0.013883075554599542,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": -0.0025091874427904596,
+    "se": 0.0049671207322617055,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0018726017798757727,
+    "se": 0.002998826236116507,
+    "points": 350
+   },
+   "move_toward": 0.23333333333333334,
+   "move_tie": 0.55,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.942471295139509,
+   "nose_firings_per_point_window": 17.509375,
+   "firings_per_window": 6616.921052631579,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.13239011253895025,
+   "resting_fraction": 0.07820268720388412,
+   "theta_mean_end": 0.5642657445354959,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "103_t0.15_none_x5": {
+   "nose": {
+    "lean": 0.9927129548537155,
+    "se": 0.002229104516289336,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.0010489752968148528,
+    "se": 0.001756577197981331,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.0194789848412118,
+    "se": 0.0031890281898343345,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.0618010485137469,
+    "se": 0.007080026807481727,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": 0.07179720293310596,
+    "se": 0.008150896171926006,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -0.06077652679437737,
+    "se": 0.006716400166051022,
+    "points": 984
+   },
+   "muscle": {
+    "lean": -0.006463345331636096,
+    "se": 0.004481590304263104,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.001458825981037678,
+    "se": 0.002689554382942743,
+    "points": 374
+   },
+   "move_toward": 0.11666666666666667,
+   "move_tie": 0.6666666666666666,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 6.074446067689311,
+   "nose_firings_per_point_window": 17.1125,
+   "firings_per_window": 4786.144736842105,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.09576028417117503,
+   "resting_fraction": 0.05656112730503082,
+   "theta_mean_end": 0.5774510130645375,
+   "calming": {
+    "enabled": false
+   }
+  },
+  "101_t0.15_a2_x1": {
+   "nose": {
+    "lean": 0.7381376183854234,
+    "se": 0.028877003887022416,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.04290298104518564,
+    "se": 0.03317129354599246,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": 0.03302293826527025,
+    "se": 0.030660334586518703,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": 0.011681141130476275,
+    "se": 0.009364846615267782,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": 0.007883787488943642,
+    "se": 0.003954383428064902,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": 0.00612975406560045,
+    "se": 0.005279321105419077,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": -0.0003270529963457086,
+    "se": 0.008428245136938226,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.006633461681538728,
+    "se": 0.0049503518174575985,
+    "points": 298
+   },
+   "move_toward": 0.36666666666666664,
+   "move_tie": 0.05,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.8329558836851163,
+   "nose_firings_per_point_window": 11.498958333333333,
+   "firings_per_window": 7778.644736842105,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.15563366162597284,
+   "resting_fraction": 0.09191802889108658,
+   "theta_mean_end": 0.567788843118613,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 418,
+    "reached_pairs": 5363,
+    "reached_per_calming_point_mean": 12.830143540669857,
+    "longest_delay_steps": 602,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2212,
+    "reached_per_calming_point_local": 5.291866028708134,
+    "share_pairs_crossing_mirror": 0.07233273056057866,
+    "calming_points_reaching_any": 418
+   }
+  },
+  "102_t0.15_a2_x1": {
+   "nose": {
+    "lean": 0.8077742377825994,
+    "se": 0.014975478837333654,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.005736886522256089,
+    "se": 0.018858280244382956,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": 0.016178051577090218,
+    "se": 0.0073615784579506155,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": 0.010535692413256224,
+    "se": 0.005090731249178269,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.004191457290177759,
+    "se": 0.0045340963968252025,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": -0.008218652667858517,
+    "se": 0.013622068085360118,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": -0.0022012379289857997,
+    "se": 0.005605803454342683,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.0018211041088125306,
+    "se": 0.006141396107857163,
+    "points": 350
+   },
+   "move_toward": 0.5333333333333333,
+   "move_tie": 0.1,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.8498935086582091,
+   "nose_firings_per_point_window": 11.248958333333333,
+   "firings_per_window": 6784.6973684210525,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.13574694952583027,
+   "resting_fraction": 0.08018884807825089,
+   "theta_mean_end": 0.565045401691179,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 396,
+    "reached_pairs": 4918,
+    "reached_per_calming_point_mean": 12.419191919191919,
+    "longest_delay_steps": 480,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2063,
+    "reached_per_calming_point_local": 5.209595959595959,
+    "share_pairs_crossing_mirror": 0.07125545322346098,
+    "calming_points_reaching_any": 396
+   }
+  },
+  "103_t0.15_a2_x1": {
+   "nose": {
+    "lean": 0.8410688961114605,
+    "se": 0.013433695355302356,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.0025086711231961586,
+    "se": 0.021583926997874304,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.03833883219877777,
+    "se": 0.016839481260479676,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.03296497734622134,
+    "se": 0.016447968390523468,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": 0.023346618133103486,
+    "se": 0.015550386380684064,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": 0.0007658600303531438,
+    "se": 0.00798681830853002,
+    "points": 984
+   },
+   "muscle": {
+    "lean": 0.010258005271035132,
+    "se": 0.006393789042992425,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.009996753595993661,
+    "se": 0.016845143041468467,
+    "points": 374
+   },
+   "move_toward": 0.36666666666666664,
+   "move_tie": 0.38333333333333336,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 1.8877859708829647,
+   "nose_firings_per_point_window": 11.01875,
+   "firings_per_window": 4133.381578947368,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.08269992161771894,
+   "resting_fraction": 0.048844728618860245,
+   "theta_mean_end": 0.5681129461879713,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 394,
+    "reached_pairs": 4988,
+    "reached_per_calming_point_mean": 12.65989847715736,
+    "longest_delay_steps": 595,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2080,
+    "reached_per_calming_point_local": 5.279187817258883,
+    "share_pairs_crossing_mirror": 0.0625,
+    "calming_points_reaching_any": 394
+   }
+  },
+  "101_t0.15_a2_x5": {
+   "nose": {
+    "lean": 0.9357095653121543,
+    "se": 0.014673206292082182,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": -0.05285697582852206,
+    "se": 0.03214347946403256,
+    "points": 46
+   },
+   "2 hops": {
+    "lean": 0.01969018352689491,
+    "se": 0.015411380032573207,
+    "points": 100
+   },
+   "3 hops": {
+    "lean": 0.03758357243286185,
+    "se": 0.021026749080956246,
+    "points": 246
+   },
+   "4 hops": {
+    "lean": 0.005557180440493633,
+    "se": 0.005765331660336769,
+    "points": 502
+   },
+   "5+ hops": {
+    "lean": -0.020716434698752114,
+    "se": 0.009119703195383426,
+    "points": 1074
+   },
+   "muscle": {
+    "lean": -0.012588171364932172,
+    "se": 0.009245797273108971,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.004426473622826766,
+    "se": 0.005049659115697061,
+    "points": 298
+   },
+   "move_toward": 0.11666666666666667,
+   "move_tie": 0.5,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 5.922380106571936,
+   "nose_firings_per_point_window": 17.59375,
+   "firings_per_window": 4791.3421052631575,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.35319028578890127,
+    0.30584373371068585
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.095864272141516,
+   "resting_fraction": 0.05664050579071045,
+   "theta_mean_end": 0.5289117059689684,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 418,
+    "reached_pairs": 5363,
+    "reached_per_calming_point_mean": 12.830143540669857,
+    "longest_delay_steps": 602,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2212,
+    "reached_per_calming_point_local": 5.291866028708134,
+    "share_pairs_crossing_mirror": 0.07233273056057866,
+    "calming_points_reaching_any": 418
+   }
+  },
+  "102_t0.15_a2_x5": {
+   "nose": {
+    "lean": 0.9726951840954197,
+    "se": 0.004595173348531138,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.0037903583996617765,
+    "se": 0.026037537926689464,
+    "points": 44
+   },
+   "2 hops": {
+    "lean": -0.001960342648774242,
+    "se": 0.00576227573924845,
+    "points": 117
+   },
+   "3 hops": {
+    "lean": 0.000961878521925686,
+    "se": 0.004761466610826228,
+    "points": 242
+   },
+   "4 hops": {
+    "lean": 0.0033984329134957095,
+    "se": 0.007557628152035308,
+    "points": 460
+   },
+   "5+ hops": {
+    "lean": 0.03671699521950677,
+    "se": 0.037637066550792055,
+    "points": 1105
+   },
+   "muscle": {
+    "lean": -0.0061688221927374215,
+    "se": 0.004800087705359084,
+    "points": 16
+   },
+   "output regions": {
+    "lean": 0.0003094970204388658,
+    "se": 0.004747251674798283,
+    "points": 350
+   },
+   "move_toward": 0.26666666666666666,
+   "move_tie": 0.5,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 6.012580509239752,
+   "nose_firings_per_point_window": 17.305208333333333,
+   "firings_per_window": 4574.434210526316,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3830817352168893,
+    0.2861114414119828
+   ],
+   "muscle_hops_from_nose": [
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   "rate_per_point_tu": 0.09152441975905837,
+   "resting_fraction": 0.05404537171125412,
+   "theta_mean_end": 0.5338457370291759,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 396,
+    "reached_pairs": 4918,
+    "reached_per_calming_point_mean": 12.419191919191919,
+    "longest_delay_steps": 480,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2063,
+    "reached_per_calming_point_local": 5.209595959595959,
+    "share_pairs_crossing_mirror": 0.07125545322346098,
+    "calming_points_reaching_any": 396
+   }
+  },
+  "103_t0.15_a2_x5": {
+   "nose": {
+    "lean": 0.9962177184903969,
+    "se": 0.0020848867942234485,
+    "points": 16
+   },
+   "1 hop": {
+    "lean": 0.0044097976528754265,
+    "se": 0.018902658451353246,
+    "points": 52
+   },
+   "2 hops": {
+    "lean": 0.11004278965520867,
+    "se": 0.03648026907473892,
+    "points": 115
+   },
+   "3 hops": {
+    "lean": 0.009650893544582807,
+    "se": 0.0059643386644150165,
+    "points": 258
+   },
+   "4 hops": {
+    "lean": 0.01140805230026626,
+    "se": 0.007911639464112354,
+    "points": 559
+   },
+   "5+ hops": {
+    "lean": -0.010661076435080106,
+    "se": 0.008057020790236227,
+    "points": 984
+   },
+   "muscle": {
+    "lean": -0.0005301952670373723,
+    "se": 0.0008841946628756662,
+    "points": 16
+   },
+   "output regions": {
+    "lean": -0.001280005261065126,
+    "se": 0.00264112063621337,
+    "points": 374
+   },
+   "move_toward": 0.016666666666666666,
+   "move_tie": 0.95,
+   "food_windows": 60,
+   "smell_share_of_nose_firing": 6.088529591214155,
+   "nose_firings_per_point_window": 17.072916666666668,
+   "firings_per_window": 1090.2631578947369,
+   "nose_LR_thread_neighbours": 0,
+   "nose_x": [
+    0.3920988268048427,
+    0.27195630690107586
+   ],
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "rate_per_point_tu": 0.02181378031000548,
+   "resting_fraction": 0.012883617542684078,
+   "theta_mean_end": 0.5268202906150345,
+   "calming": {
+    "enabled": true,
+    "fraction": 0.2,
+    "reach_amplitude": 0.1,
+    "raise": 0.5,
+    "duration_rest_periods": 1.0,
+    "strike_excites": false,
+    "calming_points": 394,
+    "reached_pairs": 4988,
+    "reached_per_calming_point_mean": 12.65989847715736,
+    "longest_delay_steps": 595,
+    "local": "direct thread neighbours",
+    "reached_pairs_local": 2080,
+    "reached_per_calming_point_local": 5.279187817258883,
+    "share_pairs_crossing_mirror": 0.0625,
+    "calming_points_reaching_any": 394
+   }
+  }
+ },
+ "pooled": {
+  "t0.45_none_x1": {
+   "nose": {
+    "lean": 0.33444635309291115,
+    "se": 0.006576642664370659,
+    "per_layout": [
+     0.3358,
+     0.3313,
+     0.3363
+    ]
+   },
+   "1 hop": {
+    "lean": 0.01121969867636957,
+    "se": 0.0018434153874297271,
+    "per_layout": [
+     0.0123,
+     0.0077,
+     0.0137
+    ]
+   },
+   "2 hops": {
+    "lean": 0.0027265956896414243,
+    "se": 0.001357581888748006,
+    "per_layout": [
+     0.005,
+     0.0015,
+     0.0017
+    ]
+   },
+   "3 hops": {
+    "lean": -7.932975665198942e-05,
+    "se": 0.0011036025042127692,
+    "per_layout": [
+     0.0019,
+     -0.0005,
+     -0.0017
+    ]
+   },
+   "4 hops": {
+    "lean": 0.00021033274173709593,
+    "se": 0.0010987709230115285,
+    "per_layout": [
+     0.0018,
+     -0.0004,
+     -0.0008
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.0005587282516107799,
+    "se": 0.0010970643654206506,
+    "per_layout": [
+     0.0009,
+     -0.0011,
+     -0.0015
+    ]
+   },
+   "muscle": {
+    "lean": 0.0034407970891941948,
+    "se": 0.0027907528046136228,
+    "per_layout": [
+     -0.0033,
+     0.0117,
+     0.0018
+    ]
+   },
+   "output regions": {
+    "lean": 0.0008752322075116964,
+    "se": 0.0015058731451525244,
+    "per_layout": [
+     0.0011,
+     0.0014,
+     0.0001
+    ]
+   },
+   "move_toward": 0.5111111111111112,
+   "move_tie": 0.05555555555555556,
+   "smell_share_of_nose_firing": 1.2705476734602013,
+   "nose_firings_per_point_window": 16.446180555555554,
+   "firings_per_window": 22488.05701754386,
+   "rate_per_point_tu": 0.4499368173889451,
+   "resting_fraction": 0.26576318343480426,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.45_none_x5": {
+   "nose": {
+    "lean": 0.5337061492884906,
+    "se": 0.004382023287951345,
+    "per_layout": [
+     0.5352,
+     0.5283,
+     0.5376
+    ]
+   },
+   "1 hop": {
+    "lean": -0.011862943300102112,
+    "se": 0.001600776880392745,
+    "per_layout": [
+     -0.0072,
+     -0.0199,
+     -0.0085
+    ]
+   },
+   "2 hops": {
+    "lean": -0.0006346670117228214,
+    "se": 0.0012887114118230142,
+    "per_layout": [
+     -0.0005,
+     -0.0026,
+     0.0012
+    ]
+   },
+   "3 hops": {
+    "lean": 8.049174458085497e-05,
+    "se": 0.0010690784756350856,
+    "per_layout": [
+     0.0006,
+     -0.0005,
+     0.0001
+    ]
+   },
+   "4 hops": {
+    "lean": -0.0002145369053070829,
+    "se": 0.0010567102554071715,
+    "per_layout": [
+     -0.0001,
+     0.0004,
+     -0.001
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.0006043922360406637,
+    "se": 0.0010408252313557971,
+    "per_layout": [
+     0.001,
+     -0.0017,
+     -0.0011
+    ]
+   },
+   "muscle": {
+    "lean": 1.3511382979651586e-05,
+    "se": 0.0029594919861838614,
+    "per_layout": [
+     0.0018,
+     -0.0007,
+     -0.0011
+    ]
+   },
+   "output regions": {
+    "lean": -0.0005753595167802308,
+    "se": 0.0014706872917399083,
+    "per_layout": [
+     0.0022,
+     -0.0009,
+     -0.003
+    ]
+   },
+   "move_toward": 0.49444444444444446,
+   "move_tie": 0.03333333333333333,
+   "smell_share_of_nose_firing": 4.666190840298763,
+   "nose_firings_per_point_window": 22.302083333333332,
+   "firings_per_window": 22560.23245614035,
+   "rate_per_point_tu": 0.45138088999648174,
+   "resting_fraction": 0.26660841703414917,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.45_a2_x1": {
+   "nose": {
+    "lean": 0.48078835618538496,
+    "se": 0.006733690650135453,
+    "per_layout": [
+     0.4926,
+     0.5413,
+     0.4085
+    ]
+   },
+   "1 hop": {
+    "lean": -0.022523847133491714,
+    "se": 0.003693278259469326,
+    "per_layout": [
+     -0.043,
+     -0.0022,
+     -0.0223
+    ]
+   },
+   "2 hops": {
+    "lean": 0.002995049584656588,
+    "se": 0.0015780857045734331,
+    "per_layout": [
+     0.0012,
+     0.0029,
+     0.0049
+    ]
+   },
+   "3 hops": {
+    "lean": 0.003124574566577764,
+    "se": 0.0011359774186611299,
+    "per_layout": [
+     0.0036,
+     0.0021,
+     0.0037
+    ]
+   },
+   "4 hops": {
+    "lean": 0.0009529891317987099,
+    "se": 0.001051240060427331,
+    "per_layout": [
+     0.0011,
+     0.0019,
+     -0.0001
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.0002864243290426558,
+    "se": 0.0010545206774315924,
+    "per_layout": [
+     -0.0036,
+     0.0028,
+     -0.0
+    ]
+   },
+   "muscle": {
+    "lean": -0.0005056801412318608,
+    "se": 0.003743417398561218,
+    "per_layout": [
+     -0.0052,
+     0.0053,
+     -0.0017
+    ]
+   },
+   "output regions": {
+    "lean": -0.00038614815777014005,
+    "se": 0.0017356398710935397,
+    "per_layout": [
+     -0.005,
+     0.0041,
+     -0.0003
+    ]
+   },
+   "move_toward": 0.4777777777777778,
+   "move_tie": 0.05555555555555555,
+   "smell_share_of_nose_firing": 1.4598091261158135,
+   "nose_firings_per_point_window": 14.354513888888889,
+   "firings_per_window": 16165.359649122807,
+   "rate_per_point_tu": 0.32343347701403097,
+   "resting_fraction": 0.19103912015755972,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.45_a2_x5": {
+   "nose": {
+    "lean": 0.6630782845075304,
+    "se": 0.0033537956425583448,
+    "per_layout": [
+     0.6769,
+     0.7099,
+     0.6024
+    ]
+   },
+   "1 hop": {
+    "lean": -0.10999349554063136,
+    "se": 0.003057995217897787,
+    "per_layout": [
+     -0.1587,
+     -0.0694,
+     -0.1019
+    ]
+   },
+   "2 hops": {
+    "lean": -0.006996930409762933,
+    "se": 0.0017445952827622737,
+    "per_layout": [
+     -0.0081,
+     -0.0022,
+     -0.0107
+    ]
+   },
+   "3 hops": {
+    "lean": -0.0003823559256429035,
+    "se": 0.0011876487133363005,
+    "per_layout": [
+     -0.0022,
+     0.0012,
+     -0.0001
+    ]
+   },
+   "4 hops": {
+    "lean": 0.00038490823881181385,
+    "se": 0.0011968643163035944,
+    "per_layout": [
+     -0.0002,
+     0.0002,
+     0.0011
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.0002815355458392818,
+    "se": 0.0011502382282834365,
+    "per_layout": [
+     -0.0007,
+     0.001,
+     -0.0012
+    ]
+   },
+   "muscle": {
+    "lean": 0.0011274901446221652,
+    "se": 0.0034715832452589935,
+    "per_layout": [
+     0.0035,
+     -0.0027,
+     0.0026
+    ]
+   },
+   "output regions": {
+    "lean": -0.0011811890254317672,
+    "se": 0.0017327250592134378,
+    "per_layout": [
+     -0.0043,
+     -0.0009,
+     0.0016
+    ]
+   },
+   "move_toward": 0.47222222222222227,
+   "move_tie": 0.06666666666666667,
+   "smell_share_of_nose_firing": 5.074449277542737,
+   "nose_firings_per_point_window": 20.522569444444443,
+   "firings_per_window": 16129.600877192983,
+   "rate_per_point_tu": 0.3227180222273729,
+   "resting_fraction": 0.1906217783689499,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.25_none_x1": {
+   "nose": {
+    "lean": 0.4900407200370931,
+    "se": 0.011279979563628117,
+    "per_layout": [
+     0.5328,
+     0.4016,
+     0.5357
+    ]
+   },
+   "1 hop": {
+    "lean": 0.005176254444733623,
+    "se": 0.0024160925313653496,
+    "per_layout": [
+     0.0071,
+     -0.0021,
+     0.0105
+    ]
+   },
+   "2 hops": {
+    "lean": 0.001265222802717114,
+    "se": 0.0015942630824829617,
+    "per_layout": [
+     0.0008,
+     -0.0006,
+     0.0036
+    ]
+   },
+   "3 hops": {
+    "lean": 0.000676638067820326,
+    "se": 0.001287998609850603,
+    "per_layout": [
+     -0.0005,
+     -0.0013,
+     0.0038
+    ]
+   },
+   "4 hops": {
+    "lean": 0.00027131654406173725,
+    "se": 0.0013233083720585396,
+    "per_layout": [
+     0.0001,
+     -0.001,
+     0.0017
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.00034153791723241556,
+    "se": 0.0014101287257134174,
+    "per_layout": [
+     -0.0009,
+     -0.0022,
+     0.0021
+    ]
+   },
+   "muscle": {
+    "lean": 0.002678497447931446,
+    "se": 0.0034079439131297746,
+    "per_layout": [
+     0.001,
+     -0.0029,
+     0.0099
+    ]
+   },
+   "output regions": {
+    "lean": 0.0005300850447053379,
+    "se": 0.0019794763683412616,
+    "per_layout": [
+     -0.0008,
+     -0.0012,
+     0.0035
+    ]
+   },
+   "move_toward": 0.48333333333333334,
+   "move_tie": 0.1388888888888889,
+   "smell_share_of_nose_firing": 1.4867271016157002,
+   "nose_firings_per_point_window": 14.09236111111111,
+   "firings_per_window": 14355.88596491228,
+   "rate_per_point_tu": 0.2872298676943115,
+   "resting_fraction": 0.16964067022005716,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.25_none_x5": {
+   "nose": {
+    "lean": 0.7614123314430999,
+    "se": 0.010724017082463925,
+    "per_layout": [
+     0.7866,
+     0.703,
+     0.7947
+    ]
+   },
+   "1 hop": {
+    "lean": 0.011790052646095847,
+    "se": 0.012640932205147346,
+    "per_layout": [
+     -0.0093,
+     0.0585,
+     -0.0138
+    ]
+   },
+   "2 hops": {
+    "lean": -0.0031162037577835678,
+    "se": 0.003823455386728745,
+    "per_layout": [
+     -0.0081,
+     -0.0042,
+     0.003
+    ]
+   },
+   "3 hops": {
+    "lean": 0.0061971088657808105,
+    "se": 0.005140465118132286,
+    "per_layout": [
+     -0.0047,
+     0.0013,
+     0.022
+    ]
+   },
+   "4 hops": {
+    "lean": 0.00888329068888806,
+    "se": 0.0038858121720132216,
+    "per_layout": [
+     -0.0013,
+     0.0015,
+     0.0264
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.008234613538136032,
+    "se": 0.003316954184199906,
+    "per_layout": [
+     -0.001,
+     -0.0008,
+     -0.0229
+    ]
+   },
+   "muscle": {
+    "lean": -0.0008211850291834746,
+    "se": 0.003243057528516623,
+    "per_layout": [
+     0.0053,
+     -0.0063,
+     -0.0015
+    ]
+   },
+   "output regions": {
+    "lean": -0.000446799745564956,
+    "se": 0.0018736882326541757,
+    "per_layout": [
+     -0.0003,
+     -0.0002,
+     -0.0009
+    ]
+   },
+   "move_toward": 0.3888888888888889,
+   "move_tie": 0.21666666666666667,
+   "smell_share_of_nose_firing": 5.315900557306443,
+   "nose_firings_per_point_window": 19.586805555555557,
+   "firings_per_window": 13299.609649122809,
+   "rate_per_point_tu": 0.2660960897321306,
+   "resting_fraction": 0.15717254082361856,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.25_a2_x1": {
+   "nose": {
+    "lean": 0.6000424259469369,
+    "se": 0.008021426229629198,
+    "per_layout": [
+     0.6234,
+     0.6052,
+     0.5715
+    ]
+   },
+   "1 hop": {
+    "lean": -0.0417969076719237,
+    "se": 0.005115701890923253,
+    "per_layout": [
+     -0.0688,
+     -0.0264,
+     -0.0303
+    ]
+   },
+   "2 hops": {
+    "lean": 0.004099019212711744,
+    "se": 0.0020256002542724323,
+    "per_layout": [
+     0.0004,
+     -0.0003,
+     0.0122
+    ]
+   },
+   "3 hops": {
+    "lean": 0.004370827749013861,
+    "se": 0.0013755796746574166,
+    "per_layout": [
+     0.0024,
+     0.0045,
+     0.0062
+    ]
+   },
+   "4 hops": {
+    "lean": 0.0009116535211633331,
+    "se": 0.0014895069237808839,
+    "per_layout": [
+     -0.0,
+     0.0021,
+     0.0007
+    ]
+   },
+   "5+ hops": {
+    "lean": 0.0016211481879509447,
+    "se": 0.0015756916602054256,
+    "per_layout": [
+     -0.0005,
+     0.0031,
+     0.0023
+    ]
+   },
+   "muscle": {
+    "lean": 0.0005242900104236997,
+    "se": 0.004260099929099912,
+    "per_layout": [
+     0.002,
+     0.0004,
+     -0.0008
+    ]
+   },
+   "output regions": {
+    "lean": -0.0014568366401382122,
+    "se": 0.0023784037420985973,
+    "per_layout": [
+     -0.0055,
+     0.0002,
+     0.001
+    ]
+   },
+   "move_toward": 0.4388888888888889,
+   "move_tie": 0.10555555555555556,
+   "smell_share_of_nose_firing": 1.6241786832987126,
+   "nose_firings_per_point_window": 12.877777777777778,
+   "firings_per_window": 10694.44298245614,
+   "rate_per_point_tu": 0.21397240479779786,
+   "resting_fraction": 0.1263850505153338,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.25_a2_x5": {
+   "nose": {
+    "lean": 0.8471320907416285,
+    "se": 0.00883699996436669,
+    "per_layout": [
+     0.8514,
+     0.8266,
+     0.8633
+    ]
+   },
+   "1 hop": {
+    "lean": -0.07654446123258773,
+    "se": 0.011718071906323443,
+    "per_layout": [
+     -0.1123,
+     -0.0486,
+     -0.0687
+    ]
+   },
+   "2 hops": {
+    "lean": 0.002125890800490029,
+    "se": 0.008982766539836111,
+    "per_layout": [
+     0.036,
+     0.0111,
+     -0.0406
+    ]
+   },
+   "3 hops": {
+    "lean": 0.020385356358828884,
+    "se": 0.007942395173908061,
+    "per_layout": [
+     0.066,
+     -0.0053,
+     0.0005
+    ]
+   },
+   "4 hops": {
+    "lean": 0.0012536823567131327,
+    "se": 0.0064423142614949734,
+    "per_layout": [
+     0.013,
+     -0.0074,
+     -0.0018
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.005125645647174781,
+    "se": 0.006278299223974815,
+    "per_layout": [
+     -0.0238,
+     0.0176,
+     -0.0092
+    ]
+   },
+   "muscle": {
+    "lean": -0.0008667987139849339,
+    "se": 0.0038422204048959006,
+    "per_layout": [
+     -0.0117,
+     0.0032,
+     0.0059
+    ]
+   },
+   "output regions": {
+    "lean": -0.003755117874308687,
+    "se": 0.0049807183889257175,
+    "per_layout": [
+     -0.004,
+     -0.0008,
+     -0.0064
+    ]
+   },
+   "move_toward": 0.3333333333333333,
+   "move_tie": 0.2611111111111111,
+   "smell_share_of_nose_firing": 5.5916175583703565,
+   "nose_firings_per_point_window": 18.61388888888889,
+   "firings_per_window": 8444.921052631578,
+   "rate_per_point_tu": 0.16896439290231546,
+   "resting_fraction": 0.09980230281750362,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.15_none_x1": {
+   "nose": {
+    "lean": 0.7056804663086144,
+    "se": 0.01390187096081597,
+    "per_layout": [
+     0.6611,
+     0.6733,
+     0.7826
+    ]
+   },
+   "1 hop": {
+    "lean": 0.01268744690029617,
+    "se": 0.008044744177879353,
+    "per_layout": [
+     0.0035,
+     0.0234,
+     0.0112
+    ]
+   },
+   "2 hops": {
+    "lean": 0.0041034210138140015,
+    "se": 0.0030677627151367497,
+    "per_layout": [
+     0.0052,
+     -0.0008,
+     0.0079
+    ]
+   },
+   "3 hops": {
+    "lean": 0.005831543063430963,
+    "se": 0.003850199734317352,
+    "per_layout": [
+     0.0017,
+     0.0042,
+     0.0115
+    ]
+   },
+   "4 hops": {
+    "lean": 0.005961159407755567,
+    "se": 0.0036125547413976104,
+    "per_layout": [
+     -0.0011,
+     0.0074,
+     0.0116
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.0031548189223610675,
+    "se": 0.0057337681471145855,
+    "per_layout": [
+     -0.0015,
+     -0.0076,
+     -0.0004
+    ]
+   },
+   "muscle": {
+    "lean": 0.0010981762995875865,
+    "se": 0.004096875909751017,
+    "per_layout": [
+     0.0103,
+     -0.0119,
+     0.0049
+    ]
+   },
+   "output regions": {
+    "lean": 0.0011069301929853114,
+    "se": 0.002712138388390163,
+    "per_layout": [
+     0.0002,
+     -0.0018,
+     0.0049
+    ]
+   },
+   "move_toward": 0.32222222222222224,
+   "move_tie": 0.33888888888888885,
+   "smell_share_of_nose_firing": 1.751623438818683,
+   "nose_firings_per_point_window": 11.940624999999999,
+   "firings_per_window": 8604.69298245614,
+   "rate_per_point_tu": 0.17216107963951424,
+   "resting_fraction": 0.10169972727696101,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.15_none_x5": {
+   "nose": {
+    "lean": 0.9527794114165825,
+    "se": 0.004940358891578579,
+    "per_layout": [
+     0.9171,
+     0.9485,
+     0.9927
+    ]
+   },
+   "1 hop": {
+    "lean": 0.013147829351947115,
+    "se": 0.008981687765592621,
+    "per_layout": [
+     0.0042,
+     0.0363,
+     -0.001
+    ]
+   },
+   "2 hops": {
+    "lean": 0.00655365650701651,
+    "se": 0.0054395663984867825,
+    "per_layout": [
+     -0.0024,
+     0.0026,
+     0.0195
+    ]
+   },
+   "3 hops": {
+    "lean": 0.021382901841990196,
+    "se": 0.006964424748991278,
+    "per_layout": [
+     -0.0063,
+     0.0086,
+     0.0618
+    ]
+   },
+   "4 hops": {
+    "lean": 0.03212512631761032,
+    "se": 0.0056486281695277175,
+    "per_layout": [
+     0.0116,
+     0.013,
+     0.0718
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.024576381940697115,
+    "se": 0.005698619739481059,
+    "per_layout": [
+     0.0069,
+     -0.0199,
+     -0.0608
+    ]
+   },
+   "muscle": {
+    "lean": 0.00012722114419883834,
+    "se": 0.0027973798623667453,
+    "per_layout": [
+     0.0094,
+     -0.0025,
+     -0.0065
+    ]
+   },
+   "output regions": {
+    "lean": -0.0005820294234422511,
+    "se": 0.0015671897636089208,
+    "per_layout": [
+     0.0016,
+     -0.0019,
+     -0.0015
+    ]
+   },
+   "move_toward": 0.2388888888888889,
+   "move_tie": 0.5444444444444444,
+   "smell_share_of_nose_firing": 5.92875597409786,
+   "nose_firings_per_point_window": 17.560763888888886,
+   "firings_per_window": 6862.004385964913,
+   "rate_per_point_tu": 0.13729369380028583,
+   "resting_fraction": 0.08110267917315166,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.15_a2_x1": {
+   "nose": {
+    "lean": 0.7956602507598278,
+    "se": 0.011731299496066107,
+    "per_layout": [
+     0.7381,
+     0.8078,
+     0.8411
+    ]
+   },
+   "1 hop": {
+    "lean": -0.017049512896879296,
+    "se": 0.014612914204526428,
+    "per_layout": [
+     -0.0429,
+     -0.0057,
+     -0.0025
+    ]
+   },
+   "2 hops": {
+    "lean": 0.029179940680379417,
+    "se": 0.011915522478738413,
+    "per_layout": [
+     0.033,
+     0.0162,
+     0.0383
+    ]
+   },
+   "3 hops": {
+    "lean": 0.01839393696331795,
+    "se": 0.006533261572348342,
+    "per_layout": [
+     0.0117,
+     0.0105,
+     0.033
+    ]
+   },
+   "4 hops": {
+    "lean": 0.011807287637408298,
+    "se": 0.005557874244113501,
+    "per_layout": [
+     0.0079,
+     0.0042,
+     0.0233
+    ]
+   },
+   "5+ hops": {
+    "lean": -0.00044101285730164104,
+    "se": 0.005549987356840257,
+    "per_layout": [
+     0.0061,
+     -0.0082,
+     0.0008
+    ]
+   },
+   "muscle": {
+    "lean": 0.002576571448567875,
+    "se": 0.00399083515046013,
+    "per_layout": [
+     -0.0003,
+     -0.0022,
+     0.0103
+    ]
+   },
+   "output regions": {
+    "lean": 0.004936370389573286,
+    "se": 0.006200193306643685,
+    "per_layout": [
+     0.0066,
+     -0.0018,
+     0.01
+    ]
+   },
+   "move_toward": 0.4222222222222222,
+   "move_tie": 0.1777777777777778,
+   "smell_share_of_nose_firing": 1.8568784544087633,
+   "nose_firings_per_point_window": 11.255555555555555,
+   "firings_per_window": 6232.241228070176,
+   "rate_per_point_tu": 0.12469351092317403,
+   "resting_fraction": 0.0736505351960659,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "t0.15_a2_x5": {
+   "nose": {
+    "lean": 0.9682074892993237,
+    "se": 0.005172205138341526,
+    "per_layout": [
+     0.9357,
+     0.9727,
+     0.9962
+    ]
+   },
+   "1 hop": {
+    "lean": -0.01488560659199495,
+    "se": 0.015160134673496624,
+    "per_layout": [
+     -0.0529,
+     0.0038,
+     0.0044
+    ]
+   },
+   "2 hops": {
+    "lean": 0.042590876844443105,
+    "se": 0.01333968385419518,
+    "per_layout": [
+     0.0197,
+     -0.002,
+     0.11
+    ]
+   },
+   "3 hops": {
+    "lean": 0.01606544816645678,
+    "se": 0.007456310354348957,
+    "per_layout": [
+     0.0376,
+     0.001,
+     0.0097
+    ]
+   },
+   "4 hops": {
+    "lean": 0.006787888551418535,
+    "se": 0.004122443065413978,
+    "per_layout": [
+     0.0056,
+     0.0034,
+     0.0114
+    ]
+   },
+   "5+ hops": {
+    "lean": 0.0017798280285581832,
+    "se": 0.013185148838054862,
+    "per_layout": [
+     -0.0207,
+     0.0367,
+     -0.0107
+    ]
+   },
+   "muscle": {
+    "lean": -0.006429062941568989,
+    "se": 0.0034850061277871603,
+    "per_layout": [
+     -0.0126,
+     -0.0062,
+     -0.0005
+    ]
+   },
+   "output regions": {
+    "lean": -0.001798993954484342,
+    "se": 0.0024723127693102274,
+    "per_layout": [
+     -0.0044,
+     0.0003,
+     -0.0013
+    ]
+   },
+   "move_toward": 0.13333333333333333,
+   "move_tie": 0.65,
+   "smell_share_of_nose_firing": 6.007830069008615,
+   "nose_firings_per_point_window": 17.323958333333334,
+   "firings_per_window": 3485.34649122807,
+   "rate_per_point_tu": 0.0697341574035266,
+   "resting_fraction": 0.04118983168154955,
+   "nose_LR_thread_neighbours": 0.0,
+   "muscle_hops_from_nose": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  }
+ }
+}
