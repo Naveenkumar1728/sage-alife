@@ -45,7 +45,7 @@ A 3D ball of 2,000–10,000 points with small-world wiring (mostly short connect
 
 ## Demo
 
-A 2-minute video made from real saved runs, unedited. Download or clone the repository, then open `demo/index.html` in Chrome or Edge by double-click. It plays offline, with chapters and a plain note of what each part shows and does not show. (GitHub shows the page as code, so it has to be opened from your own copy.) The video alone is [`demo/sage_demo.mp4`](demo/sage_demo.mp4) (24 MB).
+A 2-minute video made from real saved runs, unedited. Download or clone the repository, then open `demo/index.html` in Chrome or Edge by double-click. It plays offline, with chapters and a plain note of what each part shows and does not show. (GitHub shows the page as code, so it has to be opened from your own copy.) The video alone is https://github.com/user-attachments/assets/c00794a4-ed8c-43b3-99ba-7c559da8970d.
 
 ## Install
 
